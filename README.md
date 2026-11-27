@@ -1,4 +1,4 @@
-# angelamihomo-icons
+# angelamihomo-icons（五藏）
 
 AngelaMihomo 的自有图标分发仓：内置图标集（Qure 风格 SVG）的完整镜像，由项目自有仓库分发，不再依赖上游仓库。
 
