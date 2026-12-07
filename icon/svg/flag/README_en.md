@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A total of **270** SVGs, standardized to **144×144**. Sorted alphabetically by filename. Click icons or filenames to view source files.
+A total of **813** SVGs, standardized to **144×144**. Sorted alphabetically by filename. Click icons or filenames to view source files.
 
 [Back to Project README](../../../README_en.md) · [PNG Overview](../../../docs/assets/flags-overview.png?v=e49748e9fa05) · [Scalable SVG Overview](../../../docs/assets/flags-overview.svg?v=75cb71c371df)
 
@@ -11,20 +11,20 @@ This index displays all regional and organizational flags.
 | Preview | Region / Name | SVG File |
 | :---: | :--- | :--- |
 | [<img src="Afghanistan.svg" width="56" height="56" alt="Afghanistan">](Afghanistan.svg) | Afghanistan | [Afghanistan.svg](Afghanistan.svg) |
-| [<img src="Aland_Islands.svg" width="56" height="56" alt="Åland Islands">](Aland_Islands.svg) | Åland Islands | [Aland_Islands.svg](Aland_Islands.svg) |
+| [<img src="Aland_Islands.svg" width="56" height="56" alt="Aland_Islands">](Aland_Islands.svg) | Aland_Islands | [Aland_Islands.svg](Aland_Islands.svg) |
 | [<img src="Albania.svg" width="56" height="56" alt="Albania">](Albania.svg) | Albania | [Albania.svg](Albania.svg) |
 | [<img src="Algeria.svg" width="56" height="56" alt="Algeria">](Algeria.svg) | Algeria | [Algeria.svg](Algeria.svg) |
-| [<img src="American_Samoa.svg" width="56" height="56" alt="American Samoa">](American_Samoa.svg) | American Samoa | [American_Samoa.svg](American_Samoa.svg) |
+| [<img src="American_Samoa.svg" width="56" height="56" alt="American_Samoa">](American_Samoa.svg) | American_Samoa | [American_Samoa.svg](American_Samoa.svg) |
 | [<img src="Andorra.svg" width="56" height="56" alt="Andorra">](Andorra.svg) | Andorra | [Andorra.svg](Andorra.svg) |
 | [<img src="Angola.svg" width="56" height="56" alt="Angola">](Angola.svg) | Angola | [Angola.svg](Angola.svg) |
 | [<img src="Anguilla.svg" width="56" height="56" alt="Anguilla">](Anguilla.svg) | Anguilla | [Anguilla.svg](Anguilla.svg) |
 | [<img src="Antarctica.svg" width="56" height="56" alt="Antarctica">](Antarctica.svg) | Antarctica | [Antarctica.svg](Antarctica.svg) |
-| [<img src="Antigua_and_Barbuda.svg" width="56" height="56" alt="Antigua and Barbuda">](Antigua_and_Barbuda.svg) | Antigua and Barbuda | [Antigua_and_Barbuda.svg](Antigua_and_Barbuda.svg) |
+| [<img src="Antigua_and_Barbuda.svg" width="56" height="56" alt="Antigua_and_Barbuda">](Antigua_and_Barbuda.svg) | Antigua_and_Barbuda | [Antigua_and_Barbuda.svg](Antigua_and_Barbuda.svg) |
 | [<img src="Argentina.svg" width="56" height="56" alt="Argentina">](Argentina.svg) | Argentina | [Argentina.svg](Argentina.svg) |
 | [<img src="Armenia.svg" width="56" height="56" alt="Armenia">](Armenia.svg) | Armenia | [Armenia.svg](Armenia.svg) |
 | [<img src="Aruba.svg" width="56" height="56" alt="Aruba">](Aruba.svg) | Aruba | [Aruba.svg](Aruba.svg) |
-| [<img src="Ascension_Island.svg" width="56" height="56" alt="Ascension Island">](Ascension_Island.svg) | Ascension Island | [Ascension_Island.svg](Ascension_Island.svg) |
-| [<img src="Association_of_Southeast_Asian_Nations.svg" width="56" height="56" alt="ASEAN (Association of Southeast Asian Nations)">](Association_of_Southeast_Asian_Nations.svg) | ASEAN (Association of Southeast Asian Nations) | [Association_of_Southeast_Asian_Nations.svg](Association_of_Southeast_Asian_Nations.svg) |
+| [<img src="Ascension_Island.svg" width="56" height="56" alt="Ascension_Island">](Ascension_Island.svg) | Ascension_Island | [Ascension_Island.svg](Ascension_Island.svg) |
+| [<img src="Association_of_Southeast_Asian_Nations.svg" width="56" height="56" alt="Association_of_Southeast_Asian_Nations">](Association_of_Southeast_Asian_Nations.svg) | Association_of_Southeast_Asian_Nations | [Association_of_Southeast_Asian_Nations.svg](Association_of_Southeast_Asian_Nations.svg) |
 | [<img src="Australia.svg" width="56" height="56" alt="Australia">](Australia.svg) | Australia | [Australia.svg](Australia.svg) |
 | [<img src="Austria.svg" width="56" height="56" alt="Austria">](Austria.svg) | Austria | [Austria.svg](Austria.svg) |
 | [<img src="Azerbaijan.svg" width="56" height="56" alt="Azerbaijan">](Azerbaijan.svg) | Azerbaijan | [Azerbaijan.svg](Azerbaijan.svg) |
@@ -32,7 +32,7 @@ This index displays all regional and organizational flags.
 | [<img src="Bahrain.svg" width="56" height="56" alt="Bahrain">](Bahrain.svg) | Bahrain | [Bahrain.svg](Bahrain.svg) |
 | [<img src="Bangladesh.svg" width="56" height="56" alt="Bangladesh">](Bangladesh.svg) | Bangladesh | [Bangladesh.svg](Bangladesh.svg) |
 | [<img src="Barbados.svg" width="56" height="56" alt="Barbados">](Barbados.svg) | Barbados | [Barbados.svg](Barbados.svg) |
-| [<img src="Basque_Country.svg" width="56" height="56" alt="Basque Country">](Basque_Country.svg) | Basque Country | [Basque_Country.svg](Basque_Country.svg) |
+| [<img src="Basque_Country.svg" width="56" height="56" alt="Basque_Country">](Basque_Country.svg) | Basque_Country | [Basque_Country.svg](Basque_Country.svg) |
 | [<img src="Belarus.svg" width="56" height="56" alt="Belarus">](Belarus.svg) | Belarus | [Belarus.svg](Belarus.svg) |
 | [<img src="Belgium.svg" width="56" height="56" alt="Belgium">](Belgium.svg) | Belgium | [Belgium.svg](Belgium.svg) |
 | [<img src="Belize.svg" width="56" height="56" alt="Belize">](Belize.svg) | Belize | [Belize.svg](Belize.svg) |
@@ -40,68 +40,340 @@ This index displays all regional and organizational flags.
 | [<img src="Bermuda.svg" width="56" height="56" alt="Bermuda">](Bermuda.svg) | Bermuda | [Bermuda.svg](Bermuda.svg) |
 | [<img src="Bhutan.svg" width="56" height="56" alt="Bhutan">](Bhutan.svg) | Bhutan | [Bhutan.svg](Bhutan.svg) |
 | [<img src="Bolivia.svg" width="56" height="56" alt="Bolivia">](Bolivia.svg) | Bolivia | [Bolivia.svg](Bolivia.svg) |
-| [<img src="Bonaire_Sint_Eustatius_and_Saba.svg" width="56" height="56" alt="Caribbean Netherlands (Bonaire, Sint Eustatius and Saba)">](Bonaire_Sint_Eustatius_and_Saba.svg) | Caribbean Netherlands (Bonaire, Sint Eustatius and Saba) | [Bonaire_Sint_Eustatius_and_Saba.svg](Bonaire_Sint_Eustatius_and_Saba.svg) |
-| [<img src="Bosnia_and_Herzegovina.svg" width="56" height="56" alt="Bosnia and Herzegovina">](Bosnia_and_Herzegovina.svg) | Bosnia and Herzegovina | [Bosnia_and_Herzegovina.svg](Bosnia_and_Herzegovina.svg) |
+| [<img src="Bonaire_Sint_Eustatius_and_Saba.svg" width="56" height="56" alt="Bonaire_Sint_Eustatius_and_Saba">](Bonaire_Sint_Eustatius_and_Saba.svg) | Bonaire_Sint_Eustatius_and_Saba | [Bonaire_Sint_Eustatius_and_Saba.svg](Bonaire_Sint_Eustatius_and_Saba.svg) |
+| [<img src="Bosnia_and_Herzegovina.svg" width="56" height="56" alt="Bosnia_and_Herzegovina">](Bosnia_and_Herzegovina.svg) | Bosnia_and_Herzegovina | [Bosnia_and_Herzegovina.svg](Bosnia_and_Herzegovina.svg) |
 | [<img src="Botswana.svg" width="56" height="56" alt="Botswana">](Botswana.svg) | Botswana | [Botswana.svg](Botswana.svg) |
-| [<img src="Bouvet_Island.svg" width="56" height="56" alt="Bouvet Island">](Bouvet_Island.svg) | Bouvet Island | [Bouvet_Island.svg](Bouvet_Island.svg) |
+| [<img src="Bouvet_Island.svg" width="56" height="56" alt="Bouvet_Island">](Bouvet_Island.svg) | Bouvet_Island | [Bouvet_Island.svg](Bouvet_Island.svg) |
 | [<img src="Brazil.svg" width="56" height="56" alt="Brazil">](Brazil.svg) | Brazil | [Brazil.svg](Brazil.svg) |
-| [<img src="British_Indian_Ocean_Territory.svg" width="56" height="56" alt="British Indian Ocean Territory">](British_Indian_Ocean_Territory.svg) | British Indian Ocean Territory | [British_Indian_Ocean_Territory.svg](British_Indian_Ocean_Territory.svg) |
-| [<img src="Brunei_Darussalam.svg" width="56" height="56" alt="Brunei">](Brunei_Darussalam.svg) | Brunei | [Brunei_Darussalam.svg](Brunei_Darussalam.svg) |
+| [<img src="British_Indian_Ocean_Territory.svg" width="56" height="56" alt="British_Indian_Ocean_Territory">](British_Indian_Ocean_Territory.svg) | British_Indian_Ocean_Territory | [British_Indian_Ocean_Territory.svg](British_Indian_Ocean_Territory.svg) |
+| [<img src="Brunei_Darussalam.svg" width="56" height="56" alt="Brunei_Darussalam">](Brunei_Darussalam.svg) | Brunei_Darussalam | [Brunei_Darussalam.svg](Brunei_Darussalam.svg) |
 | [<img src="Bulgaria.svg" width="56" height="56" alt="Bulgaria">](Bulgaria.svg) | Bulgaria | [Bulgaria.svg](Bulgaria.svg) |
-| [<img src="Burkina_Faso.svg" width="56" height="56" alt="Burkina Faso">](Burkina_Faso.svg) | Burkina Faso | [Burkina_Faso.svg](Burkina_Faso.svg) |
+| [<img src="Burkina_Faso.svg" width="56" height="56" alt="Burkina_Faso">](Burkina_Faso.svg) | Burkina_Faso | [Burkina_Faso.svg](Burkina_Faso.svg) |
 | [<img src="Burundi.svg" width="56" height="56" alt="Burundi">](Burundi.svg) | Burundi | [Burundi.svg](Burundi.svg) |
-| [<img src="C_te_d_Ivoire.svg" width="56" height="56" alt="Côte d'Ivoire">](C_te_d_Ivoire.svg) | Côte d'Ivoire | [C_te_d_Ivoire.svg](C_te_d_Ivoire.svg) |
-| [<img src="Cabo_Verde.svg" width="56" height="56" alt="Cabo Verde">](Cabo_Verde.svg) | Cabo Verde | [Cabo_Verde.svg](Cabo_Verde.svg) |
+| [<img src="C_te_d_Ivoire.svg" width="56" height="56" alt="C_te_d_Ivoire">](C_te_d_Ivoire.svg) | C_te_d_Ivoire | [C_te_d_Ivoire.svg](C_te_d_Ivoire.svg) |
+| [<img src="Cabo_Verde.svg" width="56" height="56" alt="Cabo_Verde">](Cabo_Verde.svg) | Cabo_Verde | [Cabo_Verde.svg](Cabo_Verde.svg) |
 | [<img src="Cambodia.svg" width="56" height="56" alt="Cambodia">](Cambodia.svg) | Cambodia | [Cambodia.svg](Cambodia.svg) |
 | [<img src="Cameroon.svg" width="56" height="56" alt="Cameroon">](Cameroon.svg) | Cameroon | [Cameroon.svg](Cameroon.svg) |
 | [<img src="Canada.svg" width="56" height="56" alt="Canada">](Canada.svg) | Canada | [Canada.svg](Canada.svg) |
-| [<img src="Canary_Islands.svg" width="56" height="56" alt="Canary Islands">](Canary_Islands.svg) | Canary Islands | [Canary_Islands.svg](Canary_Islands.svg) |
+| [<img src="Canary_Islands.svg" width="56" height="56" alt="Canary_Islands">](Canary_Islands.svg) | Canary_Islands | [Canary_Islands.svg](Canary_Islands.svg) |
 | [<img src="Catalonia.svg" width="56" height="56" alt="Catalonia">](Catalonia.svg) | Catalonia | [Catalonia.svg](Catalonia.svg) |
-| [<img src="Cayman_Islands.svg" width="56" height="56" alt="Cayman Islands">](Cayman_Islands.svg) | Cayman Islands | [Cayman_Islands.svg](Cayman_Islands.svg) |
-| [<img src="Central_African_Republic.svg" width="56" height="56" alt="Central African Republic">](Central_African_Republic.svg) | Central African Republic | [Central_African_Republic.svg](Central_African_Republic.svg) |
-| [<img src="Central_European_Free_Trade_Agreement.svg" width="56" height="56" alt="CEFTA (Central European Free Trade Agreement)">](Central_European_Free_Trade_Agreement.svg) | CEFTA (Central European Free Trade Agreement) | [Central_European_Free_Trade_Agreement.svg](Central_European_Free_Trade_Agreement.svg) |
+| [<img src="Cayman_Islands.svg" width="56" height="56" alt="Cayman_Islands">](Cayman_Islands.svg) | Cayman_Islands | [Cayman_Islands.svg](Cayman_Islands.svg) |
+| [<img src="Central_African_Republic.svg" width="56" height="56" alt="Central_African_Republic">](Central_African_Republic.svg) | Central_African_Republic | [Central_African_Republic.svg](Central_African_Republic.svg) |
+| [<img src="Central_European_Free_Trade_Agreement.svg" width="56" height="56" alt="Central_European_Free_Trade_Agreement">](Central_European_Free_Trade_Agreement.svg) | Central_European_Free_Trade_Agreement | [Central_European_Free_Trade_Agreement.svg](Central_European_Free_Trade_Agreement.svg) |
 | [<img src="Chad.svg" width="56" height="56" alt="Chad">](Chad.svg) | Chad | [Chad.svg](Chad.svg) |
 | [<img src="Chile.svg" width="56" height="56" alt="Chile">](Chile.svg) | Chile | [Chile.svg](Chile.svg) |
 | [<img src="China.svg" width="56" height="56" alt="China">](China.svg) | China | [China.svg](China.svg) |
-| [<img src="China_Taiwan.svg" width="56" height="56" alt="Taiwan (China)">](China_Taiwan.svg) | Taiwan (China) | [China_Taiwan.svg](China_Taiwan.svg) |
-| [<img src="Christmas_Island.svg" width="56" height="56" alt="Christmas Island">](Christmas_Island.svg) | Christmas Island | [Christmas_Island.svg](Christmas_Island.svg) |
-| [<img src="Clipperton_Island.svg" width="56" height="56" alt="Clipperton Island">](Clipperton_Island.svg) | Clipperton Island | [Clipperton_Island.svg](Clipperton_Island.svg) |
-| [<img src="Cocos_Keeling_Islands.svg" width="56" height="56" alt="Cocos (Keeling) Islands">](Cocos_Keeling_Islands.svg) | Cocos (Keeling) Islands | [Cocos_Keeling_Islands.svg](Cocos_Keeling_Islands.svg) |
+| [<img src="China_Taiwan.svg" width="56" height="56" alt="China_Taiwan">](China_Taiwan.svg) | China_Taiwan | [China_Taiwan.svg](China_Taiwan.svg) |
+| [<img src="China_Taiwan(1).svg" width="56" height="56" alt="China_Taiwan(1)">](China_Taiwan(1).svg) | China_Taiwan(1) | [China_Taiwan(1).svg](China_Taiwan(1).svg) |
+| [<img src="Christmas_Island.svg" width="56" height="56" alt="Christmas_Island">](Christmas_Island.svg) | Christmas_Island | [Christmas_Island.svg](Christmas_Island.svg) |
+| [<img src="Circle_Afghanistan.svg" width="56" height="56" alt="Circle_Afghanistan">](Circle_Afghanistan.svg) | Circle_Afghanistan | [Circle_Afghanistan.svg](Circle_Afghanistan.svg) |
+| [<img src="Circle_Aland_Islands.svg" width="56" height="56" alt="Circle_Aland_Islands">](Circle_Aland_Islands.svg) | Circle_Aland_Islands | [Circle_Aland_Islands.svg](Circle_Aland_Islands.svg) |
+| [<img src="Circle_Albania.svg" width="56" height="56" alt="Circle_Albania">](Circle_Albania.svg) | Circle_Albania | [Circle_Albania.svg](Circle_Albania.svg) |
+| [<img src="Circle_Algeria.svg" width="56" height="56" alt="Circle_Algeria">](Circle_Algeria.svg) | Circle_Algeria | [Circle_Algeria.svg](Circle_Algeria.svg) |
+| [<img src="Circle_American_Samoa.svg" width="56" height="56" alt="Circle_American_Samoa">](Circle_American_Samoa.svg) | Circle_American_Samoa | [Circle_American_Samoa.svg](Circle_American_Samoa.svg) |
+| [<img src="Circle_Andorra.svg" width="56" height="56" alt="Circle_Andorra">](Circle_Andorra.svg) | Circle_Andorra | [Circle_Andorra.svg](Circle_Andorra.svg) |
+| [<img src="Circle_Angola.svg" width="56" height="56" alt="Circle_Angola">](Circle_Angola.svg) | Circle_Angola | [Circle_Angola.svg](Circle_Angola.svg) |
+| [<img src="Circle_Anguilla.svg" width="56" height="56" alt="Circle_Anguilla">](Circle_Anguilla.svg) | Circle_Anguilla | [Circle_Anguilla.svg](Circle_Anguilla.svg) |
+| [<img src="Circle_Antarctica.svg" width="56" height="56" alt="Circle_Antarctica">](Circle_Antarctica.svg) | Circle_Antarctica | [Circle_Antarctica.svg](Circle_Antarctica.svg) |
+| [<img src="Circle_Antigua_and_Barbuda.svg" width="56" height="56" alt="Circle_Antigua_and_Barbuda">](Circle_Antigua_and_Barbuda.svg) | Circle_Antigua_and_Barbuda | [Circle_Antigua_and_Barbuda.svg](Circle_Antigua_and_Barbuda.svg) |
+| [<img src="Circle_Argentina.svg" width="56" height="56" alt="Circle_Argentina">](Circle_Argentina.svg) | Circle_Argentina | [Circle_Argentina.svg](Circle_Argentina.svg) |
+| [<img src="Circle_Armenia.svg" width="56" height="56" alt="Circle_Armenia">](Circle_Armenia.svg) | Circle_Armenia | [Circle_Armenia.svg](Circle_Armenia.svg) |
+| [<img src="Circle_Aruba.svg" width="56" height="56" alt="Circle_Aruba">](Circle_Aruba.svg) | Circle_Aruba | [Circle_Aruba.svg](Circle_Aruba.svg) |
+| [<img src="Circle_Ascension_Island.svg" width="56" height="56" alt="Circle_Ascension_Island">](Circle_Ascension_Island.svg) | Circle_Ascension_Island | [Circle_Ascension_Island.svg](Circle_Ascension_Island.svg) |
+| [<img src="Circle_Association_of_Southeast_Asian_Nations.svg" width="56" height="56" alt="Circle_Association_of_Southeast_Asian_Nations">](Circle_Association_of_Southeast_Asian_Nations.svg) | Circle_Association_of_Southeast_Asian_Nations | [Circle_Association_of_Southeast_Asian_Nations.svg](Circle_Association_of_Southeast_Asian_Nations.svg) |
+| [<img src="Circle_Australia.svg" width="56" height="56" alt="Circle_Australia">](Circle_Australia.svg) | Circle_Australia | [Circle_Australia.svg](Circle_Australia.svg) |
+| [<img src="Circle_Austria.svg" width="56" height="56" alt="Circle_Austria">](Circle_Austria.svg) | Circle_Austria | [Circle_Austria.svg](Circle_Austria.svg) |
+| [<img src="Circle_Azerbaijan.svg" width="56" height="56" alt="Circle_Azerbaijan">](Circle_Azerbaijan.svg) | Circle_Azerbaijan | [Circle_Azerbaijan.svg](Circle_Azerbaijan.svg) |
+| [<img src="Circle_Bahamas.svg" width="56" height="56" alt="Circle_Bahamas">](Circle_Bahamas.svg) | Circle_Bahamas | [Circle_Bahamas.svg](Circle_Bahamas.svg) |
+| [<img src="Circle_Bahrain.svg" width="56" height="56" alt="Circle_Bahrain">](Circle_Bahrain.svg) | Circle_Bahrain | [Circle_Bahrain.svg](Circle_Bahrain.svg) |
+| [<img src="Circle_Bangladesh.svg" width="56" height="56" alt="Circle_Bangladesh">](Circle_Bangladesh.svg) | Circle_Bangladesh | [Circle_Bangladesh.svg](Circle_Bangladesh.svg) |
+| [<img src="Circle_Barbados.svg" width="56" height="56" alt="Circle_Barbados">](Circle_Barbados.svg) | Circle_Barbados | [Circle_Barbados.svg](Circle_Barbados.svg) |
+| [<img src="Circle_Basque_Country.svg" width="56" height="56" alt="Circle_Basque_Country">](Circle_Basque_Country.svg) | Circle_Basque_Country | [Circle_Basque_Country.svg](Circle_Basque_Country.svg) |
+| [<img src="Circle_Belarus.svg" width="56" height="56" alt="Circle_Belarus">](Circle_Belarus.svg) | Circle_Belarus | [Circle_Belarus.svg](Circle_Belarus.svg) |
+| [<img src="Circle_Belgium.svg" width="56" height="56" alt="Circle_Belgium">](Circle_Belgium.svg) | Circle_Belgium | [Circle_Belgium.svg](Circle_Belgium.svg) |
+| [<img src="Circle_Belize.svg" width="56" height="56" alt="Circle_Belize">](Circle_Belize.svg) | Circle_Belize | [Circle_Belize.svg](Circle_Belize.svg) |
+| [<img src="Circle_Benin.svg" width="56" height="56" alt="Circle_Benin">](Circle_Benin.svg) | Circle_Benin | [Circle_Benin.svg](Circle_Benin.svg) |
+| [<img src="Circle_Bermuda.svg" width="56" height="56" alt="Circle_Bermuda">](Circle_Bermuda.svg) | Circle_Bermuda | [Circle_Bermuda.svg](Circle_Bermuda.svg) |
+| [<img src="Circle_Bhutan.svg" width="56" height="56" alt="Circle_Bhutan">](Circle_Bhutan.svg) | Circle_Bhutan | [Circle_Bhutan.svg](Circle_Bhutan.svg) |
+| [<img src="Circle_Bolivia.svg" width="56" height="56" alt="Circle_Bolivia">](Circle_Bolivia.svg) | Circle_Bolivia | [Circle_Bolivia.svg](Circle_Bolivia.svg) |
+| [<img src="Circle_Bonaire_Sint_Eustatius_and_Saba.svg" width="56" height="56" alt="Circle_Bonaire_Sint_Eustatius_and_Saba">](Circle_Bonaire_Sint_Eustatius_and_Saba.svg) | Circle_Bonaire_Sint_Eustatius_and_Saba | [Circle_Bonaire_Sint_Eustatius_and_Saba.svg](Circle_Bonaire_Sint_Eustatius_and_Saba.svg) |
+| [<img src="Circle_Bosnia_and_Herzegovina.svg" width="56" height="56" alt="Circle_Bosnia_and_Herzegovina">](Circle_Bosnia_and_Herzegovina.svg) | Circle_Bosnia_and_Herzegovina | [Circle_Bosnia_and_Herzegovina.svg](Circle_Bosnia_and_Herzegovina.svg) |
+| [<img src="Circle_Botswana.svg" width="56" height="56" alt="Circle_Botswana">](Circle_Botswana.svg) | Circle_Botswana | [Circle_Botswana.svg](Circle_Botswana.svg) |
+| [<img src="Circle_Bouvet_Island.svg" width="56" height="56" alt="Circle_Bouvet_Island">](Circle_Bouvet_Island.svg) | Circle_Bouvet_Island | [Circle_Bouvet_Island.svg](Circle_Bouvet_Island.svg) |
+| [<img src="Circle_Brazil.svg" width="56" height="56" alt="Circle_Brazil">](Circle_Brazil.svg) | Circle_Brazil | [Circle_Brazil.svg](Circle_Brazil.svg) |
+| [<img src="Circle_British_Indian_Ocean_Territory.svg" width="56" height="56" alt="Circle_British_Indian_Ocean_Territory">](Circle_British_Indian_Ocean_Territory.svg) | Circle_British_Indian_Ocean_Territory | [Circle_British_Indian_Ocean_Territory.svg](Circle_British_Indian_Ocean_Territory.svg) |
+| [<img src="Circle_Brunei_Darussalam.svg" width="56" height="56" alt="Circle_Brunei_Darussalam">](Circle_Brunei_Darussalam.svg) | Circle_Brunei_Darussalam | [Circle_Brunei_Darussalam.svg](Circle_Brunei_Darussalam.svg) |
+| [<img src="Circle_Bulgaria.svg" width="56" height="56" alt="Circle_Bulgaria">](Circle_Bulgaria.svg) | Circle_Bulgaria | [Circle_Bulgaria.svg](Circle_Bulgaria.svg) |
+| [<img src="Circle_Burkina_Faso.svg" width="56" height="56" alt="Circle_Burkina_Faso">](Circle_Burkina_Faso.svg) | Circle_Burkina_Faso | [Circle_Burkina_Faso.svg](Circle_Burkina_Faso.svg) |
+| [<img src="Circle_Burundi.svg" width="56" height="56" alt="Circle_Burundi">](Circle_Burundi.svg) | Circle_Burundi | [Circle_Burundi.svg](Circle_Burundi.svg) |
+| [<img src="Circle_C_te_d_Ivoire.svg" width="56" height="56" alt="Circle_C_te_d_Ivoire">](Circle_C_te_d_Ivoire.svg) | Circle_C_te_d_Ivoire | [Circle_C_te_d_Ivoire.svg](Circle_C_te_d_Ivoire.svg) |
+| [<img src="Circle_Cabo_Verde.svg" width="56" height="56" alt="Circle_Cabo_Verde">](Circle_Cabo_Verde.svg) | Circle_Cabo_Verde | [Circle_Cabo_Verde.svg](Circle_Cabo_Verde.svg) |
+| [<img src="Circle_Cambodia.svg" width="56" height="56" alt="Circle_Cambodia">](Circle_Cambodia.svg) | Circle_Cambodia | [Circle_Cambodia.svg](Circle_Cambodia.svg) |
+| [<img src="Circle_Cameroon.svg" width="56" height="56" alt="Circle_Cameroon">](Circle_Cameroon.svg) | Circle_Cameroon | [Circle_Cameroon.svg](Circle_Cameroon.svg) |
+| [<img src="Circle_Canada.svg" width="56" height="56" alt="Circle_Canada">](Circle_Canada.svg) | Circle_Canada | [Circle_Canada.svg](Circle_Canada.svg) |
+| [<img src="Circle_Canary_Islands.svg" width="56" height="56" alt="Circle_Canary_Islands">](Circle_Canary_Islands.svg) | Circle_Canary_Islands | [Circle_Canary_Islands.svg](Circle_Canary_Islands.svg) |
+| [<img src="Circle_Catalonia.svg" width="56" height="56" alt="Circle_Catalonia">](Circle_Catalonia.svg) | Circle_Catalonia | [Circle_Catalonia.svg](Circle_Catalonia.svg) |
+| [<img src="Circle_Cayman_Islands.svg" width="56" height="56" alt="Circle_Cayman_Islands">](Circle_Cayman_Islands.svg) | Circle_Cayman_Islands | [Circle_Cayman_Islands.svg](Circle_Cayman_Islands.svg) |
+| [<img src="Circle_Central_African_Republic.svg" width="56" height="56" alt="Circle_Central_African_Republic">](Circle_Central_African_Republic.svg) | Circle_Central_African_Republic | [Circle_Central_African_Republic.svg](Circle_Central_African_Republic.svg) |
+| [<img src="Circle_Central_European_Free_Trade_Agreement.svg" width="56" height="56" alt="Circle_Central_European_Free_Trade_Agreement">](Circle_Central_European_Free_Trade_Agreement.svg) | Circle_Central_European_Free_Trade_Agreement | [Circle_Central_European_Free_Trade_Agreement.svg](Circle_Central_European_Free_Trade_Agreement.svg) |
+| [<img src="Circle_Chad.svg" width="56" height="56" alt="Circle_Chad">](Circle_Chad.svg) | Circle_Chad | [Circle_Chad.svg](Circle_Chad.svg) |
+| [<img src="Circle_Chile.svg" width="56" height="56" alt="Circle_Chile">](Circle_Chile.svg) | Circle_Chile | [Circle_Chile.svg](Circle_Chile.svg) |
+| [<img src="Circle_China.svg" width="56" height="56" alt="Circle_China">](Circle_China.svg) | Circle_China | [Circle_China.svg](Circle_China.svg) |
+| [<img src="Circle_China_Taiwan.svg" width="56" height="56" alt="Circle_China_Taiwan">](Circle_China_Taiwan.svg) | Circle_China_Taiwan | [Circle_China_Taiwan.svg](Circle_China_Taiwan.svg) |
+| [<img src="Circle_China_Taiwan(1).svg" width="56" height="56" alt="Circle_China_Taiwan(1)">](Circle_China_Taiwan(1).svg) | Circle_China_Taiwan(1) | [Circle_China_Taiwan(1).svg](Circle_China_Taiwan(1).svg) |
+| [<img src="Circle_Christmas_Island.svg" width="56" height="56" alt="Circle_Christmas_Island">](Circle_Christmas_Island.svg) | Circle_Christmas_Island | [Circle_Christmas_Island.svg](Circle_Christmas_Island.svg) |
+| [<img src="Circle_Clipperton_Island.svg" width="56" height="56" alt="Circle_Clipperton_Island">](Circle_Clipperton_Island.svg) | Circle_Clipperton_Island | [Circle_Clipperton_Island.svg](Circle_Clipperton_Island.svg) |
+| [<img src="Circle_Cocos_Keeling_Islands.svg" width="56" height="56" alt="Circle_Cocos_Keeling_Islands">](Circle_Cocos_Keeling_Islands.svg) | Circle_Cocos_Keeling_Islands | [Circle_Cocos_Keeling_Islands.svg](Circle_Cocos_Keeling_Islands.svg) |
+| [<img src="Circle_Colombia.svg" width="56" height="56" alt="Circle_Colombia">](Circle_Colombia.svg) | Circle_Colombia | [Circle_Colombia.svg](Circle_Colombia.svg) |
+| [<img src="Circle_Comoros.svg" width="56" height="56" alt="Circle_Comoros">](Circle_Comoros.svg) | Circle_Comoros | [Circle_Comoros.svg](Circle_Comoros.svg) |
+| [<img src="Circle_Cook_Islands.svg" width="56" height="56" alt="Circle_Cook_Islands">](Circle_Cook_Islands.svg) | Circle_Cook_Islands | [Circle_Cook_Islands.svg](Circle_Cook_Islands.svg) |
+| [<img src="Circle_Costa_Rica.svg" width="56" height="56" alt="Circle_Costa_Rica">](Circle_Costa_Rica.svg) | Circle_Costa_Rica | [Circle_Costa_Rica.svg](Circle_Costa_Rica.svg) |
+| [<img src="Circle_Croatia.svg" width="56" height="56" alt="Circle_Croatia">](Circle_Croatia.svg) | Circle_Croatia | [Circle_Croatia.svg](Circle_Croatia.svg) |
+| [<img src="Circle_Cuba.svg" width="56" height="56" alt="Circle_Cuba">](Circle_Cuba.svg) | Circle_Cuba | [Circle_Cuba.svg](Circle_Cuba.svg) |
+| [<img src="Circle_Cura_ao.svg" width="56" height="56" alt="Circle_Cura_ao">](Circle_Cura_ao.svg) | Circle_Cura_ao | [Circle_Cura_ao.svg](Circle_Cura_ao.svg) |
+| [<img src="Circle_Cyprus.svg" width="56" height="56" alt="Circle_Cyprus">](Circle_Cyprus.svg) | Circle_Cyprus | [Circle_Cyprus.svg](Circle_Cyprus.svg) |
+| [<img src="Circle_Czechia.svg" width="56" height="56" alt="Circle_Czechia">](Circle_Czechia.svg) | Circle_Czechia | [Circle_Czechia.svg](Circle_Czechia.svg) |
+| [<img src="Circle_Democratic_Republic_of_the_Congo.svg" width="56" height="56" alt="Circle_Democratic_Republic_of_the_Congo">](Circle_Democratic_Republic_of_the_Congo.svg) | Circle_Democratic_Republic_of_the_Congo | [Circle_Democratic_Republic_of_the_Congo.svg](Circle_Democratic_Republic_of_the_Congo.svg) |
+| [<img src="Circle_Denmark.svg" width="56" height="56" alt="Circle_Denmark">](Circle_Denmark.svg) | Circle_Denmark | [Circle_Denmark.svg](Circle_Denmark.svg) |
+| [<img src="Circle_Diego_Garcia.svg" width="56" height="56" alt="Circle_Diego_Garcia">](Circle_Diego_Garcia.svg) | Circle_Diego_Garcia | [Circle_Diego_Garcia.svg](Circle_Diego_Garcia.svg) |
+| [<img src="Circle_Djibouti.svg" width="56" height="56" alt="Circle_Djibouti">](Circle_Djibouti.svg) | Circle_Djibouti | [Circle_Djibouti.svg](Circle_Djibouti.svg) |
+| [<img src="Circle_Dominica.svg" width="56" height="56" alt="Circle_Dominica">](Circle_Dominica.svg) | Circle_Dominica | [Circle_Dominica.svg](Circle_Dominica.svg) |
+| [<img src="Circle_Dominican_Republic.svg" width="56" height="56" alt="Circle_Dominican_Republic">](Circle_Dominican_Republic.svg) | Circle_Dominican_Republic | [Circle_Dominican_Republic.svg](Circle_Dominican_Republic.svg) |
+| [<img src="Circle_East_African_Community.svg" width="56" height="56" alt="Circle_East_African_Community">](Circle_East_African_Community.svg) | Circle_East_African_Community | [Circle_East_African_Community.svg](Circle_East_African_Community.svg) |
+| [<img src="Circle_Ecuador.svg" width="56" height="56" alt="Circle_Ecuador">](Circle_Ecuador.svg) | Circle_Ecuador | [Circle_Ecuador.svg](Circle_Ecuador.svg) |
+| [<img src="Circle_Egypt.svg" width="56" height="56" alt="Circle_Egypt">](Circle_Egypt.svg) | Circle_Egypt | [Circle_Egypt.svg](Circle_Egypt.svg) |
+| [<img src="Circle_El_Salvador.svg" width="56" height="56" alt="Circle_El_Salvador">](Circle_El_Salvador.svg) | Circle_El_Salvador | [Circle_El_Salvador.svg](Circle_El_Salvador.svg) |
+| [<img src="Circle_England.svg" width="56" height="56" alt="Circle_England">](Circle_England.svg) | Circle_England | [Circle_England.svg](Circle_England.svg) |
+| [<img src="Circle_Equatorial_Guinea.svg" width="56" height="56" alt="Circle_Equatorial_Guinea">](Circle_Equatorial_Guinea.svg) | Circle_Equatorial_Guinea | [Circle_Equatorial_Guinea.svg](Circle_Equatorial_Guinea.svg) |
+| [<img src="Circle_Eritrea.svg" width="56" height="56" alt="Circle_Eritrea">](Circle_Eritrea.svg) | Circle_Eritrea | [Circle_Eritrea.svg](Circle_Eritrea.svg) |
+| [<img src="Circle_Estonia.svg" width="56" height="56" alt="Circle_Estonia">](Circle_Estonia.svg) | Circle_Estonia | [Circle_Estonia.svg](Circle_Estonia.svg) |
+| [<img src="Circle_Eswatini.svg" width="56" height="56" alt="Circle_Eswatini">](Circle_Eswatini.svg) | Circle_Eswatini | [Circle_Eswatini.svg](Circle_Eswatini.svg) |
+| [<img src="Circle_Ethiopia.svg" width="56" height="56" alt="Circle_Ethiopia">](Circle_Ethiopia.svg) | Circle_Ethiopia | [Circle_Ethiopia.svg](Circle_Ethiopia.svg) |
+| [<img src="Circle_European_Union.svg" width="56" height="56" alt="Circle_European_Union">](Circle_European_Union.svg) | Circle_European_Union | [Circle_European_Union.svg](Circle_European_Union.svg) |
+| [<img src="Circle_Falkland_Islands.svg" width="56" height="56" alt="Circle_Falkland_Islands">](Circle_Falkland_Islands.svg) | Circle_Falkland_Islands | [Circle_Falkland_Islands.svg](Circle_Falkland_Islands.svg) |
+| [<img src="Circle_Faroe_Islands.svg" width="56" height="56" alt="Circle_Faroe_Islands">](Circle_Faroe_Islands.svg) | Circle_Faroe_Islands | [Circle_Faroe_Islands.svg](Circle_Faroe_Islands.svg) |
+| [<img src="Circle_Federated_States_of_Micronesia.svg" width="56" height="56" alt="Circle_Federated_States_of_Micronesia">](Circle_Federated_States_of_Micronesia.svg) | Circle_Federated_States_of_Micronesia | [Circle_Federated_States_of_Micronesia.svg](Circle_Federated_States_of_Micronesia.svg) |
+| [<img src="Circle_Fiji.svg" width="56" height="56" alt="Circle_Fiji">](Circle_Fiji.svg) | Circle_Fiji | [Circle_Fiji.svg](Circle_Fiji.svg) |
+| [<img src="Circle_Finland.svg" width="56" height="56" alt="Circle_Finland">](Circle_Finland.svg) | Circle_Finland | [Circle_Finland.svg](Circle_Finland.svg) |
+| [<img src="Circle_France.svg" width="56" height="56" alt="Circle_France">](Circle_France.svg) | Circle_France | [Circle_France.svg](Circle_France.svg) |
+| [<img src="Circle_French_Guiana.svg" width="56" height="56" alt="Circle_French_Guiana">](Circle_French_Guiana.svg) | Circle_French_Guiana | [Circle_French_Guiana.svg](Circle_French_Guiana.svg) |
+| [<img src="Circle_French_Polynesia.svg" width="56" height="56" alt="Circle_French_Polynesia">](Circle_French_Polynesia.svg) | Circle_French_Polynesia | [Circle_French_Polynesia.svg](Circle_French_Polynesia.svg) |
+| [<img src="Circle_French_Southern_Territories.svg" width="56" height="56" alt="Circle_French_Southern_Territories">](Circle_French_Southern_Territories.svg) | Circle_French_Southern_Territories | [Circle_French_Southern_Territories.svg](Circle_French_Southern_Territories.svg) |
+| [<img src="Circle_Gabon.svg" width="56" height="56" alt="Circle_Gabon">](Circle_Gabon.svg) | Circle_Gabon | [Circle_Gabon.svg](Circle_Gabon.svg) |
+| [<img src="Circle_Galicia.svg" width="56" height="56" alt="Circle_Galicia">](Circle_Galicia.svg) | Circle_Galicia | [Circle_Galicia.svg](Circle_Galicia.svg) |
+| [<img src="Circle_Gambia.svg" width="56" height="56" alt="Circle_Gambia">](Circle_Gambia.svg) | Circle_Gambia | [Circle_Gambia.svg](Circle_Gambia.svg) |
+| [<img src="Circle_Georgia.svg" width="56" height="56" alt="Circle_Georgia">](Circle_Georgia.svg) | Circle_Georgia | [Circle_Georgia.svg](Circle_Georgia.svg) |
+| [<img src="Circle_Germany.svg" width="56" height="56" alt="Circle_Germany">](Circle_Germany.svg) | Circle_Germany | [Circle_Germany.svg](Circle_Germany.svg) |
+| [<img src="Circle_Ghana.svg" width="56" height="56" alt="Circle_Ghana">](Circle_Ghana.svg) | Circle_Ghana | [Circle_Ghana.svg](Circle_Ghana.svg) |
+| [<img src="Circle_Gibraltar.svg" width="56" height="56" alt="Circle_Gibraltar">](Circle_Gibraltar.svg) | Circle_Gibraltar | [Circle_Gibraltar.svg](Circle_Gibraltar.svg) |
+| [<img src="Circle_Greece.svg" width="56" height="56" alt="Circle_Greece">](Circle_Greece.svg) | Circle_Greece | [Circle_Greece.svg](Circle_Greece.svg) |
+| [<img src="Circle_Greenland.svg" width="56" height="56" alt="Circle_Greenland">](Circle_Greenland.svg) | Circle_Greenland | [Circle_Greenland.svg](Circle_Greenland.svg) |
+| [<img src="Circle_Grenada.svg" width="56" height="56" alt="Circle_Grenada">](Circle_Grenada.svg) | Circle_Grenada | [Circle_Grenada.svg](Circle_Grenada.svg) |
+| [<img src="Circle_Guadeloupe.svg" width="56" height="56" alt="Circle_Guadeloupe">](Circle_Guadeloupe.svg) | Circle_Guadeloupe | [Circle_Guadeloupe.svg](Circle_Guadeloupe.svg) |
+| [<img src="Circle_Guam.svg" width="56" height="56" alt="Circle_Guam">](Circle_Guam.svg) | Circle_Guam | [Circle_Guam.svg](Circle_Guam.svg) |
+| [<img src="Circle_Guatemala.svg" width="56" height="56" alt="Circle_Guatemala">](Circle_Guatemala.svg) | Circle_Guatemala | [Circle_Guatemala.svg](Circle_Guatemala.svg) |
+| [<img src="Circle_Guernsey.svg" width="56" height="56" alt="Circle_Guernsey">](Circle_Guernsey.svg) | Circle_Guernsey | [Circle_Guernsey.svg](Circle_Guernsey.svg) |
+| [<img src="Circle_Guinea.svg" width="56" height="56" alt="Circle_Guinea">](Circle_Guinea.svg) | Circle_Guinea | [Circle_Guinea.svg](Circle_Guinea.svg) |
+| [<img src="Circle_Guinea_Bissau.svg" width="56" height="56" alt="Circle_Guinea_Bissau">](Circle_Guinea_Bissau.svg) | Circle_Guinea_Bissau | [Circle_Guinea_Bissau.svg](Circle_Guinea_Bissau.svg) |
+| [<img src="Circle_Guyana.svg" width="56" height="56" alt="Circle_Guyana">](Circle_Guyana.svg) | Circle_Guyana | [Circle_Guyana.svg](Circle_Guyana.svg) |
+| [<img src="Circle_Haiti.svg" width="56" height="56" alt="Circle_Haiti">](Circle_Haiti.svg) | Circle_Haiti | [Circle_Haiti.svg](Circle_Haiti.svg) |
+| [<img src="Circle_Heard_Island_and_McDonald_Islands.svg" width="56" height="56" alt="Circle_Heard_Island_and_McDonald_Islands">](Circle_Heard_Island_and_McDonald_Islands.svg) | Circle_Heard_Island_and_McDonald_Islands | [Circle_Heard_Island_and_McDonald_Islands.svg](Circle_Heard_Island_and_McDonald_Islands.svg) |
+| [<img src="Circle_Holy_See.svg" width="56" height="56" alt="Circle_Holy_See">](Circle_Holy_See.svg) | Circle_Holy_See | [Circle_Holy_See.svg](Circle_Holy_See.svg) |
+| [<img src="Circle_Honduras.svg" width="56" height="56" alt="Circle_Honduras">](Circle_Honduras.svg) | Circle_Honduras | [Circle_Honduras.svg](Circle_Honduras.svg) |
+| [<img src="Circle_Hong_Kong.svg" width="56" height="56" alt="Circle_Hong_Kong">](Circle_Hong_Kong.svg) | Circle_Hong_Kong | [Circle_Hong_Kong.svg](Circle_Hong_Kong.svg) |
+| [<img src="Circle_Hungary.svg" width="56" height="56" alt="Circle_Hungary">](Circle_Hungary.svg) | Circle_Hungary | [Circle_Hungary.svg](Circle_Hungary.svg) |
+| [<img src="Circle_Iceland.svg" width="56" height="56" alt="Circle_Iceland">](Circle_Iceland.svg) | Circle_Iceland | [Circle_Iceland.svg](Circle_Iceland.svg) |
+| [<img src="Circle_India.svg" width="56" height="56" alt="Circle_India">](Circle_India.svg) | Circle_India | [Circle_India.svg](Circle_India.svg) |
+| [<img src="Circle_Indonesia.svg" width="56" height="56" alt="Circle_Indonesia">](Circle_Indonesia.svg) | Circle_Indonesia | [Circle_Indonesia.svg](Circle_Indonesia.svg) |
+| [<img src="Circle_Iran.svg" width="56" height="56" alt="Circle_Iran">](Circle_Iran.svg) | Circle_Iran | [Circle_Iran.svg](Circle_Iran.svg) |
+| [<img src="Circle_Iraq.svg" width="56" height="56" alt="Circle_Iraq">](Circle_Iraq.svg) | Circle_Iraq | [Circle_Iraq.svg](Circle_Iraq.svg) |
+| [<img src="Circle_Ireland.svg" width="56" height="56" alt="Circle_Ireland">](Circle_Ireland.svg) | Circle_Ireland | [Circle_Ireland.svg](Circle_Ireland.svg) |
+| [<img src="Circle_Isle_of_Man.svg" width="56" height="56" alt="Circle_Isle_of_Man">](Circle_Isle_of_Man.svg) | Circle_Isle_of_Man | [Circle_Isle_of_Man.svg](Circle_Isle_of_Man.svg) |
+| [<img src="Circle_Israel.svg" width="56" height="56" alt="Circle_Israel">](Circle_Israel.svg) | Circle_Israel | [Circle_Israel.svg](Circle_Israel.svg) |
+| [<img src="Circle_Italy.svg" width="56" height="56" alt="Circle_Italy">](Circle_Italy.svg) | Circle_Italy | [Circle_Italy.svg](Circle_Italy.svg) |
+| [<img src="Circle_Jamaica.svg" width="56" height="56" alt="Circle_Jamaica">](Circle_Jamaica.svg) | Circle_Jamaica | [Circle_Jamaica.svg](Circle_Jamaica.svg) |
+| [<img src="Circle_Japan.svg" width="56" height="56" alt="Circle_Japan">](Circle_Japan.svg) | Circle_Japan | [Circle_Japan.svg](Circle_Japan.svg) |
+| [<img src="Circle_Jersey.svg" width="56" height="56" alt="Circle_Jersey">](Circle_Jersey.svg) | Circle_Jersey | [Circle_Jersey.svg](Circle_Jersey.svg) |
+| [<img src="Circle_Jordan.svg" width="56" height="56" alt="Circle_Jordan">](Circle_Jordan.svg) | Circle_Jordan | [Circle_Jordan.svg](Circle_Jordan.svg) |
+| [<img src="Circle_Kazakhstan.svg" width="56" height="56" alt="Circle_Kazakhstan">](Circle_Kazakhstan.svg) | Circle_Kazakhstan | [Circle_Kazakhstan.svg](Circle_Kazakhstan.svg) |
+| [<img src="Circle_Kenya.svg" width="56" height="56" alt="Circle_Kenya">](Circle_Kenya.svg) | Circle_Kenya | [Circle_Kenya.svg](Circle_Kenya.svg) |
+| [<img src="Circle_Kiribati.svg" width="56" height="56" alt="Circle_Kiribati">](Circle_Kiribati.svg) | Circle_Kiribati | [Circle_Kiribati.svg](Circle_Kiribati.svg) |
+| [<img src="Circle_Kosovo.svg" width="56" height="56" alt="Circle_Kosovo">](Circle_Kosovo.svg) | Circle_Kosovo | [Circle_Kosovo.svg](Circle_Kosovo.svg) |
+| [<img src="Circle_Kuwait.svg" width="56" height="56" alt="Circle_Kuwait">](Circle_Kuwait.svg) | Circle_Kuwait | [Circle_Kuwait.svg](Circle_Kuwait.svg) |
+| [<img src="Circle_Kyrgyzstan.svg" width="56" height="56" alt="Circle_Kyrgyzstan">](Circle_Kyrgyzstan.svg) | Circle_Kyrgyzstan | [Circle_Kyrgyzstan.svg](Circle_Kyrgyzstan.svg) |
+| [<img src="Circle_Laos.svg" width="56" height="56" alt="Circle_Laos">](Circle_Laos.svg) | Circle_Laos | [Circle_Laos.svg](Circle_Laos.svg) |
+| [<img src="Circle_Latvia.svg" width="56" height="56" alt="Circle_Latvia">](Circle_Latvia.svg) | Circle_Latvia | [Circle_Latvia.svg](Circle_Latvia.svg) |
+| [<img src="Circle_League_of_Arab_States.svg" width="56" height="56" alt="Circle_League_of_Arab_States">](Circle_League_of_Arab_States.svg) | Circle_League_of_Arab_States | [Circle_League_of_Arab_States.svg](Circle_League_of_Arab_States.svg) |
+| [<img src="Circle_Lebanon.svg" width="56" height="56" alt="Circle_Lebanon">](Circle_Lebanon.svg) | Circle_Lebanon | [Circle_Lebanon.svg](Circle_Lebanon.svg) |
+| [<img src="Circle_Lesotho.svg" width="56" height="56" alt="Circle_Lesotho">](Circle_Lesotho.svg) | Circle_Lesotho | [Circle_Lesotho.svg](Circle_Lesotho.svg) |
+| [<img src="Circle_Liberia.svg" width="56" height="56" alt="Circle_Liberia">](Circle_Liberia.svg) | Circle_Liberia | [Circle_Liberia.svg](Circle_Liberia.svg) |
+| [<img src="Circle_Libya.svg" width="56" height="56" alt="Circle_Libya">](Circle_Libya.svg) | Circle_Libya | [Circle_Libya.svg](Circle_Libya.svg) |
+| [<img src="Circle_Liechtenstein.svg" width="56" height="56" alt="Circle_Liechtenstein">](Circle_Liechtenstein.svg) | Circle_Liechtenstein | [Circle_Liechtenstein.svg](Circle_Liechtenstein.svg) |
+| [<img src="Circle_Lithuania.svg" width="56" height="56" alt="Circle_Lithuania">](Circle_Lithuania.svg) | Circle_Lithuania | [Circle_Lithuania.svg](Circle_Lithuania.svg) |
+| [<img src="Circle_Luxembourg.svg" width="56" height="56" alt="Circle_Luxembourg">](Circle_Luxembourg.svg) | Circle_Luxembourg | [Circle_Luxembourg.svg](Circle_Luxembourg.svg) |
+| [<img src="Circle_Macau.svg" width="56" height="56" alt="Circle_Macau">](Circle_Macau.svg) | Circle_Macau | [Circle_Macau.svg](Circle_Macau.svg) |
+| [<img src="Circle_Madagascar.svg" width="56" height="56" alt="Circle_Madagascar">](Circle_Madagascar.svg) | Circle_Madagascar | [Circle_Madagascar.svg](Circle_Madagascar.svg) |
+| [<img src="Circle_Malawi.svg" width="56" height="56" alt="Circle_Malawi">](Circle_Malawi.svg) | Circle_Malawi | [Circle_Malawi.svg](Circle_Malawi.svg) |
+| [<img src="Circle_Malaysia.svg" width="56" height="56" alt="Circle_Malaysia">](Circle_Malaysia.svg) | Circle_Malaysia | [Circle_Malaysia.svg](Circle_Malaysia.svg) |
+| [<img src="Circle_Maldives.svg" width="56" height="56" alt="Circle_Maldives">](Circle_Maldives.svg) | Circle_Maldives | [Circle_Maldives.svg](Circle_Maldives.svg) |
+| [<img src="Circle_Mali.svg" width="56" height="56" alt="Circle_Mali">](Circle_Mali.svg) | Circle_Mali | [Circle_Mali.svg](Circle_Mali.svg) |
+| [<img src="Circle_Malta.svg" width="56" height="56" alt="Circle_Malta">](Circle_Malta.svg) | Circle_Malta | [Circle_Malta.svg](Circle_Malta.svg) |
+| [<img src="Circle_Marshall_Islands.svg" width="56" height="56" alt="Circle_Marshall_Islands">](Circle_Marshall_Islands.svg) | Circle_Marshall_Islands | [Circle_Marshall_Islands.svg](Circle_Marshall_Islands.svg) |
+| [<img src="Circle_Martinique.svg" width="56" height="56" alt="Circle_Martinique">](Circle_Martinique.svg) | Circle_Martinique | [Circle_Martinique.svg](Circle_Martinique.svg) |
+| [<img src="Circle_Mauritania.svg" width="56" height="56" alt="Circle_Mauritania">](Circle_Mauritania.svg) | Circle_Mauritania | [Circle_Mauritania.svg](Circle_Mauritania.svg) |
+| [<img src="Circle_Mauritius.svg" width="56" height="56" alt="Circle_Mauritius">](Circle_Mauritius.svg) | Circle_Mauritius | [Circle_Mauritius.svg](Circle_Mauritius.svg) |
+| [<img src="Circle_Mayotte.svg" width="56" height="56" alt="Circle_Mayotte">](Circle_Mayotte.svg) | Circle_Mayotte | [Circle_Mayotte.svg](Circle_Mayotte.svg) |
+| [<img src="Circle_Mexico.svg" width="56" height="56" alt="Circle_Mexico">](Circle_Mexico.svg) | Circle_Mexico | [Circle_Mexico.svg](Circle_Mexico.svg) |
+| [<img src="Circle_Moldova.svg" width="56" height="56" alt="Circle_Moldova">](Circle_Moldova.svg) | Circle_Moldova | [Circle_Moldova.svg](Circle_Moldova.svg) |
+| [<img src="Circle_Monaco.svg" width="56" height="56" alt="Circle_Monaco">](Circle_Monaco.svg) | Circle_Monaco | [Circle_Monaco.svg](Circle_Monaco.svg) |
+| [<img src="Circle_Mongolia.svg" width="56" height="56" alt="Circle_Mongolia">](Circle_Mongolia.svg) | Circle_Mongolia | [Circle_Mongolia.svg](Circle_Mongolia.svg) |
+| [<img src="Circle_Montenegro.svg" width="56" height="56" alt="Circle_Montenegro">](Circle_Montenegro.svg) | Circle_Montenegro | [Circle_Montenegro.svg](Circle_Montenegro.svg) |
+| [<img src="Circle_Montserrat.svg" width="56" height="56" alt="Circle_Montserrat">](Circle_Montserrat.svg) | Circle_Montserrat | [Circle_Montserrat.svg](Circle_Montserrat.svg) |
+| [<img src="Circle_Morocco.svg" width="56" height="56" alt="Circle_Morocco">](Circle_Morocco.svg) | Circle_Morocco | [Circle_Morocco.svg](Circle_Morocco.svg) |
+| [<img src="Circle_Mozambique.svg" width="56" height="56" alt="Circle_Mozambique">](Circle_Mozambique.svg) | Circle_Mozambique | [Circle_Mozambique.svg](Circle_Mozambique.svg) |
+| [<img src="Circle_Myanmar.svg" width="56" height="56" alt="Circle_Myanmar">](Circle_Myanmar.svg) | Circle_Myanmar | [Circle_Myanmar.svg](Circle_Myanmar.svg) |
+| [<img src="Circle_Namibia.svg" width="56" height="56" alt="Circle_Namibia">](Circle_Namibia.svg) | Circle_Namibia | [Circle_Namibia.svg](Circle_Namibia.svg) |
+| [<img src="Circle_Nauru.svg" width="56" height="56" alt="Circle_Nauru">](Circle_Nauru.svg) | Circle_Nauru | [Circle_Nauru.svg](Circle_Nauru.svg) |
+| [<img src="Circle_Nepal.svg" width="56" height="56" alt="Circle_Nepal">](Circle_Nepal.svg) | Circle_Nepal | [Circle_Nepal.svg](Circle_Nepal.svg) |
+| [<img src="Circle_Netherlands.svg" width="56" height="56" alt="Circle_Netherlands">](Circle_Netherlands.svg) | Circle_Netherlands | [Circle_Netherlands.svg](Circle_Netherlands.svg) |
+| [<img src="Circle_New_Caledonia.svg" width="56" height="56" alt="Circle_New_Caledonia">](Circle_New_Caledonia.svg) | Circle_New_Caledonia | [Circle_New_Caledonia.svg](Circle_New_Caledonia.svg) |
+| [<img src="Circle_New_Zealand.svg" width="56" height="56" alt="Circle_New_Zealand">](Circle_New_Zealand.svg) | Circle_New_Zealand | [Circle_New_Zealand.svg](Circle_New_Zealand.svg) |
+| [<img src="Circle_Nicaragua.svg" width="56" height="56" alt="Circle_Nicaragua">](Circle_Nicaragua.svg) | Circle_Nicaragua | [Circle_Nicaragua.svg](Circle_Nicaragua.svg) |
+| [<img src="Circle_Niger.svg" width="56" height="56" alt="Circle_Niger">](Circle_Niger.svg) | Circle_Niger | [Circle_Niger.svg](Circle_Niger.svg) |
+| [<img src="Circle_Nigeria.svg" width="56" height="56" alt="Circle_Nigeria">](Circle_Nigeria.svg) | Circle_Nigeria | [Circle_Nigeria.svg](Circle_Nigeria.svg) |
+| [<img src="Circle_Niue.svg" width="56" height="56" alt="Circle_Niue">](Circle_Niue.svg) | Circle_Niue | [Circle_Niue.svg](Circle_Niue.svg) |
+| [<img src="Circle_Norfolk_Island.svg" width="56" height="56" alt="Circle_Norfolk_Island">](Circle_Norfolk_Island.svg) | Circle_Norfolk_Island | [Circle_Norfolk_Island.svg](Circle_Norfolk_Island.svg) |
+| [<img src="Circle_North_Korea.svg" width="56" height="56" alt="Circle_North_Korea">](Circle_North_Korea.svg) | Circle_North_Korea | [Circle_North_Korea.svg](Circle_North_Korea.svg) |
+| [<img src="Circle_North_Macedonia.svg" width="56" height="56" alt="Circle_North_Macedonia">](Circle_North_Macedonia.svg) | Circle_North_Macedonia | [Circle_North_Macedonia.svg](Circle_North_Macedonia.svg) |
+| [<img src="Circle_Northern_Ireland.svg" width="56" height="56" alt="Circle_Northern_Ireland">](Circle_Northern_Ireland.svg) | Circle_Northern_Ireland | [Circle_Northern_Ireland.svg](Circle_Northern_Ireland.svg) |
+| [<img src="Circle_Northern_Mariana_Islands.svg" width="56" height="56" alt="Circle_Northern_Mariana_Islands">](Circle_Northern_Mariana_Islands.svg) | Circle_Northern_Mariana_Islands | [Circle_Northern_Mariana_Islands.svg](Circle_Northern_Mariana_Islands.svg) |
+| [<img src="Circle_Norway.svg" width="56" height="56" alt="Circle_Norway">](Circle_Norway.svg) | Circle_Norway | [Circle_Norway.svg](Circle_Norway.svg) |
+| [<img src="Circle_Oman.svg" width="56" height="56" alt="Circle_Oman">](Circle_Oman.svg) | Circle_Oman | [Circle_Oman.svg](Circle_Oman.svg) |
+| [<img src="Circle_Pacific_Community.svg" width="56" height="56" alt="Circle_Pacific_Community">](Circle_Pacific_Community.svg) | Circle_Pacific_Community | [Circle_Pacific_Community.svg](Circle_Pacific_Community.svg) |
+| [<img src="Circle_Pakistan.svg" width="56" height="56" alt="Circle_Pakistan">](Circle_Pakistan.svg) | Circle_Pakistan | [Circle_Pakistan.svg](Circle_Pakistan.svg) |
+| [<img src="Circle_Palau.svg" width="56" height="56" alt="Circle_Palau">](Circle_Palau.svg) | Circle_Palau | [Circle_Palau.svg](Circle_Palau.svg) |
+| [<img src="Circle_Panama.svg" width="56" height="56" alt="Circle_Panama">](Circle_Panama.svg) | Circle_Panama | [Circle_Panama.svg](Circle_Panama.svg) |
+| [<img src="Circle_Papua_New_Guinea.svg" width="56" height="56" alt="Circle_Papua_New_Guinea">](Circle_Papua_New_Guinea.svg) | Circle_Papua_New_Guinea | [Circle_Papua_New_Guinea.svg](Circle_Papua_New_Guinea.svg) |
+| [<img src="Circle_Paraguay.svg" width="56" height="56" alt="Circle_Paraguay">](Circle_Paraguay.svg) | Circle_Paraguay | [Circle_Paraguay.svg](Circle_Paraguay.svg) |
+| [<img src="Circle_Peru.svg" width="56" height="56" alt="Circle_Peru">](Circle_Peru.svg) | Circle_Peru | [Circle_Peru.svg](Circle_Peru.svg) |
+| [<img src="Circle_Philippines.svg" width="56" height="56" alt="Circle_Philippines">](Circle_Philippines.svg) | Circle_Philippines | [Circle_Philippines.svg](Circle_Philippines.svg) |
+| [<img src="Circle_Pitcairn.svg" width="56" height="56" alt="Circle_Pitcairn">](Circle_Pitcairn.svg) | Circle_Pitcairn | [Circle_Pitcairn.svg](Circle_Pitcairn.svg) |
+| [<img src="Circle_Poland.svg" width="56" height="56" alt="Circle_Poland">](Circle_Poland.svg) | Circle_Poland | [Circle_Poland.svg](Circle_Poland.svg) |
+| [<img src="Circle_Portugal.svg" width="56" height="56" alt="Circle_Portugal">](Circle_Portugal.svg) | Circle_Portugal | [Circle_Portugal.svg](Circle_Portugal.svg) |
+| [<img src="Circle_Puerto_Rico.svg" width="56" height="56" alt="Circle_Puerto_Rico">](Circle_Puerto_Rico.svg) | Circle_Puerto_Rico | [Circle_Puerto_Rico.svg](Circle_Puerto_Rico.svg) |
+| [<img src="Circle_Qatar.svg" width="56" height="56" alt="Circle_Qatar">](Circle_Qatar.svg) | Circle_Qatar | [Circle_Qatar.svg](Circle_Qatar.svg) |
+| [<img src="Circle_R_union.svg" width="56" height="56" alt="Circle_R_union">](Circle_R_union.svg) | Circle_R_union | [Circle_R_union.svg](Circle_R_union.svg) |
+| [<img src="Circle_Republic_of_the_Congo.svg" width="56" height="56" alt="Circle_Republic_of_the_Congo">](Circle_Republic_of_the_Congo.svg) | Circle_Republic_of_the_Congo | [Circle_Republic_of_the_Congo.svg](Circle_Republic_of_the_Congo.svg) |
+| [<img src="Circle_Romania.svg" width="56" height="56" alt="Circle_Romania">](Circle_Romania.svg) | Circle_Romania | [Circle_Romania.svg](Circle_Romania.svg) |
+| [<img src="Circle_Russia.svg" width="56" height="56" alt="Circle_Russia">](Circle_Russia.svg) | Circle_Russia | [Circle_Russia.svg](Circle_Russia.svg) |
+| [<img src="Circle_Rwanda.svg" width="56" height="56" alt="Circle_Rwanda">](Circle_Rwanda.svg) | Circle_Rwanda | [Circle_Rwanda.svg](Circle_Rwanda.svg) |
+| [<img src="Circle_Saint_Barth_lemy.svg" width="56" height="56" alt="Circle_Saint_Barth_lemy">](Circle_Saint_Barth_lemy.svg) | Circle_Saint_Barth_lemy | [Circle_Saint_Barth_lemy.svg](Circle_Saint_Barth_lemy.svg) |
+| [<img src="Circle_Saint_Helena.svg" width="56" height="56" alt="Circle_Saint_Helena">](Circle_Saint_Helena.svg) | Circle_Saint_Helena | [Circle_Saint_Helena.svg](Circle_Saint_Helena.svg) |
+| [<img src="Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg" width="56" height="56" alt="Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha">](Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) | Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha | [Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg](Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) |
+| [<img src="Circle_Saint_Kitts_and_Nevis.svg" width="56" height="56" alt="Circle_Saint_Kitts_and_Nevis">](Circle_Saint_Kitts_and_Nevis.svg) | Circle_Saint_Kitts_and_Nevis | [Circle_Saint_Kitts_and_Nevis.svg](Circle_Saint_Kitts_and_Nevis.svg) |
+| [<img src="Circle_Saint_Lucia.svg" width="56" height="56" alt="Circle_Saint_Lucia">](Circle_Saint_Lucia.svg) | Circle_Saint_Lucia | [Circle_Saint_Lucia.svg](Circle_Saint_Lucia.svg) |
+| [<img src="Circle_Saint_Martin.svg" width="56" height="56" alt="Circle_Saint_Martin">](Circle_Saint_Martin.svg) | Circle_Saint_Martin | [Circle_Saint_Martin.svg](Circle_Saint_Martin.svg) |
+| [<img src="Circle_Saint_Pierre_and_Miquelon.svg" width="56" height="56" alt="Circle_Saint_Pierre_and_Miquelon">](Circle_Saint_Pierre_and_Miquelon.svg) | Circle_Saint_Pierre_and_Miquelon | [Circle_Saint_Pierre_and_Miquelon.svg](Circle_Saint_Pierre_and_Miquelon.svg) |
+| [<img src="Circle_Saint_Vincent_and_the_Grenadines.svg" width="56" height="56" alt="Circle_Saint_Vincent_and_the_Grenadines">](Circle_Saint_Vincent_and_the_Grenadines.svg) | Circle_Saint_Vincent_and_the_Grenadines | [Circle_Saint_Vincent_and_the_Grenadines.svg](Circle_Saint_Vincent_and_the_Grenadines.svg) |
+| [<img src="Circle_Samoa.svg" width="56" height="56" alt="Circle_Samoa">](Circle_Samoa.svg) | Circle_Samoa | [Circle_Samoa.svg](Circle_Samoa.svg) |
+| [<img src="Circle_San_Marino.svg" width="56" height="56" alt="Circle_San_Marino">](Circle_San_Marino.svg) | Circle_San_Marino | [Circle_San_Marino.svg](Circle_San_Marino.svg) |
+| [<img src="Circle_Sao_Tome_and_Principe.svg" width="56" height="56" alt="Circle_Sao_Tome_and_Principe">](Circle_Sao_Tome_and_Principe.svg) | Circle_Sao_Tome_and_Principe | [Circle_Sao_Tome_and_Principe.svg](Circle_Sao_Tome_and_Principe.svg) |
+| [<img src="Circle_Saudi_Arabia.svg" width="56" height="56" alt="Circle_Saudi_Arabia">](Circle_Saudi_Arabia.svg) | Circle_Saudi_Arabia | [Circle_Saudi_Arabia.svg](Circle_Saudi_Arabia.svg) |
+| [<img src="Circle_Scotland.svg" width="56" height="56" alt="Circle_Scotland">](Circle_Scotland.svg) | Circle_Scotland | [Circle_Scotland.svg](Circle_Scotland.svg) |
+| [<img src="Circle_Senegal.svg" width="56" height="56" alt="Circle_Senegal">](Circle_Senegal.svg) | Circle_Senegal | [Circle_Senegal.svg](Circle_Senegal.svg) |
+| [<img src="Circle_Serbia.svg" width="56" height="56" alt="Circle_Serbia">](Circle_Serbia.svg) | Circle_Serbia | [Circle_Serbia.svg](Circle_Serbia.svg) |
+| [<img src="Circle_Seychelles.svg" width="56" height="56" alt="Circle_Seychelles">](Circle_Seychelles.svg) | Circle_Seychelles | [Circle_Seychelles.svg](Circle_Seychelles.svg) |
+| [<img src="Circle_Sierra_Leone.svg" width="56" height="56" alt="Circle_Sierra_Leone">](Circle_Sierra_Leone.svg) | Circle_Sierra_Leone | [Circle_Sierra_Leone.svg](Circle_Sierra_Leone.svg) |
+| [<img src="Circle_Singapore.svg" width="56" height="56" alt="Circle_Singapore">](Circle_Singapore.svg) | Circle_Singapore | [Circle_Singapore.svg](Circle_Singapore.svg) |
+| [<img src="Circle_Sint_Maarten.svg" width="56" height="56" alt="Circle_Sint_Maarten">](Circle_Sint_Maarten.svg) | Circle_Sint_Maarten | [Circle_Sint_Maarten.svg](Circle_Sint_Maarten.svg) |
+| [<img src="Circle_Slovakia.svg" width="56" height="56" alt="Circle_Slovakia">](Circle_Slovakia.svg) | Circle_Slovakia | [Circle_Slovakia.svg](Circle_Slovakia.svg) |
+| [<img src="Circle_Slovenia.svg" width="56" height="56" alt="Circle_Slovenia">](Circle_Slovenia.svg) | Circle_Slovenia | [Circle_Slovenia.svg](Circle_Slovenia.svg) |
+| [<img src="Circle_Solomon_Islands.svg" width="56" height="56" alt="Circle_Solomon_Islands">](Circle_Solomon_Islands.svg) | Circle_Solomon_Islands | [Circle_Solomon_Islands.svg](Circle_Solomon_Islands.svg) |
+| [<img src="Circle_Somalia.svg" width="56" height="56" alt="Circle_Somalia">](Circle_Somalia.svg) | Circle_Somalia | [Circle_Somalia.svg](Circle_Somalia.svg) |
+| [<img src="Circle_South_Africa.svg" width="56" height="56" alt="Circle_South_Africa">](Circle_South_Africa.svg) | Circle_South_Africa | [Circle_South_Africa.svg](Circle_South_Africa.svg) |
+| [<img src="Circle_South_Georgia_and_the_South_Sandwich_Islands.svg" width="56" height="56" alt="Circle_South_Georgia_and_the_South_Sandwich_Islands">](Circle_South_Georgia_and_the_South_Sandwich_Islands.svg) | Circle_South_Georgia_and_the_South_Sandwich_Islands | [Circle_South_Georgia_and_the_South_Sandwich_Islands.svg](Circle_South_Georgia_and_the_South_Sandwich_Islands.svg) |
+| [<img src="Circle_South_Korea.svg" width="56" height="56" alt="Circle_South_Korea">](Circle_South_Korea.svg) | Circle_South_Korea | [Circle_South_Korea.svg](Circle_South_Korea.svg) |
+| [<img src="Circle_South_Sudan.svg" width="56" height="56" alt="Circle_South_Sudan">](Circle_South_Sudan.svg) | Circle_South_Sudan | [Circle_South_Sudan.svg](Circle_South_Sudan.svg) |
+| [<img src="Circle_Spain.svg" width="56" height="56" alt="Circle_Spain">](Circle_Spain.svg) | Circle_Spain | [Circle_Spain.svg](Circle_Spain.svg) |
+| [<img src="Circle_Sri_Lanka.svg" width="56" height="56" alt="Circle_Sri_Lanka">](Circle_Sri_Lanka.svg) | Circle_Sri_Lanka | [Circle_Sri_Lanka.svg](Circle_Sri_Lanka.svg) |
+| [<img src="Circle_State_of_Palestine.svg" width="56" height="56" alt="Circle_State_of_Palestine">](Circle_State_of_Palestine.svg) | Circle_State_of_Palestine | [Circle_State_of_Palestine.svg](Circle_State_of_Palestine.svg) |
+| [<img src="Circle_Sudan.svg" width="56" height="56" alt="Circle_Sudan">](Circle_Sudan.svg) | Circle_Sudan | [Circle_Sudan.svg](Circle_Sudan.svg) |
+| [<img src="Circle_Suriname.svg" width="56" height="56" alt="Circle_Suriname">](Circle_Suriname.svg) | Circle_Suriname | [Circle_Suriname.svg](Circle_Suriname.svg) |
+| [<img src="Circle_Svalbard_and_Jan_Mayen.svg" width="56" height="56" alt="Circle_Svalbard_and_Jan_Mayen">](Circle_Svalbard_and_Jan_Mayen.svg) | Circle_Svalbard_and_Jan_Mayen | [Circle_Svalbard_and_Jan_Mayen.svg](Circle_Svalbard_and_Jan_Mayen.svg) |
+| [<img src="Circle_Sweden.svg" width="56" height="56" alt="Circle_Sweden">](Circle_Sweden.svg) | Circle_Sweden | [Circle_Sweden.svg](Circle_Sweden.svg) |
+| [<img src="Circle_Switzerland.svg" width="56" height="56" alt="Circle_Switzerland">](Circle_Switzerland.svg) | Circle_Switzerland | [Circle_Switzerland.svg](Circle_Switzerland.svg) |
+| [<img src="Circle_Syria.svg" width="56" height="56" alt="Circle_Syria">](Circle_Syria.svg) | Circle_Syria | [Circle_Syria.svg](Circle_Syria.svg) |
+| [<img src="Circle_Tajikistan.svg" width="56" height="56" alt="Circle_Tajikistan">](Circle_Tajikistan.svg) | Circle_Tajikistan | [Circle_Tajikistan.svg](Circle_Tajikistan.svg) |
+| [<img src="Circle_Tanzania.svg" width="56" height="56" alt="Circle_Tanzania">](Circle_Tanzania.svg) | Circle_Tanzania | [Circle_Tanzania.svg](Circle_Tanzania.svg) |
+| [<img src="Circle_Thailand.svg" width="56" height="56" alt="Circle_Thailand">](Circle_Thailand.svg) | Circle_Thailand | [Circle_Thailand.svg](Circle_Thailand.svg) |
+| [<img src="Circle_Timor_Leste.svg" width="56" height="56" alt="Circle_Timor_Leste">](Circle_Timor_Leste.svg) | Circle_Timor_Leste | [Circle_Timor_Leste.svg](Circle_Timor_Leste.svg) |
+| [<img src="Circle_Togo.svg" width="56" height="56" alt="Circle_Togo">](Circle_Togo.svg) | Circle_Togo | [Circle_Togo.svg](Circle_Togo.svg) |
+| [<img src="Circle_Tokelau.svg" width="56" height="56" alt="Circle_Tokelau">](Circle_Tokelau.svg) | Circle_Tokelau | [Circle_Tokelau.svg](Circle_Tokelau.svg) |
+| [<img src="Circle_Tonga.svg" width="56" height="56" alt="Circle_Tonga">](Circle_Tonga.svg) | Circle_Tonga | [Circle_Tonga.svg](Circle_Tonga.svg) |
+| [<img src="Circle_Trinidad_and_Tobago.svg" width="56" height="56" alt="Circle_Trinidad_and_Tobago">](Circle_Trinidad_and_Tobago.svg) | Circle_Trinidad_and_Tobago | [Circle_Trinidad_and_Tobago.svg](Circle_Trinidad_and_Tobago.svg) |
+| [<img src="Circle_Tristan_da_Cunha.svg" width="56" height="56" alt="Circle_Tristan_da_Cunha">](Circle_Tristan_da_Cunha.svg) | Circle_Tristan_da_Cunha | [Circle_Tristan_da_Cunha.svg](Circle_Tristan_da_Cunha.svg) |
+| [<img src="Circle_Tunisia.svg" width="56" height="56" alt="Circle_Tunisia">](Circle_Tunisia.svg) | Circle_Tunisia | [Circle_Tunisia.svg](Circle_Tunisia.svg) |
+| [<img src="Circle_Turkey.svg" width="56" height="56" alt="Circle_Turkey">](Circle_Turkey.svg) | Circle_Turkey | [Circle_Turkey.svg](Circle_Turkey.svg) |
+| [<img src="Circle_Turkmenistan.svg" width="56" height="56" alt="Circle_Turkmenistan">](Circle_Turkmenistan.svg) | Circle_Turkmenistan | [Circle_Turkmenistan.svg](Circle_Turkmenistan.svg) |
+| [<img src="Circle_Turks_and_Caicos_Islands.svg" width="56" height="56" alt="Circle_Turks_and_Caicos_Islands">](Circle_Turks_and_Caicos_Islands.svg) | Circle_Turks_and_Caicos_Islands | [Circle_Turks_and_Caicos_Islands.svg](Circle_Turks_and_Caicos_Islands.svg) |
+| [<img src="Circle_Tuvalu.svg" width="56" height="56" alt="Circle_Tuvalu">](Circle_Tuvalu.svg) | Circle_Tuvalu | [Circle_Tuvalu.svg](Circle_Tuvalu.svg) |
+| [<img src="Circle_Uganda.svg" width="56" height="56" alt="Circle_Uganda">](Circle_Uganda.svg) | Circle_Uganda | [Circle_Uganda.svg](Circle_Uganda.svg) |
+| [<img src="Circle_Ukraine.svg" width="56" height="56" alt="Circle_Ukraine">](Circle_Ukraine.svg) | Circle_Ukraine | [Circle_Ukraine.svg](Circle_Ukraine.svg) |
+| [<img src="Circle_United_Arab_Emirates.svg" width="56" height="56" alt="Circle_United_Arab_Emirates">](Circle_United_Arab_Emirates.svg) | Circle_United_Arab_Emirates | [Circle_United_Arab_Emirates.svg](Circle_United_Arab_Emirates.svg) |
+| [<img src="Circle_United_Kingdom.svg" width="56" height="56" alt="Circle_United_Kingdom">](Circle_United_Kingdom.svg) | Circle_United_Kingdom | [Circle_United_Kingdom.svg](Circle_United_Kingdom.svg) |
+| [<img src="Circle_United_Nations.svg" width="56" height="56" alt="Circle_United_Nations">](Circle_United_Nations.svg) | Circle_United_Nations | [Circle_United_Nations.svg](Circle_United_Nations.svg) |
+| [<img src="Circle_United_States.svg" width="56" height="56" alt="Circle_United_States">](Circle_United_States.svg) | Circle_United_States | [Circle_United_States.svg](Circle_United_States.svg) |
+| [<img src="Circle_United_States_Minor_Outlying_Islands.svg" width="56" height="56" alt="Circle_United_States_Minor_Outlying_Islands">](Circle_United_States_Minor_Outlying_Islands.svg) | Circle_United_States_Minor_Outlying_Islands | [Circle_United_States_Minor_Outlying_Islands.svg](Circle_United_States_Minor_Outlying_Islands.svg) |
+| [<img src="Circle_Uruguay.svg" width="56" height="56" alt="Circle_Uruguay">](Circle_Uruguay.svg) | Circle_Uruguay | [Circle_Uruguay.svg](Circle_Uruguay.svg) |
+| [<img src="Circle_Uzbekistan.svg" width="56" height="56" alt="Circle_Uzbekistan">](Circle_Uzbekistan.svg) | Circle_Uzbekistan | [Circle_Uzbekistan.svg](Circle_Uzbekistan.svg) |
+| [<img src="Circle_Vanuatu.svg" width="56" height="56" alt="Circle_Vanuatu">](Circle_Vanuatu.svg) | Circle_Vanuatu | [Circle_Vanuatu.svg](Circle_Vanuatu.svg) |
+| [<img src="Circle_Venezuela.svg" width="56" height="56" alt="Circle_Venezuela">](Circle_Venezuela.svg) | Circle_Venezuela | [Circle_Venezuela.svg](Circle_Venezuela.svg) |
+| [<img src="Circle_Vietnam.svg" width="56" height="56" alt="Circle_Vietnam">](Circle_Vietnam.svg) | Circle_Vietnam | [Circle_Vietnam.svg](Circle_Vietnam.svg) |
+| [<img src="Circle_Virgin_Islands_British.svg" width="56" height="56" alt="Circle_Virgin_Islands_British">](Circle_Virgin_Islands_British.svg) | Circle_Virgin_Islands_British | [Circle_Virgin_Islands_British.svg](Circle_Virgin_Islands_British.svg) |
+| [<img src="Circle_Virgin_Islands_U_S.svg" width="56" height="56" alt="Circle_Virgin_Islands_U_S">](Circle_Virgin_Islands_U_S.svg) | Circle_Virgin_Islands_U_S | [Circle_Virgin_Islands_U_S.svg](Circle_Virgin_Islands_U_S.svg) |
+| [<img src="Circle_Wales.svg" width="56" height="56" alt="Circle_Wales">](Circle_Wales.svg) | Circle_Wales | [Circle_Wales.svg](Circle_Wales.svg) |
+| [<img src="Circle_Wallis_and_Futuna.svg" width="56" height="56" alt="Circle_Wallis_and_Futuna">](Circle_Wallis_and_Futuna.svg) | Circle_Wallis_and_Futuna | [Circle_Wallis_and_Futuna.svg](Circle_Wallis_and_Futuna.svg) |
+| [<img src="Circle_Western_Sahara.svg" width="56" height="56" alt="Circle_Western_Sahara">](Circle_Western_Sahara.svg) | Circle_Western_Sahara | [Circle_Western_Sahara.svg](Circle_Western_Sahara.svg) |
+| [<img src="Circle_Yemen.svg" width="56" height="56" alt="Circle_Yemen">](Circle_Yemen.svg) | Circle_Yemen | [Circle_Yemen.svg](Circle_Yemen.svg) |
+| [<img src="Circle_Zambia.svg" width="56" height="56" alt="Circle_Zambia">](Circle_Zambia.svg) | Circle_Zambia | [Circle_Zambia.svg](Circle_Zambia.svg) |
+| [<img src="Circle_Zimbabwe.svg" width="56" height="56" alt="Circle_Zimbabwe">](Circle_Zimbabwe.svg) | Circle_Zimbabwe | [Circle_Zimbabwe.svg](Circle_Zimbabwe.svg) |
+| [<img src="Clipperton_Island.svg" width="56" height="56" alt="Clipperton_Island">](Clipperton_Island.svg) | Clipperton_Island | [Clipperton_Island.svg](Clipperton_Island.svg) |
+| [<img src="Cocos_Keeling_Islands.svg" width="56" height="56" alt="Cocos_Keeling_Islands">](Cocos_Keeling_Islands.svg) | Cocos_Keeling_Islands | [Cocos_Keeling_Islands.svg](Cocos_Keeling_Islands.svg) |
 | [<img src="Colombia.svg" width="56" height="56" alt="Colombia">](Colombia.svg) | Colombia | [Colombia.svg](Colombia.svg) |
 | [<img src="Comoros.svg" width="56" height="56" alt="Comoros">](Comoros.svg) | Comoros | [Comoros.svg](Comoros.svg) |
-| [<img src="Cook_Islands.svg" width="56" height="56" alt="Cook Islands">](Cook_Islands.svg) | Cook Islands | [Cook_Islands.svg](Cook_Islands.svg) |
-| [<img src="Costa_Rica.svg" width="56" height="56" alt="Costa Rica">](Costa_Rica.svg) | Costa Rica | [Costa_Rica.svg](Costa_Rica.svg) |
+| [<img src="Cook_Islands.svg" width="56" height="56" alt="Cook_Islands">](Cook_Islands.svg) | Cook_Islands | [Cook_Islands.svg](Cook_Islands.svg) |
+| [<img src="Costa_Rica.svg" width="56" height="56" alt="Costa_Rica">](Costa_Rica.svg) | Costa_Rica | [Costa_Rica.svg](Costa_Rica.svg) |
 | [<img src="Croatia.svg" width="56" height="56" alt="Croatia">](Croatia.svg) | Croatia | [Croatia.svg](Croatia.svg) |
 | [<img src="Cuba.svg" width="56" height="56" alt="Cuba">](Cuba.svg) | Cuba | [Cuba.svg](Cuba.svg) |
-| [<img src="Cura_ao.svg" width="56" height="56" alt="Curaçao">](Cura_ao.svg) | Curaçao | [Cura_ao.svg](Cura_ao.svg) |
+| [<img src="Cura_ao.svg" width="56" height="56" alt="Cura_ao">](Cura_ao.svg) | Cura_ao | [Cura_ao.svg](Cura_ao.svg) |
 | [<img src="Cyprus.svg" width="56" height="56" alt="Cyprus">](Cyprus.svg) | Cyprus | [Cyprus.svg](Cyprus.svg) |
-| [<img src="Czechia.svg" width="56" height="56" alt="Czech Republic (Czechia)">](Czechia.svg) | Czech Republic (Czechia) | [Czechia.svg](Czechia.svg) |
-| [<img src="Democratic_Republic_of_the_Congo.svg" width="56" height="56" alt="DR Congo (Democratic Republic of the Congo)">](Democratic_Republic_of_the_Congo.svg) | DR Congo (Democratic Republic of the Congo) | [Democratic_Republic_of_the_Congo.svg](Democratic_Republic_of_the_Congo.svg) |
+| [<img src="Czechia.svg" width="56" height="56" alt="Czechia">](Czechia.svg) | Czechia | [Czechia.svg](Czechia.svg) |
+| [<img src="Democratic_Republic_of_the_Congo.svg" width="56" height="56" alt="Democratic_Republic_of_the_Congo">](Democratic_Republic_of_the_Congo.svg) | Democratic_Republic_of_the_Congo | [Democratic_Republic_of_the_Congo.svg](Democratic_Republic_of_the_Congo.svg) |
 | [<img src="Denmark.svg" width="56" height="56" alt="Denmark">](Denmark.svg) | Denmark | [Denmark.svg](Denmark.svg) |
-| [<img src="Diego_Garcia.svg" width="56" height="56" alt="Diego Garcia">](Diego_Garcia.svg) | Diego Garcia | [Diego_Garcia.svg](Diego_Garcia.svg) |
+| [<img src="Diego_Garcia.svg" width="56" height="56" alt="Diego_Garcia">](Diego_Garcia.svg) | Diego_Garcia | [Diego_Garcia.svg](Diego_Garcia.svg) |
 | [<img src="Djibouti.svg" width="56" height="56" alt="Djibouti">](Djibouti.svg) | Djibouti | [Djibouti.svg](Djibouti.svg) |
 | [<img src="Dominica.svg" width="56" height="56" alt="Dominica">](Dominica.svg) | Dominica | [Dominica.svg](Dominica.svg) |
-| [<img src="Dominican_Republic.svg" width="56" height="56" alt="Dominican Republic">](Dominican_Republic.svg) | Dominican Republic | [Dominican_Republic.svg](Dominican_Republic.svg) |
-| [<img src="East_African_Community.svg" width="56" height="56" alt="East African Community">](East_African_Community.svg) | East African Community | [East_African_Community.svg](East_African_Community.svg) |
+| [<img src="Dominican_Republic.svg" width="56" height="56" alt="Dominican_Republic">](Dominican_Republic.svg) | Dominican_Republic | [Dominican_Republic.svg](Dominican_Republic.svg) |
+| [<img src="East_African_Community.svg" width="56" height="56" alt="East_African_Community">](East_African_Community.svg) | East_African_Community | [East_African_Community.svg](East_African_Community.svg) |
 | [<img src="Ecuador.svg" width="56" height="56" alt="Ecuador">](Ecuador.svg) | Ecuador | [Ecuador.svg](Ecuador.svg) |
 | [<img src="Egypt.svg" width="56" height="56" alt="Egypt">](Egypt.svg) | Egypt | [Egypt.svg](Egypt.svg) |
-| [<img src="El_Salvador.svg" width="56" height="56" alt="El Salvador">](El_Salvador.svg) | El Salvador | [El_Salvador.svg](El_Salvador.svg) |
+| [<img src="El_Salvador.svg" width="56" height="56" alt="El_Salvador">](El_Salvador.svg) | El_Salvador | [El_Salvador.svg](El_Salvador.svg) |
 | [<img src="England.svg" width="56" height="56" alt="England">](England.svg) | England | [England.svg](England.svg) |
-| [<img src="Equatorial_Guinea.svg" width="56" height="56" alt="Equatorial Guinea">](Equatorial_Guinea.svg) | Equatorial Guinea | [Equatorial_Guinea.svg](Equatorial_Guinea.svg) |
+| [<img src="Equatorial_Guinea.svg" width="56" height="56" alt="Equatorial_Guinea">](Equatorial_Guinea.svg) | Equatorial_Guinea | [Equatorial_Guinea.svg](Equatorial_Guinea.svg) |
 | [<img src="Eritrea.svg" width="56" height="56" alt="Eritrea">](Eritrea.svg) | Eritrea | [Eritrea.svg](Eritrea.svg) |
 | [<img src="Estonia.svg" width="56" height="56" alt="Estonia">](Estonia.svg) | Estonia | [Estonia.svg](Estonia.svg) |
 | [<img src="Eswatini.svg" width="56" height="56" alt="Eswatini">](Eswatini.svg) | Eswatini | [Eswatini.svg](Eswatini.svg) |
 | [<img src="Ethiopia.svg" width="56" height="56" alt="Ethiopia">](Ethiopia.svg) | Ethiopia | [Ethiopia.svg](Ethiopia.svg) |
-| [<img src="European_Union.svg" width="56" height="56" alt="European Union">](European_Union.svg) | European Union | [European_Union.svg](European_Union.svg) |
-| [<img src="Falkland_Islands.svg" width="56" height="56" alt="Falkland Islands">](Falkland_Islands.svg) | Falkland Islands | [Falkland_Islands.svg](Falkland_Islands.svg) |
-| [<img src="Faroe_Islands.svg" width="56" height="56" alt="Faroe Islands">](Faroe_Islands.svg) | Faroe Islands | [Faroe_Islands.svg](Faroe_Islands.svg) |
-| [<img src="Federated_States_of_Micronesia.svg" width="56" height="56" alt="Micronesia">](Federated_States_of_Micronesia.svg) | Micronesia | [Federated_States_of_Micronesia.svg](Federated_States_of_Micronesia.svg) |
+| [<img src="European_Union.svg" width="56" height="56" alt="European_Union">](European_Union.svg) | European_Union | [European_Union.svg](European_Union.svg) |
+| [<img src="Falkland_Islands.svg" width="56" height="56" alt="Falkland_Islands">](Falkland_Islands.svg) | Falkland_Islands | [Falkland_Islands.svg](Falkland_Islands.svg) |
+| [<img src="Faroe_Islands.svg" width="56" height="56" alt="Faroe_Islands">](Faroe_Islands.svg) | Faroe_Islands | [Faroe_Islands.svg](Faroe_Islands.svg) |
+| [<img src="Federated_States_of_Micronesia.svg" width="56" height="56" alt="Federated_States_of_Micronesia">](Federated_States_of_Micronesia.svg) | Federated_States_of_Micronesia | [Federated_States_of_Micronesia.svg](Federated_States_of_Micronesia.svg) |
 | [<img src="Fiji.svg" width="56" height="56" alt="Fiji">](Fiji.svg) | Fiji | [Fiji.svg](Fiji.svg) |
 | [<img src="Finland.svg" width="56" height="56" alt="Finland">](Finland.svg) | Finland | [Finland.svg](Finland.svg) |
 | [<img src="France.svg" width="56" height="56" alt="France">](France.svg) | France | [France.svg](France.svg) |
-| [<img src="French_Guiana.svg" width="56" height="56" alt="French Guiana">](French_Guiana.svg) | French Guiana | [French_Guiana.svg](French_Guiana.svg) |
-| [<img src="French_Polynesia.svg" width="56" height="56" alt="French Polynesia">](French_Polynesia.svg) | French Polynesia | [French_Polynesia.svg](French_Polynesia.svg) |
-| [<img src="French_Southern_Territories.svg" width="56" height="56" alt="French Southern Territories">](French_Southern_Territories.svg) | French Southern Territories | [French_Southern_Territories.svg](French_Southern_Territories.svg) |
+| [<img src="French_Guiana.svg" width="56" height="56" alt="French_Guiana">](French_Guiana.svg) | French_Guiana | [French_Guiana.svg](French_Guiana.svg) |
+| [<img src="French_Polynesia.svg" width="56" height="56" alt="French_Polynesia">](French_Polynesia.svg) | French_Polynesia | [French_Polynesia.svg](French_Polynesia.svg) |
+| [<img src="French_Southern_Territories.svg" width="56" height="56" alt="French_Southern_Territories">](French_Southern_Territories.svg) | French_Southern_Territories | [French_Southern_Territories.svg](French_Southern_Territories.svg) |
 | [<img src="Gabon.svg" width="56" height="56" alt="Gabon">](Gabon.svg) | Gabon | [Gabon.svg](Gabon.svg) |
 | [<img src="Galicia.svg" width="56" height="56" alt="Galicia">](Galicia.svg) | Galicia | [Galicia.svg](Galicia.svg) |
 | [<img src="Gambia.svg" width="56" height="56" alt="Gambia">](Gambia.svg) | Gambia | [Gambia.svg](Gambia.svg) |
@@ -117,13 +389,13 @@ This index displays all regional and organizational flags.
 | [<img src="Guatemala.svg" width="56" height="56" alt="Guatemala">](Guatemala.svg) | Guatemala | [Guatemala.svg](Guatemala.svg) |
 | [<img src="Guernsey.svg" width="56" height="56" alt="Guernsey">](Guernsey.svg) | Guernsey | [Guernsey.svg](Guernsey.svg) |
 | [<img src="Guinea.svg" width="56" height="56" alt="Guinea">](Guinea.svg) | Guinea | [Guinea.svg](Guinea.svg) |
-| [<img src="Guinea_Bissau.svg" width="56" height="56" alt="Guinea-Bissau">](Guinea_Bissau.svg) | Guinea-Bissau | [Guinea_Bissau.svg](Guinea_Bissau.svg) |
+| [<img src="Guinea_Bissau.svg" width="56" height="56" alt="Guinea_Bissau">](Guinea_Bissau.svg) | Guinea_Bissau | [Guinea_Bissau.svg](Guinea_Bissau.svg) |
 | [<img src="Guyana.svg" width="56" height="56" alt="Guyana">](Guyana.svg) | Guyana | [Guyana.svg](Guyana.svg) |
 | [<img src="Haiti.svg" width="56" height="56" alt="Haiti">](Haiti.svg) | Haiti | [Haiti.svg](Haiti.svg) |
-| [<img src="Heard_Island_and_McDonald_Islands.svg" width="56" height="56" alt="Heard Island and McDonald Islands">](Heard_Island_and_McDonald_Islands.svg) | Heard Island and McDonald Islands | [Heard_Island_and_McDonald_Islands.svg](Heard_Island_and_McDonald_Islands.svg) |
-| [<img src="Holy_See.svg" width="56" height="56" alt="Vatican City (Holy See)">](Holy_See.svg) | Vatican City (Holy See) | [Holy_See.svg](Holy_See.svg) |
+| [<img src="Heard_Island_and_McDonald_Islands.svg" width="56" height="56" alt="Heard_Island_and_McDonald_Islands">](Heard_Island_and_McDonald_Islands.svg) | Heard_Island_and_McDonald_Islands | [Heard_Island_and_McDonald_Islands.svg](Heard_Island_and_McDonald_Islands.svg) |
+| [<img src="Holy_See.svg" width="56" height="56" alt="Holy_See">](Holy_See.svg) | Holy_See | [Holy_See.svg](Holy_See.svg) |
 | [<img src="Honduras.svg" width="56" height="56" alt="Honduras">](Honduras.svg) | Honduras | [Honduras.svg](Honduras.svg) |
-| [<img src="Hong_Kong.svg" width="56" height="56" alt="Hong Kong (China)">](Hong_Kong.svg) | Hong Kong (China) | [Hong_Kong.svg](Hong_Kong.svg) |
+| [<img src="Hong_Kong.svg" width="56" height="56" alt="Hong_Kong">](Hong_Kong.svg) | Hong_Kong | [Hong_Kong.svg](Hong_Kong.svg) |
 | [<img src="Hungary.svg" width="56" height="56" alt="Hungary">](Hungary.svg) | Hungary | [Hungary.svg](Hungary.svg) |
 | [<img src="Iceland.svg" width="56" height="56" alt="Iceland">](Iceland.svg) | Iceland | [Iceland.svg](Iceland.svg) |
 | [<img src="India.svg" width="56" height="56" alt="India">](India.svg) | India | [India.svg](India.svg) |
@@ -131,7 +403,7 @@ This index displays all regional and organizational flags.
 | [<img src="Iran.svg" width="56" height="56" alt="Iran">](Iran.svg) | Iran | [Iran.svg](Iran.svg) |
 | [<img src="Iraq.svg" width="56" height="56" alt="Iraq">](Iraq.svg) | Iraq | [Iraq.svg](Iraq.svg) |
 | [<img src="Ireland.svg" width="56" height="56" alt="Ireland">](Ireland.svg) | Ireland | [Ireland.svg](Ireland.svg) |
-| [<img src="Isle_of_Man.svg" width="56" height="56" alt="Isle of Man">](Isle_of_Man.svg) | Isle of Man | [Isle_of_Man.svg](Isle_of_Man.svg) |
+| [<img src="Isle_of_Man.svg" width="56" height="56" alt="Isle_of_Man">](Isle_of_Man.svg) | Isle_of_Man | [Isle_of_Man.svg](Isle_of_Man.svg) |
 | [<img src="Israel.svg" width="56" height="56" alt="Israel">](Israel.svg) | Israel | [Israel.svg](Israel.svg) |
 | [<img src="Italy.svg" width="56" height="56" alt="Italy">](Italy.svg) | Italy | [Italy.svg](Italy.svg) |
 | [<img src="Jamaica.svg" width="56" height="56" alt="Jamaica">](Jamaica.svg) | Jamaica | [Jamaica.svg](Jamaica.svg) |
@@ -146,7 +418,7 @@ This index displays all regional and organizational flags.
 | [<img src="Kyrgyzstan.svg" width="56" height="56" alt="Kyrgyzstan">](Kyrgyzstan.svg) | Kyrgyzstan | [Kyrgyzstan.svg](Kyrgyzstan.svg) |
 | [<img src="Laos.svg" width="56" height="56" alt="Laos">](Laos.svg) | Laos | [Laos.svg](Laos.svg) |
 | [<img src="Latvia.svg" width="56" height="56" alt="Latvia">](Latvia.svg) | Latvia | [Latvia.svg](Latvia.svg) |
-| [<img src="League_of_Arab_States.svg" width="56" height="56" alt="Arab League">](League_of_Arab_States.svg) | Arab League | [League_of_Arab_States.svg](League_of_Arab_States.svg) |
+| [<img src="League_of_Arab_States.svg" width="56" height="56" alt="League_of_Arab_States">](League_of_Arab_States.svg) | League_of_Arab_States | [League_of_Arab_States.svg](League_of_Arab_States.svg) |
 | [<img src="Lebanon.svg" width="56" height="56" alt="Lebanon">](Lebanon.svg) | Lebanon | [Lebanon.svg](Lebanon.svg) |
 | [<img src="Lesotho.svg" width="56" height="56" alt="Lesotho">](Lesotho.svg) | Lesotho | [Lesotho.svg](Lesotho.svg) |
 | [<img src="Liberia.svg" width="56" height="56" alt="Liberia">](Liberia.svg) | Liberia | [Liberia.svg](Liberia.svg) |
@@ -154,14 +426,14 @@ This index displays all regional and organizational flags.
 | [<img src="Liechtenstein.svg" width="56" height="56" alt="Liechtenstein">](Liechtenstein.svg) | Liechtenstein | [Liechtenstein.svg](Liechtenstein.svg) |
 | [<img src="Lithuania.svg" width="56" height="56" alt="Lithuania">](Lithuania.svg) | Lithuania | [Lithuania.svg](Lithuania.svg) |
 | [<img src="Luxembourg.svg" width="56" height="56" alt="Luxembourg">](Luxembourg.svg) | Luxembourg | [Luxembourg.svg](Luxembourg.svg) |
-| [<img src="Macau.svg" width="56" height="56" alt="Macau (China)">](Macau.svg) | Macau (China) | [Macau.svg](Macau.svg) |
+| [<img src="Macau.svg" width="56" height="56" alt="Macau">](Macau.svg) | Macau | [Macau.svg](Macau.svg) |
 | [<img src="Madagascar.svg" width="56" height="56" alt="Madagascar">](Madagascar.svg) | Madagascar | [Madagascar.svg](Madagascar.svg) |
 | [<img src="Malawi.svg" width="56" height="56" alt="Malawi">](Malawi.svg) | Malawi | [Malawi.svg](Malawi.svg) |
 | [<img src="Malaysia.svg" width="56" height="56" alt="Malaysia">](Malaysia.svg) | Malaysia | [Malaysia.svg](Malaysia.svg) |
 | [<img src="Maldives.svg" width="56" height="56" alt="Maldives">](Maldives.svg) | Maldives | [Maldives.svg](Maldives.svg) |
 | [<img src="Mali.svg" width="56" height="56" alt="Mali">](Mali.svg) | Mali | [Mali.svg](Mali.svg) |
 | [<img src="Malta.svg" width="56" height="56" alt="Malta">](Malta.svg) | Malta | [Malta.svg](Malta.svg) |
-| [<img src="Marshall_Islands.svg" width="56" height="56" alt="Marshall Islands">](Marshall_Islands.svg) | Marshall Islands | [Marshall_Islands.svg](Marshall_Islands.svg) |
+| [<img src="Marshall_Islands.svg" width="56" height="56" alt="Marshall_Islands">](Marshall_Islands.svg) | Marshall_Islands | [Marshall_Islands.svg](Marshall_Islands.svg) |
 | [<img src="Martinique.svg" width="56" height="56" alt="Martinique">](Martinique.svg) | Martinique | [Martinique.svg](Martinique.svg) |
 | [<img src="Mauritania.svg" width="56" height="56" alt="Mauritania">](Mauritania.svg) | Mauritania | [Mauritania.svg](Mauritania.svg) |
 | [<img src="Mauritius.svg" width="56" height="56" alt="Mauritius">](Mauritius.svg) | Mauritius | [Mauritius.svg](Mauritius.svg) |
@@ -179,104 +451,375 @@ This index displays all regional and organizational flags.
 | [<img src="Nauru.svg" width="56" height="56" alt="Nauru">](Nauru.svg) | Nauru | [Nauru.svg](Nauru.svg) |
 | [<img src="Nepal.svg" width="56" height="56" alt="Nepal">](Nepal.svg) | Nepal | [Nepal.svg](Nepal.svg) |
 | [<img src="Netherlands.svg" width="56" height="56" alt="Netherlands">](Netherlands.svg) | Netherlands | [Netherlands.svg](Netherlands.svg) |
-| [<img src="New_Caledonia.svg" width="56" height="56" alt="New Caledonia">](New_Caledonia.svg) | New Caledonia | [New_Caledonia.svg](New_Caledonia.svg) |
-| [<img src="New_Zealand.svg" width="56" height="56" alt="New Zealand">](New_Zealand.svg) | New Zealand | [New_Zealand.svg](New_Zealand.svg) |
+| [<img src="New_Caledonia.svg" width="56" height="56" alt="New_Caledonia">](New_Caledonia.svg) | New_Caledonia | [New_Caledonia.svg](New_Caledonia.svg) |
+| [<img src="New_Zealand.svg" width="56" height="56" alt="New_Zealand">](New_Zealand.svg) | New_Zealand | [New_Zealand.svg](New_Zealand.svg) |
 | [<img src="Nicaragua.svg" width="56" height="56" alt="Nicaragua">](Nicaragua.svg) | Nicaragua | [Nicaragua.svg](Nicaragua.svg) |
 | [<img src="Niger.svg" width="56" height="56" alt="Niger">](Niger.svg) | Niger | [Niger.svg](Niger.svg) |
 | [<img src="Nigeria.svg" width="56" height="56" alt="Nigeria">](Nigeria.svg) | Nigeria | [Nigeria.svg](Nigeria.svg) |
 | [<img src="Niue.svg" width="56" height="56" alt="Niue">](Niue.svg) | Niue | [Niue.svg](Niue.svg) |
-| [<img src="Norfolk_Island.svg" width="56" height="56" alt="Norfolk Island">](Norfolk_Island.svg) | Norfolk Island | [Norfolk_Island.svg](Norfolk_Island.svg) |
-| [<img src="North_Korea.svg" width="56" height="56" alt="North Korea">](North_Korea.svg) | North Korea | [North_Korea.svg](North_Korea.svg) |
-| [<img src="North_Macedonia.svg" width="56" height="56" alt="North Macedonia">](North_Macedonia.svg) | North Macedonia | [North_Macedonia.svg](North_Macedonia.svg) |
-| [<img src="Northern_Ireland.svg" width="56" height="56" alt="Northern Ireland">](Northern_Ireland.svg) | Northern Ireland | [Northern_Ireland.svg](Northern_Ireland.svg) |
-| [<img src="Northern_Mariana_Islands.svg" width="56" height="56" alt="Northern Mariana Islands">](Northern_Mariana_Islands.svg) | Northern Mariana Islands | [Northern_Mariana_Islands.svg](Northern_Mariana_Islands.svg) |
+| [<img src="Norfolk_Island.svg" width="56" height="56" alt="Norfolk_Island">](Norfolk_Island.svg) | Norfolk_Island | [Norfolk_Island.svg](Norfolk_Island.svg) |
+| [<img src="North_Korea.svg" width="56" height="56" alt="North_Korea">](North_Korea.svg) | North_Korea | [North_Korea.svg](North_Korea.svg) |
+| [<img src="North_Macedonia.svg" width="56" height="56" alt="North_Macedonia">](North_Macedonia.svg) | North_Macedonia | [North_Macedonia.svg](North_Macedonia.svg) |
+| [<img src="Northern_Ireland.svg" width="56" height="56" alt="Northern_Ireland">](Northern_Ireland.svg) | Northern_Ireland | [Northern_Ireland.svg](Northern_Ireland.svg) |
+| [<img src="Northern_Mariana_Islands.svg" width="56" height="56" alt="Northern_Mariana_Islands">](Northern_Mariana_Islands.svg) | Northern_Mariana_Islands | [Northern_Mariana_Islands.svg](Northern_Mariana_Islands.svg) |
 | [<img src="Norway.svg" width="56" height="56" alt="Norway">](Norway.svg) | Norway | [Norway.svg](Norway.svg) |
 | [<img src="Oman.svg" width="56" height="56" alt="Oman">](Oman.svg) | Oman | [Oman.svg](Oman.svg) |
-| [<img src="Pacific_Community.svg" width="56" height="56" alt="Pacific Community">](Pacific_Community.svg) | Pacific Community | [Pacific_Community.svg](Pacific_Community.svg) |
+| [<img src="Pacific_Community.svg" width="56" height="56" alt="Pacific_Community">](Pacific_Community.svg) | Pacific_Community | [Pacific_Community.svg](Pacific_Community.svg) |
 | [<img src="Pakistan.svg" width="56" height="56" alt="Pakistan">](Pakistan.svg) | Pakistan | [Pakistan.svg](Pakistan.svg) |
 | [<img src="Palau.svg" width="56" height="56" alt="Palau">](Palau.svg) | Palau | [Palau.svg](Palau.svg) |
 | [<img src="Panama.svg" width="56" height="56" alt="Panama">](Panama.svg) | Panama | [Panama.svg](Panama.svg) |
-| [<img src="Papua_New_Guinea.svg" width="56" height="56" alt="Papua New Guinea">](Papua_New_Guinea.svg) | Papua New Guinea | [Papua_New_Guinea.svg](Papua_New_Guinea.svg) |
+| [<img src="Papua_New_Guinea.svg" width="56" height="56" alt="Papua_New_Guinea">](Papua_New_Guinea.svg) | Papua_New_Guinea | [Papua_New_Guinea.svg](Papua_New_Guinea.svg) |
 | [<img src="Paraguay.svg" width="56" height="56" alt="Paraguay">](Paraguay.svg) | Paraguay | [Paraguay.svg](Paraguay.svg) |
 | [<img src="Peru.svg" width="56" height="56" alt="Peru">](Peru.svg) | Peru | [Peru.svg](Peru.svg) |
 | [<img src="Philippines.svg" width="56" height="56" alt="Philippines">](Philippines.svg) | Philippines | [Philippines.svg](Philippines.svg) |
-| [<img src="Pitcairn.svg" width="56" height="56" alt="Pitcairn Islands">](Pitcairn.svg) | Pitcairn Islands | [Pitcairn.svg](Pitcairn.svg) |
+| [<img src="Pitcairn.svg" width="56" height="56" alt="Pitcairn">](Pitcairn.svg) | Pitcairn | [Pitcairn.svg](Pitcairn.svg) |
 | [<img src="Poland.svg" width="56" height="56" alt="Poland">](Poland.svg) | Poland | [Poland.svg](Poland.svg) |
 | [<img src="Portugal.svg" width="56" height="56" alt="Portugal">](Portugal.svg) | Portugal | [Portugal.svg](Portugal.svg) |
-| [<img src="Puerto_Rico.svg" width="56" height="56" alt="Puerto Rico">](Puerto_Rico.svg) | Puerto Rico | [Puerto_Rico.svg](Puerto_Rico.svg) |
+| [<img src="Puerto_Rico.svg" width="56" height="56" alt="Puerto_Rico">](Puerto_Rico.svg) | Puerto_Rico | [Puerto_Rico.svg](Puerto_Rico.svg) |
 | [<img src="Qatar.svg" width="56" height="56" alt="Qatar">](Qatar.svg) | Qatar | [Qatar.svg](Qatar.svg) |
-| [<img src="R_union.svg" width="56" height="56" alt="Réunion">](R_union.svg) | Réunion | [R_union.svg](R_union.svg) |
-| [<img src="Republic_of_the_Congo.svg" width="56" height="56" alt="Republic of the Congo">](Republic_of_the_Congo.svg) | Republic of the Congo | [Republic_of_the_Congo.svg](Republic_of_the_Congo.svg) |
+| [<img src="R_union.svg" width="56" height="56" alt="R_union">](R_union.svg) | R_union | [R_union.svg](R_union.svg) |
+| [<img src="Republic_of_the_Congo.svg" width="56" height="56" alt="Republic_of_the_Congo">](Republic_of_the_Congo.svg) | Republic_of_the_Congo | [Republic_of_the_Congo.svg](Republic_of_the_Congo.svg) |
 | [<img src="Romania.svg" width="56" height="56" alt="Romania">](Romania.svg) | Romania | [Romania.svg](Romania.svg) |
 | [<img src="Russia.svg" width="56" height="56" alt="Russia">](Russia.svg) | Russia | [Russia.svg](Russia.svg) |
 | [<img src="Rwanda.svg" width="56" height="56" alt="Rwanda">](Rwanda.svg) | Rwanda | [Rwanda.svg](Rwanda.svg) |
-| [<img src="Saint_Barth_lemy.svg" width="56" height="56" alt="Saint Barthélemy">](Saint_Barth_lemy.svg) | Saint Barthélemy | [Saint_Barth_lemy.svg](Saint_Barth_lemy.svg) |
-| [<img src="Saint_Helena.svg" width="56" height="56" alt="Saint Helena">](Saint_Helena.svg) | Saint Helena | [Saint_Helena.svg](Saint_Helena.svg) |
-| [<img src="Saint_Helena_Ascension_and_Tristan_da_Cunha.svg" width="56" height="56" alt="Saint Helena, Ascension and Tristan da Cunha">](Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) | Saint Helena, Ascension and Tristan da Cunha | [Saint_Helena_Ascension_and_Tristan_da_Cunha.svg](Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) |
-| [<img src="Saint_Kitts_and_Nevis.svg" width="56" height="56" alt="Saint Kitts and Nevis">](Saint_Kitts_and_Nevis.svg) | Saint Kitts and Nevis | [Saint_Kitts_and_Nevis.svg](Saint_Kitts_and_Nevis.svg) |
-| [<img src="Saint_Lucia.svg" width="56" height="56" alt="Saint Lucia">](Saint_Lucia.svg) | Saint Lucia | [Saint_Lucia.svg](Saint_Lucia.svg) |
-| [<img src="Saint_Martin.svg" width="56" height="56" alt="Saint Martin (French part)">](Saint_Martin.svg) | Saint Martin (French part) | [Saint_Martin.svg](Saint_Martin.svg) |
-| [<img src="Saint_Pierre_and_Miquelon.svg" width="56" height="56" alt="Saint Pierre and Miquelon">](Saint_Pierre_and_Miquelon.svg) | Saint Pierre and Miquelon | [Saint_Pierre_and_Miquelon.svg](Saint_Pierre_and_Miquelon.svg) |
-| [<img src="Saint_Vincent_and_the_Grenadines.svg" width="56" height="56" alt="Saint Vincent and the Grenadines">](Saint_Vincent_and_the_Grenadines.svg) | Saint Vincent and the Grenadines | [Saint_Vincent_and_the_Grenadines.svg](Saint_Vincent_and_the_Grenadines.svg) |
+| [<img src="Saint_Barth_lemy.svg" width="56" height="56" alt="Saint_Barth_lemy">](Saint_Barth_lemy.svg) | Saint_Barth_lemy | [Saint_Barth_lemy.svg](Saint_Barth_lemy.svg) |
+| [<img src="Saint_Helena.svg" width="56" height="56" alt="Saint_Helena">](Saint_Helena.svg) | Saint_Helena | [Saint_Helena.svg](Saint_Helena.svg) |
+| [<img src="Saint_Helena_Ascension_and_Tristan_da_Cunha.svg" width="56" height="56" alt="Saint_Helena_Ascension_and_Tristan_da_Cunha">](Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) | Saint_Helena_Ascension_and_Tristan_da_Cunha | [Saint_Helena_Ascension_and_Tristan_da_Cunha.svg](Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) |
+| [<img src="Saint_Kitts_and_Nevis.svg" width="56" height="56" alt="Saint_Kitts_and_Nevis">](Saint_Kitts_and_Nevis.svg) | Saint_Kitts_and_Nevis | [Saint_Kitts_and_Nevis.svg](Saint_Kitts_and_Nevis.svg) |
+| [<img src="Saint_Lucia.svg" width="56" height="56" alt="Saint_Lucia">](Saint_Lucia.svg) | Saint_Lucia | [Saint_Lucia.svg](Saint_Lucia.svg) |
+| [<img src="Saint_Martin.svg" width="56" height="56" alt="Saint_Martin">](Saint_Martin.svg) | Saint_Martin | [Saint_Martin.svg](Saint_Martin.svg) |
+| [<img src="Saint_Pierre_and_Miquelon.svg" width="56" height="56" alt="Saint_Pierre_and_Miquelon">](Saint_Pierre_and_Miquelon.svg) | Saint_Pierre_and_Miquelon | [Saint_Pierre_and_Miquelon.svg](Saint_Pierre_and_Miquelon.svg) |
+| [<img src="Saint_Vincent_and_the_Grenadines.svg" width="56" height="56" alt="Saint_Vincent_and_the_Grenadines">](Saint_Vincent_and_the_Grenadines.svg) | Saint_Vincent_and_the_Grenadines | [Saint_Vincent_and_the_Grenadines.svg](Saint_Vincent_and_the_Grenadines.svg) |
 | [<img src="Samoa.svg" width="56" height="56" alt="Samoa">](Samoa.svg) | Samoa | [Samoa.svg](Samoa.svg) |
-| [<img src="San_Marino.svg" width="56" height="56" alt="San Marino">](San_Marino.svg) | San Marino | [San_Marino.svg](San_Marino.svg) |
-| [<img src="Sao_Tome_and_Principe.svg" width="56" height="56" alt="São Tomé and Príncipe">](Sao_Tome_and_Principe.svg) | São Tomé and Príncipe | [Sao_Tome_and_Principe.svg](Sao_Tome_and_Principe.svg) |
-| [<img src="Saudi_Arabia.svg" width="56" height="56" alt="Saudi Arabia">](Saudi_Arabia.svg) | Saudi Arabia | [Saudi_Arabia.svg](Saudi_Arabia.svg) |
+| [<img src="San_Marino.svg" width="56" height="56" alt="San_Marino">](San_Marino.svg) | San_Marino | [San_Marino.svg](San_Marino.svg) |
+| [<img src="Sao_Tome_and_Principe.svg" width="56" height="56" alt="Sao_Tome_and_Principe">](Sao_Tome_and_Principe.svg) | Sao_Tome_and_Principe | [Sao_Tome_and_Principe.svg](Sao_Tome_and_Principe.svg) |
+| [<img src="Saudi_Arabia.svg" width="56" height="56" alt="Saudi_Arabia">](Saudi_Arabia.svg) | Saudi_Arabia | [Saudi_Arabia.svg](Saudi_Arabia.svg) |
 | [<img src="Scotland.svg" width="56" height="56" alt="Scotland">](Scotland.svg) | Scotland | [Scotland.svg](Scotland.svg) |
 | [<img src="Senegal.svg" width="56" height="56" alt="Senegal">](Senegal.svg) | Senegal | [Senegal.svg](Senegal.svg) |
 | [<img src="Serbia.svg" width="56" height="56" alt="Serbia">](Serbia.svg) | Serbia | [Serbia.svg](Serbia.svg) |
 | [<img src="Seychelles.svg" width="56" height="56" alt="Seychelles">](Seychelles.svg) | Seychelles | [Seychelles.svg](Seychelles.svg) |
-| [<img src="Sierra_Leone.svg" width="56" height="56" alt="Sierra Leone">](Sierra_Leone.svg) | Sierra Leone | [Sierra_Leone.svg](Sierra_Leone.svg) |
+| [<img src="Sierra_Leone.svg" width="56" height="56" alt="Sierra_Leone">](Sierra_Leone.svg) | Sierra_Leone | [Sierra_Leone.svg](Sierra_Leone.svg) |
 | [<img src="Singapore.svg" width="56" height="56" alt="Singapore">](Singapore.svg) | Singapore | [Singapore.svg](Singapore.svg) |
-| [<img src="Sint_Maarten.svg" width="56" height="56" alt="Sint Maarten (Dutch part)">](Sint_Maarten.svg) | Sint Maarten (Dutch part) | [Sint_Maarten.svg](Sint_Maarten.svg) |
+| [<img src="Sint_Maarten.svg" width="56" height="56" alt="Sint_Maarten">](Sint_Maarten.svg) | Sint_Maarten | [Sint_Maarten.svg](Sint_Maarten.svg) |
 | [<img src="Slovakia.svg" width="56" height="56" alt="Slovakia">](Slovakia.svg) | Slovakia | [Slovakia.svg](Slovakia.svg) |
 | [<img src="Slovenia.svg" width="56" height="56" alt="Slovenia">](Slovenia.svg) | Slovenia | [Slovenia.svg](Slovenia.svg) |
-| [<img src="Solomon_Islands.svg" width="56" height="56" alt="Solomon Islands">](Solomon_Islands.svg) | Solomon Islands | [Solomon_Islands.svg](Solomon_Islands.svg) |
+| [<img src="Solomon_Islands.svg" width="56" height="56" alt="Solomon_Islands">](Solomon_Islands.svg) | Solomon_Islands | [Solomon_Islands.svg](Solomon_Islands.svg) |
 | [<img src="Somalia.svg" width="56" height="56" alt="Somalia">](Somalia.svg) | Somalia | [Somalia.svg](Somalia.svg) |
-| [<img src="South_Africa.svg" width="56" height="56" alt="South Africa">](South_Africa.svg) | South Africa | [South_Africa.svg](South_Africa.svg) |
-| [<img src="South_Georgia_and_the_South_Sandwich_Islands.svg" width="56" height="56" alt="South Georgia and South Sandwich Islands">](South_Georgia_and_the_South_Sandwich_Islands.svg) | South Georgia and South Sandwich Islands | [South_Georgia_and_the_South_Sandwich_Islands.svg](South_Georgia_and_the_South_Sandwich_Islands.svg) |
-| [<img src="South_Korea.svg" width="56" height="56" alt="South Korea">](South_Korea.svg) | South Korea | [South_Korea.svg](South_Korea.svg) |
-| [<img src="South_Sudan.svg" width="56" height="56" alt="South Sudan">](South_Sudan.svg) | South Sudan | [South_Sudan.svg](South_Sudan.svg) |
+| [<img src="South_Africa.svg" width="56" height="56" alt="South_Africa">](South_Africa.svg) | South_Africa | [South_Africa.svg](South_Africa.svg) |
+| [<img src="South_Georgia_and_the_South_Sandwich_Islands.svg" width="56" height="56" alt="South_Georgia_and_the_South_Sandwich_Islands">](South_Georgia_and_the_South_Sandwich_Islands.svg) | South_Georgia_and_the_South_Sandwich_Islands | [South_Georgia_and_the_South_Sandwich_Islands.svg](South_Georgia_and_the_South_Sandwich_Islands.svg) |
+| [<img src="South_Korea.svg" width="56" height="56" alt="South_Korea">](South_Korea.svg) | South_Korea | [South_Korea.svg](South_Korea.svg) |
+| [<img src="South_Sudan.svg" width="56" height="56" alt="South_Sudan">](South_Sudan.svg) | South_Sudan | [South_Sudan.svg](South_Sudan.svg) |
 | [<img src="Spain.svg" width="56" height="56" alt="Spain">](Spain.svg) | Spain | [Spain.svg](Spain.svg) |
-| [<img src="Sri_Lanka.svg" width="56" height="56" alt="Sri Lanka">](Sri_Lanka.svg) | Sri Lanka | [Sri_Lanka.svg](Sri_Lanka.svg) |
-| [<img src="State_of_Palestine.svg" width="56" height="56" alt="Palestine">](State_of_Palestine.svg) | Palestine | [State_of_Palestine.svg](State_of_Palestine.svg) |
+| [<img src="Square_Afghanistan.svg" width="56" height="56" alt="Square_Afghanistan">](Square_Afghanistan.svg) | Square_Afghanistan | [Square_Afghanistan.svg](Square_Afghanistan.svg) |
+| [<img src="Square_Aland_Islands.svg" width="56" height="56" alt="Square_Aland_Islands">](Square_Aland_Islands.svg) | Square_Aland_Islands | [Square_Aland_Islands.svg](Square_Aland_Islands.svg) |
+| [<img src="Square_Albania.svg" width="56" height="56" alt="Square_Albania">](Square_Albania.svg) | Square_Albania | [Square_Albania.svg](Square_Albania.svg) |
+| [<img src="Square_Algeria.svg" width="56" height="56" alt="Square_Algeria">](Square_Algeria.svg) | Square_Algeria | [Square_Algeria.svg](Square_Algeria.svg) |
+| [<img src="Square_American_Samoa.svg" width="56" height="56" alt="Square_American_Samoa">](Square_American_Samoa.svg) | Square_American_Samoa | [Square_American_Samoa.svg](Square_American_Samoa.svg) |
+| [<img src="Square_Andorra.svg" width="56" height="56" alt="Square_Andorra">](Square_Andorra.svg) | Square_Andorra | [Square_Andorra.svg](Square_Andorra.svg) |
+| [<img src="Square_Angola.svg" width="56" height="56" alt="Square_Angola">](Square_Angola.svg) | Square_Angola | [Square_Angola.svg](Square_Angola.svg) |
+| [<img src="Square_Anguilla.svg" width="56" height="56" alt="Square_Anguilla">](Square_Anguilla.svg) | Square_Anguilla | [Square_Anguilla.svg](Square_Anguilla.svg) |
+| [<img src="Square_Antarctica.svg" width="56" height="56" alt="Square_Antarctica">](Square_Antarctica.svg) | Square_Antarctica | [Square_Antarctica.svg](Square_Antarctica.svg) |
+| [<img src="Square_Antigua_and_Barbuda.svg" width="56" height="56" alt="Square_Antigua_and_Barbuda">](Square_Antigua_and_Barbuda.svg) | Square_Antigua_and_Barbuda | [Square_Antigua_and_Barbuda.svg](Square_Antigua_and_Barbuda.svg) |
+| [<img src="Square_Argentina.svg" width="56" height="56" alt="Square_Argentina">](Square_Argentina.svg) | Square_Argentina | [Square_Argentina.svg](Square_Argentina.svg) |
+| [<img src="Square_Armenia.svg" width="56" height="56" alt="Square_Armenia">](Square_Armenia.svg) | Square_Armenia | [Square_Armenia.svg](Square_Armenia.svg) |
+| [<img src="Square_Aruba.svg" width="56" height="56" alt="Square_Aruba">](Square_Aruba.svg) | Square_Aruba | [Square_Aruba.svg](Square_Aruba.svg) |
+| [<img src="Square_Ascension_Island.svg" width="56" height="56" alt="Square_Ascension_Island">](Square_Ascension_Island.svg) | Square_Ascension_Island | [Square_Ascension_Island.svg](Square_Ascension_Island.svg) |
+| [<img src="Square_Association_of_Southeast_Asian_Nations.svg" width="56" height="56" alt="Square_Association_of_Southeast_Asian_Nations">](Square_Association_of_Southeast_Asian_Nations.svg) | Square_Association_of_Southeast_Asian_Nations | [Square_Association_of_Southeast_Asian_Nations.svg](Square_Association_of_Southeast_Asian_Nations.svg) |
+| [<img src="Square_Australia.svg" width="56" height="56" alt="Square_Australia">](Square_Australia.svg) | Square_Australia | [Square_Australia.svg](Square_Australia.svg) |
+| [<img src="Square_Austria.svg" width="56" height="56" alt="Square_Austria">](Square_Austria.svg) | Square_Austria | [Square_Austria.svg](Square_Austria.svg) |
+| [<img src="Square_Azerbaijan.svg" width="56" height="56" alt="Square_Azerbaijan">](Square_Azerbaijan.svg) | Square_Azerbaijan | [Square_Azerbaijan.svg](Square_Azerbaijan.svg) |
+| [<img src="Square_Bahamas.svg" width="56" height="56" alt="Square_Bahamas">](Square_Bahamas.svg) | Square_Bahamas | [Square_Bahamas.svg](Square_Bahamas.svg) |
+| [<img src="Square_Bahrain.svg" width="56" height="56" alt="Square_Bahrain">](Square_Bahrain.svg) | Square_Bahrain | [Square_Bahrain.svg](Square_Bahrain.svg) |
+| [<img src="Square_Bangladesh.svg" width="56" height="56" alt="Square_Bangladesh">](Square_Bangladesh.svg) | Square_Bangladesh | [Square_Bangladesh.svg](Square_Bangladesh.svg) |
+| [<img src="Square_Barbados.svg" width="56" height="56" alt="Square_Barbados">](Square_Barbados.svg) | Square_Barbados | [Square_Barbados.svg](Square_Barbados.svg) |
+| [<img src="Square_Basque_Country.svg" width="56" height="56" alt="Square_Basque_Country">](Square_Basque_Country.svg) | Square_Basque_Country | [Square_Basque_Country.svg](Square_Basque_Country.svg) |
+| [<img src="Square_Belarus.svg" width="56" height="56" alt="Square_Belarus">](Square_Belarus.svg) | Square_Belarus | [Square_Belarus.svg](Square_Belarus.svg) |
+| [<img src="Square_Belgium.svg" width="56" height="56" alt="Square_Belgium">](Square_Belgium.svg) | Square_Belgium | [Square_Belgium.svg](Square_Belgium.svg) |
+| [<img src="Square_Belize.svg" width="56" height="56" alt="Square_Belize">](Square_Belize.svg) | Square_Belize | [Square_Belize.svg](Square_Belize.svg) |
+| [<img src="Square_Benin.svg" width="56" height="56" alt="Square_Benin">](Square_Benin.svg) | Square_Benin | [Square_Benin.svg](Square_Benin.svg) |
+| [<img src="Square_Bermuda.svg" width="56" height="56" alt="Square_Bermuda">](Square_Bermuda.svg) | Square_Bermuda | [Square_Bermuda.svg](Square_Bermuda.svg) |
+| [<img src="Square_Bhutan.svg" width="56" height="56" alt="Square_Bhutan">](Square_Bhutan.svg) | Square_Bhutan | [Square_Bhutan.svg](Square_Bhutan.svg) |
+| [<img src="Square_Bolivia.svg" width="56" height="56" alt="Square_Bolivia">](Square_Bolivia.svg) | Square_Bolivia | [Square_Bolivia.svg](Square_Bolivia.svg) |
+| [<img src="Square_Bonaire_Sint_Eustatius_and_Saba.svg" width="56" height="56" alt="Square_Bonaire_Sint_Eustatius_and_Saba">](Square_Bonaire_Sint_Eustatius_and_Saba.svg) | Square_Bonaire_Sint_Eustatius_and_Saba | [Square_Bonaire_Sint_Eustatius_and_Saba.svg](Square_Bonaire_Sint_Eustatius_and_Saba.svg) |
+| [<img src="Square_Bosnia_and_Herzegovina.svg" width="56" height="56" alt="Square_Bosnia_and_Herzegovina">](Square_Bosnia_and_Herzegovina.svg) | Square_Bosnia_and_Herzegovina | [Square_Bosnia_and_Herzegovina.svg](Square_Bosnia_and_Herzegovina.svg) |
+| [<img src="Square_Botswana.svg" width="56" height="56" alt="Square_Botswana">](Square_Botswana.svg) | Square_Botswana | [Square_Botswana.svg](Square_Botswana.svg) |
+| [<img src="Square_Bouvet_Island.svg" width="56" height="56" alt="Square_Bouvet_Island">](Square_Bouvet_Island.svg) | Square_Bouvet_Island | [Square_Bouvet_Island.svg](Square_Bouvet_Island.svg) |
+| [<img src="Square_Brazil.svg" width="56" height="56" alt="Square_Brazil">](Square_Brazil.svg) | Square_Brazil | [Square_Brazil.svg](Square_Brazil.svg) |
+| [<img src="Square_British_Indian_Ocean_Territory.svg" width="56" height="56" alt="Square_British_Indian_Ocean_Territory">](Square_British_Indian_Ocean_Territory.svg) | Square_British_Indian_Ocean_Territory | [Square_British_Indian_Ocean_Territory.svg](Square_British_Indian_Ocean_Territory.svg) |
+| [<img src="Square_Brunei_Darussalam.svg" width="56" height="56" alt="Square_Brunei_Darussalam">](Square_Brunei_Darussalam.svg) | Square_Brunei_Darussalam | [Square_Brunei_Darussalam.svg](Square_Brunei_Darussalam.svg) |
+| [<img src="Square_Bulgaria.svg" width="56" height="56" alt="Square_Bulgaria">](Square_Bulgaria.svg) | Square_Bulgaria | [Square_Bulgaria.svg](Square_Bulgaria.svg) |
+| [<img src="Square_Burkina_Faso.svg" width="56" height="56" alt="Square_Burkina_Faso">](Square_Burkina_Faso.svg) | Square_Burkina_Faso | [Square_Burkina_Faso.svg](Square_Burkina_Faso.svg) |
+| [<img src="Square_Burundi.svg" width="56" height="56" alt="Square_Burundi">](Square_Burundi.svg) | Square_Burundi | [Square_Burundi.svg](Square_Burundi.svg) |
+| [<img src="Square_C_te_d_Ivoire.svg" width="56" height="56" alt="Square_C_te_d_Ivoire">](Square_C_te_d_Ivoire.svg) | Square_C_te_d_Ivoire | [Square_C_te_d_Ivoire.svg](Square_C_te_d_Ivoire.svg) |
+| [<img src="Square_Cabo_Verde.svg" width="56" height="56" alt="Square_Cabo_Verde">](Square_Cabo_Verde.svg) | Square_Cabo_Verde | [Square_Cabo_Verde.svg](Square_Cabo_Verde.svg) |
+| [<img src="Square_Cambodia.svg" width="56" height="56" alt="Square_Cambodia">](Square_Cambodia.svg) | Square_Cambodia | [Square_Cambodia.svg](Square_Cambodia.svg) |
+| [<img src="Square_Cameroon.svg" width="56" height="56" alt="Square_Cameroon">](Square_Cameroon.svg) | Square_Cameroon | [Square_Cameroon.svg](Square_Cameroon.svg) |
+| [<img src="Square_Canada.svg" width="56" height="56" alt="Square_Canada">](Square_Canada.svg) | Square_Canada | [Square_Canada.svg](Square_Canada.svg) |
+| [<img src="Square_Canary_Islands.svg" width="56" height="56" alt="Square_Canary_Islands">](Square_Canary_Islands.svg) | Square_Canary_Islands | [Square_Canary_Islands.svg](Square_Canary_Islands.svg) |
+| [<img src="Square_Catalonia.svg" width="56" height="56" alt="Square_Catalonia">](Square_Catalonia.svg) | Square_Catalonia | [Square_Catalonia.svg](Square_Catalonia.svg) |
+| [<img src="Square_Cayman_Islands.svg" width="56" height="56" alt="Square_Cayman_Islands">](Square_Cayman_Islands.svg) | Square_Cayman_Islands | [Square_Cayman_Islands.svg](Square_Cayman_Islands.svg) |
+| [<img src="Square_Central_African_Republic.svg" width="56" height="56" alt="Square_Central_African_Republic">](Square_Central_African_Republic.svg) | Square_Central_African_Republic | [Square_Central_African_Republic.svg](Square_Central_African_Republic.svg) |
+| [<img src="Square_Central_European_Free_Trade_Agreement.svg" width="56" height="56" alt="Square_Central_European_Free_Trade_Agreement">](Square_Central_European_Free_Trade_Agreement.svg) | Square_Central_European_Free_Trade_Agreement | [Square_Central_European_Free_Trade_Agreement.svg](Square_Central_European_Free_Trade_Agreement.svg) |
+| [<img src="Square_Chad.svg" width="56" height="56" alt="Square_Chad">](Square_Chad.svg) | Square_Chad | [Square_Chad.svg](Square_Chad.svg) |
+| [<img src="Square_Chile.svg" width="56" height="56" alt="Square_Chile">](Square_Chile.svg) | Square_Chile | [Square_Chile.svg](Square_Chile.svg) |
+| [<img src="Square_China.svg" width="56" height="56" alt="Square_China">](Square_China.svg) | Square_China | [Square_China.svg](Square_China.svg) |
+| [<img src="Square_China_Taiwan.svg" width="56" height="56" alt="Square_China_Taiwan">](Square_China_Taiwan.svg) | Square_China_Taiwan | [Square_China_Taiwan.svg](Square_China_Taiwan.svg) |
+| [<img src="Square_China_Taiwan(1).svg" width="56" height="56" alt="Square_China_Taiwan(1)">](Square_China_Taiwan(1).svg) | Square_China_Taiwan(1) | [Square_China_Taiwan(1).svg](Square_China_Taiwan(1).svg) |
+| [<img src="Square_Christmas_Island.svg" width="56" height="56" alt="Square_Christmas_Island">](Square_Christmas_Island.svg) | Square_Christmas_Island | [Square_Christmas_Island.svg](Square_Christmas_Island.svg) |
+| [<img src="Square_Clipperton_Island.svg" width="56" height="56" alt="Square_Clipperton_Island">](Square_Clipperton_Island.svg) | Square_Clipperton_Island | [Square_Clipperton_Island.svg](Square_Clipperton_Island.svg) |
+| [<img src="Square_Cocos_Keeling_Islands.svg" width="56" height="56" alt="Square_Cocos_Keeling_Islands">](Square_Cocos_Keeling_Islands.svg) | Square_Cocos_Keeling_Islands | [Square_Cocos_Keeling_Islands.svg](Square_Cocos_Keeling_Islands.svg) |
+| [<img src="Square_Colombia.svg" width="56" height="56" alt="Square_Colombia">](Square_Colombia.svg) | Square_Colombia | [Square_Colombia.svg](Square_Colombia.svg) |
+| [<img src="Square_Comoros.svg" width="56" height="56" alt="Square_Comoros">](Square_Comoros.svg) | Square_Comoros | [Square_Comoros.svg](Square_Comoros.svg) |
+| [<img src="Square_Cook_Islands.svg" width="56" height="56" alt="Square_Cook_Islands">](Square_Cook_Islands.svg) | Square_Cook_Islands | [Square_Cook_Islands.svg](Square_Cook_Islands.svg) |
+| [<img src="Square_Costa_Rica.svg" width="56" height="56" alt="Square_Costa_Rica">](Square_Costa_Rica.svg) | Square_Costa_Rica | [Square_Costa_Rica.svg](Square_Costa_Rica.svg) |
+| [<img src="Square_Croatia.svg" width="56" height="56" alt="Square_Croatia">](Square_Croatia.svg) | Square_Croatia | [Square_Croatia.svg](Square_Croatia.svg) |
+| [<img src="Square_Cuba.svg" width="56" height="56" alt="Square_Cuba">](Square_Cuba.svg) | Square_Cuba | [Square_Cuba.svg](Square_Cuba.svg) |
+| [<img src="Square_Cura_ao.svg" width="56" height="56" alt="Square_Cura_ao">](Square_Cura_ao.svg) | Square_Cura_ao | [Square_Cura_ao.svg](Square_Cura_ao.svg) |
+| [<img src="Square_Cyprus.svg" width="56" height="56" alt="Square_Cyprus">](Square_Cyprus.svg) | Square_Cyprus | [Square_Cyprus.svg](Square_Cyprus.svg) |
+| [<img src="Square_Czechia.svg" width="56" height="56" alt="Square_Czechia">](Square_Czechia.svg) | Square_Czechia | [Square_Czechia.svg](Square_Czechia.svg) |
+| [<img src="Square_Democratic_Republic_of_the_Congo.svg" width="56" height="56" alt="Square_Democratic_Republic_of_the_Congo">](Square_Democratic_Republic_of_the_Congo.svg) | Square_Democratic_Republic_of_the_Congo | [Square_Democratic_Republic_of_the_Congo.svg](Square_Democratic_Republic_of_the_Congo.svg) |
+| [<img src="Square_Denmark.svg" width="56" height="56" alt="Square_Denmark">](Square_Denmark.svg) | Square_Denmark | [Square_Denmark.svg](Square_Denmark.svg) |
+| [<img src="Square_Diego_Garcia.svg" width="56" height="56" alt="Square_Diego_Garcia">](Square_Diego_Garcia.svg) | Square_Diego_Garcia | [Square_Diego_Garcia.svg](Square_Diego_Garcia.svg) |
+| [<img src="Square_Djibouti.svg" width="56" height="56" alt="Square_Djibouti">](Square_Djibouti.svg) | Square_Djibouti | [Square_Djibouti.svg](Square_Djibouti.svg) |
+| [<img src="Square_Dominica.svg" width="56" height="56" alt="Square_Dominica">](Square_Dominica.svg) | Square_Dominica | [Square_Dominica.svg](Square_Dominica.svg) |
+| [<img src="Square_Dominican_Republic.svg" width="56" height="56" alt="Square_Dominican_Republic">](Square_Dominican_Republic.svg) | Square_Dominican_Republic | [Square_Dominican_Republic.svg](Square_Dominican_Republic.svg) |
+| [<img src="Square_East_African_Community.svg" width="56" height="56" alt="Square_East_African_Community">](Square_East_African_Community.svg) | Square_East_African_Community | [Square_East_African_Community.svg](Square_East_African_Community.svg) |
+| [<img src="Square_Ecuador.svg" width="56" height="56" alt="Square_Ecuador">](Square_Ecuador.svg) | Square_Ecuador | [Square_Ecuador.svg](Square_Ecuador.svg) |
+| [<img src="Square_Egypt.svg" width="56" height="56" alt="Square_Egypt">](Square_Egypt.svg) | Square_Egypt | [Square_Egypt.svg](Square_Egypt.svg) |
+| [<img src="Square_El_Salvador.svg" width="56" height="56" alt="Square_El_Salvador">](Square_El_Salvador.svg) | Square_El_Salvador | [Square_El_Salvador.svg](Square_El_Salvador.svg) |
+| [<img src="Square_England.svg" width="56" height="56" alt="Square_England">](Square_England.svg) | Square_England | [Square_England.svg](Square_England.svg) |
+| [<img src="Square_Equatorial_Guinea.svg" width="56" height="56" alt="Square_Equatorial_Guinea">](Square_Equatorial_Guinea.svg) | Square_Equatorial_Guinea | [Square_Equatorial_Guinea.svg](Square_Equatorial_Guinea.svg) |
+| [<img src="Square_Eritrea.svg" width="56" height="56" alt="Square_Eritrea">](Square_Eritrea.svg) | Square_Eritrea | [Square_Eritrea.svg](Square_Eritrea.svg) |
+| [<img src="Square_Estonia.svg" width="56" height="56" alt="Square_Estonia">](Square_Estonia.svg) | Square_Estonia | [Square_Estonia.svg](Square_Estonia.svg) |
+| [<img src="Square_Eswatini.svg" width="56" height="56" alt="Square_Eswatini">](Square_Eswatini.svg) | Square_Eswatini | [Square_Eswatini.svg](Square_Eswatini.svg) |
+| [<img src="Square_Ethiopia.svg" width="56" height="56" alt="Square_Ethiopia">](Square_Ethiopia.svg) | Square_Ethiopia | [Square_Ethiopia.svg](Square_Ethiopia.svg) |
+| [<img src="Square_European_Union.svg" width="56" height="56" alt="Square_European_Union">](Square_European_Union.svg) | Square_European_Union | [Square_European_Union.svg](Square_European_Union.svg) |
+| [<img src="Square_Falkland_Islands.svg" width="56" height="56" alt="Square_Falkland_Islands">](Square_Falkland_Islands.svg) | Square_Falkland_Islands | [Square_Falkland_Islands.svg](Square_Falkland_Islands.svg) |
+| [<img src="Square_Faroe_Islands.svg" width="56" height="56" alt="Square_Faroe_Islands">](Square_Faroe_Islands.svg) | Square_Faroe_Islands | [Square_Faroe_Islands.svg](Square_Faroe_Islands.svg) |
+| [<img src="Square_Federated_States_of_Micronesia.svg" width="56" height="56" alt="Square_Federated_States_of_Micronesia">](Square_Federated_States_of_Micronesia.svg) | Square_Federated_States_of_Micronesia | [Square_Federated_States_of_Micronesia.svg](Square_Federated_States_of_Micronesia.svg) |
+| [<img src="Square_Fiji.svg" width="56" height="56" alt="Square_Fiji">](Square_Fiji.svg) | Square_Fiji | [Square_Fiji.svg](Square_Fiji.svg) |
+| [<img src="Square_Finland.svg" width="56" height="56" alt="Square_Finland">](Square_Finland.svg) | Square_Finland | [Square_Finland.svg](Square_Finland.svg) |
+| [<img src="Square_France.svg" width="56" height="56" alt="Square_France">](Square_France.svg) | Square_France | [Square_France.svg](Square_France.svg) |
+| [<img src="Square_French_Guiana.svg" width="56" height="56" alt="Square_French_Guiana">](Square_French_Guiana.svg) | Square_French_Guiana | [Square_French_Guiana.svg](Square_French_Guiana.svg) |
+| [<img src="Square_French_Polynesia.svg" width="56" height="56" alt="Square_French_Polynesia">](Square_French_Polynesia.svg) | Square_French_Polynesia | [Square_French_Polynesia.svg](Square_French_Polynesia.svg) |
+| [<img src="Square_French_Southern_Territories.svg" width="56" height="56" alt="Square_French_Southern_Territories">](Square_French_Southern_Territories.svg) | Square_French_Southern_Territories | [Square_French_Southern_Territories.svg](Square_French_Southern_Territories.svg) |
+| [<img src="Square_Gabon.svg" width="56" height="56" alt="Square_Gabon">](Square_Gabon.svg) | Square_Gabon | [Square_Gabon.svg](Square_Gabon.svg) |
+| [<img src="Square_Galicia.svg" width="56" height="56" alt="Square_Galicia">](Square_Galicia.svg) | Square_Galicia | [Square_Galicia.svg](Square_Galicia.svg) |
+| [<img src="Square_Gambia.svg" width="56" height="56" alt="Square_Gambia">](Square_Gambia.svg) | Square_Gambia | [Square_Gambia.svg](Square_Gambia.svg) |
+| [<img src="Square_Georgia.svg" width="56" height="56" alt="Square_Georgia">](Square_Georgia.svg) | Square_Georgia | [Square_Georgia.svg](Square_Georgia.svg) |
+| [<img src="Square_Germany.svg" width="56" height="56" alt="Square_Germany">](Square_Germany.svg) | Square_Germany | [Square_Germany.svg](Square_Germany.svg) |
+| [<img src="Square_Ghana.svg" width="56" height="56" alt="Square_Ghana">](Square_Ghana.svg) | Square_Ghana | [Square_Ghana.svg](Square_Ghana.svg) |
+| [<img src="Square_Gibraltar.svg" width="56" height="56" alt="Square_Gibraltar">](Square_Gibraltar.svg) | Square_Gibraltar | [Square_Gibraltar.svg](Square_Gibraltar.svg) |
+| [<img src="Square_Greece.svg" width="56" height="56" alt="Square_Greece">](Square_Greece.svg) | Square_Greece | [Square_Greece.svg](Square_Greece.svg) |
+| [<img src="Square_Greenland.svg" width="56" height="56" alt="Square_Greenland">](Square_Greenland.svg) | Square_Greenland | [Square_Greenland.svg](Square_Greenland.svg) |
+| [<img src="Square_Grenada.svg" width="56" height="56" alt="Square_Grenada">](Square_Grenada.svg) | Square_Grenada | [Square_Grenada.svg](Square_Grenada.svg) |
+| [<img src="Square_Guadeloupe.svg" width="56" height="56" alt="Square_Guadeloupe">](Square_Guadeloupe.svg) | Square_Guadeloupe | [Square_Guadeloupe.svg](Square_Guadeloupe.svg) |
+| [<img src="Square_Guam.svg" width="56" height="56" alt="Square_Guam">](Square_Guam.svg) | Square_Guam | [Square_Guam.svg](Square_Guam.svg) |
+| [<img src="Square_Guatemala.svg" width="56" height="56" alt="Square_Guatemala">](Square_Guatemala.svg) | Square_Guatemala | [Square_Guatemala.svg](Square_Guatemala.svg) |
+| [<img src="Square_Guernsey.svg" width="56" height="56" alt="Square_Guernsey">](Square_Guernsey.svg) | Square_Guernsey | [Square_Guernsey.svg](Square_Guernsey.svg) |
+| [<img src="Square_Guinea.svg" width="56" height="56" alt="Square_Guinea">](Square_Guinea.svg) | Square_Guinea | [Square_Guinea.svg](Square_Guinea.svg) |
+| [<img src="Square_Guinea_Bissau.svg" width="56" height="56" alt="Square_Guinea_Bissau">](Square_Guinea_Bissau.svg) | Square_Guinea_Bissau | [Square_Guinea_Bissau.svg](Square_Guinea_Bissau.svg) |
+| [<img src="Square_Guyana.svg" width="56" height="56" alt="Square_Guyana">](Square_Guyana.svg) | Square_Guyana | [Square_Guyana.svg](Square_Guyana.svg) |
+| [<img src="Square_Haiti.svg" width="56" height="56" alt="Square_Haiti">](Square_Haiti.svg) | Square_Haiti | [Square_Haiti.svg](Square_Haiti.svg) |
+| [<img src="Square_Heard_Island_and_McDonald_Islands.svg" width="56" height="56" alt="Square_Heard_Island_and_McDonald_Islands">](Square_Heard_Island_and_McDonald_Islands.svg) | Square_Heard_Island_and_McDonald_Islands | [Square_Heard_Island_and_McDonald_Islands.svg](Square_Heard_Island_and_McDonald_Islands.svg) |
+| [<img src="Square_Holy_See.svg" width="56" height="56" alt="Square_Holy_See">](Square_Holy_See.svg) | Square_Holy_See | [Square_Holy_See.svg](Square_Holy_See.svg) |
+| [<img src="Square_Honduras.svg" width="56" height="56" alt="Square_Honduras">](Square_Honduras.svg) | Square_Honduras | [Square_Honduras.svg](Square_Honduras.svg) |
+| [<img src="Square_Hong_Kong.svg" width="56" height="56" alt="Square_Hong_Kong">](Square_Hong_Kong.svg) | Square_Hong_Kong | [Square_Hong_Kong.svg](Square_Hong_Kong.svg) |
+| [<img src="Square_Hungary.svg" width="56" height="56" alt="Square_Hungary">](Square_Hungary.svg) | Square_Hungary | [Square_Hungary.svg](Square_Hungary.svg) |
+| [<img src="Square_Iceland.svg" width="56" height="56" alt="Square_Iceland">](Square_Iceland.svg) | Square_Iceland | [Square_Iceland.svg](Square_Iceland.svg) |
+| [<img src="Square_India.svg" width="56" height="56" alt="Square_India">](Square_India.svg) | Square_India | [Square_India.svg](Square_India.svg) |
+| [<img src="Square_Indonesia.svg" width="56" height="56" alt="Square_Indonesia">](Square_Indonesia.svg) | Square_Indonesia | [Square_Indonesia.svg](Square_Indonesia.svg) |
+| [<img src="Square_Iran.svg" width="56" height="56" alt="Square_Iran">](Square_Iran.svg) | Square_Iran | [Square_Iran.svg](Square_Iran.svg) |
+| [<img src="Square_Iraq.svg" width="56" height="56" alt="Square_Iraq">](Square_Iraq.svg) | Square_Iraq | [Square_Iraq.svg](Square_Iraq.svg) |
+| [<img src="Square_Ireland.svg" width="56" height="56" alt="Square_Ireland">](Square_Ireland.svg) | Square_Ireland | [Square_Ireland.svg](Square_Ireland.svg) |
+| [<img src="Square_Isle_of_Man.svg" width="56" height="56" alt="Square_Isle_of_Man">](Square_Isle_of_Man.svg) | Square_Isle_of_Man | [Square_Isle_of_Man.svg](Square_Isle_of_Man.svg) |
+| [<img src="Square_Israel.svg" width="56" height="56" alt="Square_Israel">](Square_Israel.svg) | Square_Israel | [Square_Israel.svg](Square_Israel.svg) |
+| [<img src="Square_Italy.svg" width="56" height="56" alt="Square_Italy">](Square_Italy.svg) | Square_Italy | [Square_Italy.svg](Square_Italy.svg) |
+| [<img src="Square_Jamaica.svg" width="56" height="56" alt="Square_Jamaica">](Square_Jamaica.svg) | Square_Jamaica | [Square_Jamaica.svg](Square_Jamaica.svg) |
+| [<img src="Square_Japan.svg" width="56" height="56" alt="Square_Japan">](Square_Japan.svg) | Square_Japan | [Square_Japan.svg](Square_Japan.svg) |
+| [<img src="Square_Jersey.svg" width="56" height="56" alt="Square_Jersey">](Square_Jersey.svg) | Square_Jersey | [Square_Jersey.svg](Square_Jersey.svg) |
+| [<img src="Square_Jordan.svg" width="56" height="56" alt="Square_Jordan">](Square_Jordan.svg) | Square_Jordan | [Square_Jordan.svg](Square_Jordan.svg) |
+| [<img src="Square_Kazakhstan.svg" width="56" height="56" alt="Square_Kazakhstan">](Square_Kazakhstan.svg) | Square_Kazakhstan | [Square_Kazakhstan.svg](Square_Kazakhstan.svg) |
+| [<img src="Square_Kenya.svg" width="56" height="56" alt="Square_Kenya">](Square_Kenya.svg) | Square_Kenya | [Square_Kenya.svg](Square_Kenya.svg) |
+| [<img src="Square_Kiribati.svg" width="56" height="56" alt="Square_Kiribati">](Square_Kiribati.svg) | Square_Kiribati | [Square_Kiribati.svg](Square_Kiribati.svg) |
+| [<img src="Square_Kosovo.svg" width="56" height="56" alt="Square_Kosovo">](Square_Kosovo.svg) | Square_Kosovo | [Square_Kosovo.svg](Square_Kosovo.svg) |
+| [<img src="Square_Kuwait.svg" width="56" height="56" alt="Square_Kuwait">](Square_Kuwait.svg) | Square_Kuwait | [Square_Kuwait.svg](Square_Kuwait.svg) |
+| [<img src="Square_Kyrgyzstan.svg" width="56" height="56" alt="Square_Kyrgyzstan">](Square_Kyrgyzstan.svg) | Square_Kyrgyzstan | [Square_Kyrgyzstan.svg](Square_Kyrgyzstan.svg) |
+| [<img src="Square_Laos.svg" width="56" height="56" alt="Square_Laos">](Square_Laos.svg) | Square_Laos | [Square_Laos.svg](Square_Laos.svg) |
+| [<img src="Square_Latvia.svg" width="56" height="56" alt="Square_Latvia">](Square_Latvia.svg) | Square_Latvia | [Square_Latvia.svg](Square_Latvia.svg) |
+| [<img src="Square_League_of_Arab_States.svg" width="56" height="56" alt="Square_League_of_Arab_States">](Square_League_of_Arab_States.svg) | Square_League_of_Arab_States | [Square_League_of_Arab_States.svg](Square_League_of_Arab_States.svg) |
+| [<img src="Square_Lebanon.svg" width="56" height="56" alt="Square_Lebanon">](Square_Lebanon.svg) | Square_Lebanon | [Square_Lebanon.svg](Square_Lebanon.svg) |
+| [<img src="Square_Lesotho.svg" width="56" height="56" alt="Square_Lesotho">](Square_Lesotho.svg) | Square_Lesotho | [Square_Lesotho.svg](Square_Lesotho.svg) |
+| [<img src="Square_Liberia.svg" width="56" height="56" alt="Square_Liberia">](Square_Liberia.svg) | Square_Liberia | [Square_Liberia.svg](Square_Liberia.svg) |
+| [<img src="Square_Libya.svg" width="56" height="56" alt="Square_Libya">](Square_Libya.svg) | Square_Libya | [Square_Libya.svg](Square_Libya.svg) |
+| [<img src="Square_Liechtenstein.svg" width="56" height="56" alt="Square_Liechtenstein">](Square_Liechtenstein.svg) | Square_Liechtenstein | [Square_Liechtenstein.svg](Square_Liechtenstein.svg) |
+| [<img src="Square_Lithuania.svg" width="56" height="56" alt="Square_Lithuania">](Square_Lithuania.svg) | Square_Lithuania | [Square_Lithuania.svg](Square_Lithuania.svg) |
+| [<img src="Square_Luxembourg.svg" width="56" height="56" alt="Square_Luxembourg">](Square_Luxembourg.svg) | Square_Luxembourg | [Square_Luxembourg.svg](Square_Luxembourg.svg) |
+| [<img src="Square_Macau.svg" width="56" height="56" alt="Square_Macau">](Square_Macau.svg) | Square_Macau | [Square_Macau.svg](Square_Macau.svg) |
+| [<img src="Square_Madagascar.svg" width="56" height="56" alt="Square_Madagascar">](Square_Madagascar.svg) | Square_Madagascar | [Square_Madagascar.svg](Square_Madagascar.svg) |
+| [<img src="Square_Malawi.svg" width="56" height="56" alt="Square_Malawi">](Square_Malawi.svg) | Square_Malawi | [Square_Malawi.svg](Square_Malawi.svg) |
+| [<img src="Square_Malaysia.svg" width="56" height="56" alt="Square_Malaysia">](Square_Malaysia.svg) | Square_Malaysia | [Square_Malaysia.svg](Square_Malaysia.svg) |
+| [<img src="Square_Maldives.svg" width="56" height="56" alt="Square_Maldives">](Square_Maldives.svg) | Square_Maldives | [Square_Maldives.svg](Square_Maldives.svg) |
+| [<img src="Square_Mali.svg" width="56" height="56" alt="Square_Mali">](Square_Mali.svg) | Square_Mali | [Square_Mali.svg](Square_Mali.svg) |
+| [<img src="Square_Malta.svg" width="56" height="56" alt="Square_Malta">](Square_Malta.svg) | Square_Malta | [Square_Malta.svg](Square_Malta.svg) |
+| [<img src="Square_Marshall_Islands.svg" width="56" height="56" alt="Square_Marshall_Islands">](Square_Marshall_Islands.svg) | Square_Marshall_Islands | [Square_Marshall_Islands.svg](Square_Marshall_Islands.svg) |
+| [<img src="Square_Martinique.svg" width="56" height="56" alt="Square_Martinique">](Square_Martinique.svg) | Square_Martinique | [Square_Martinique.svg](Square_Martinique.svg) |
+| [<img src="Square_Mauritania.svg" width="56" height="56" alt="Square_Mauritania">](Square_Mauritania.svg) | Square_Mauritania | [Square_Mauritania.svg](Square_Mauritania.svg) |
+| [<img src="Square_Mauritius.svg" width="56" height="56" alt="Square_Mauritius">](Square_Mauritius.svg) | Square_Mauritius | [Square_Mauritius.svg](Square_Mauritius.svg) |
+| [<img src="Square_Mayotte.svg" width="56" height="56" alt="Square_Mayotte">](Square_Mayotte.svg) | Square_Mayotte | [Square_Mayotte.svg](Square_Mayotte.svg) |
+| [<img src="Square_Mexico.svg" width="56" height="56" alt="Square_Mexico">](Square_Mexico.svg) | Square_Mexico | [Square_Mexico.svg](Square_Mexico.svg) |
+| [<img src="Square_Moldova.svg" width="56" height="56" alt="Square_Moldova">](Square_Moldova.svg) | Square_Moldova | [Square_Moldova.svg](Square_Moldova.svg) |
+| [<img src="Square_Monaco.svg" width="56" height="56" alt="Square_Monaco">](Square_Monaco.svg) | Square_Monaco | [Square_Monaco.svg](Square_Monaco.svg) |
+| [<img src="Square_Mongolia.svg" width="56" height="56" alt="Square_Mongolia">](Square_Mongolia.svg) | Square_Mongolia | [Square_Mongolia.svg](Square_Mongolia.svg) |
+| [<img src="Square_Montenegro.svg" width="56" height="56" alt="Square_Montenegro">](Square_Montenegro.svg) | Square_Montenegro | [Square_Montenegro.svg](Square_Montenegro.svg) |
+| [<img src="Square_Montserrat.svg" width="56" height="56" alt="Square_Montserrat">](Square_Montserrat.svg) | Square_Montserrat | [Square_Montserrat.svg](Square_Montserrat.svg) |
+| [<img src="Square_Morocco.svg" width="56" height="56" alt="Square_Morocco">](Square_Morocco.svg) | Square_Morocco | [Square_Morocco.svg](Square_Morocco.svg) |
+| [<img src="Square_Mozambique.svg" width="56" height="56" alt="Square_Mozambique">](Square_Mozambique.svg) | Square_Mozambique | [Square_Mozambique.svg](Square_Mozambique.svg) |
+| [<img src="Square_Myanmar.svg" width="56" height="56" alt="Square_Myanmar">](Square_Myanmar.svg) | Square_Myanmar | [Square_Myanmar.svg](Square_Myanmar.svg) |
+| [<img src="Square_Namibia.svg" width="56" height="56" alt="Square_Namibia">](Square_Namibia.svg) | Square_Namibia | [Square_Namibia.svg](Square_Namibia.svg) |
+| [<img src="Square_Nauru.svg" width="56" height="56" alt="Square_Nauru">](Square_Nauru.svg) | Square_Nauru | [Square_Nauru.svg](Square_Nauru.svg) |
+| [<img src="Square_Nepal.svg" width="56" height="56" alt="Square_Nepal">](Square_Nepal.svg) | Square_Nepal | [Square_Nepal.svg](Square_Nepal.svg) |
+| [<img src="Square_Netherlands.svg" width="56" height="56" alt="Square_Netherlands">](Square_Netherlands.svg) | Square_Netherlands | [Square_Netherlands.svg](Square_Netherlands.svg) |
+| [<img src="Square_New_Caledonia.svg" width="56" height="56" alt="Square_New_Caledonia">](Square_New_Caledonia.svg) | Square_New_Caledonia | [Square_New_Caledonia.svg](Square_New_Caledonia.svg) |
+| [<img src="Square_New_Zealand.svg" width="56" height="56" alt="Square_New_Zealand">](Square_New_Zealand.svg) | Square_New_Zealand | [Square_New_Zealand.svg](Square_New_Zealand.svg) |
+| [<img src="Square_Nicaragua.svg" width="56" height="56" alt="Square_Nicaragua">](Square_Nicaragua.svg) | Square_Nicaragua | [Square_Nicaragua.svg](Square_Nicaragua.svg) |
+| [<img src="Square_Niger.svg" width="56" height="56" alt="Square_Niger">](Square_Niger.svg) | Square_Niger | [Square_Niger.svg](Square_Niger.svg) |
+| [<img src="Square_Nigeria.svg" width="56" height="56" alt="Square_Nigeria">](Square_Nigeria.svg) | Square_Nigeria | [Square_Nigeria.svg](Square_Nigeria.svg) |
+| [<img src="Square_Niue.svg" width="56" height="56" alt="Square_Niue">](Square_Niue.svg) | Square_Niue | [Square_Niue.svg](Square_Niue.svg) |
+| [<img src="Square_Norfolk_Island.svg" width="56" height="56" alt="Square_Norfolk_Island">](Square_Norfolk_Island.svg) | Square_Norfolk_Island | [Square_Norfolk_Island.svg](Square_Norfolk_Island.svg) |
+| [<img src="Square_North_Korea.svg" width="56" height="56" alt="Square_North_Korea">](Square_North_Korea.svg) | Square_North_Korea | [Square_North_Korea.svg](Square_North_Korea.svg) |
+| [<img src="Square_North_Macedonia.svg" width="56" height="56" alt="Square_North_Macedonia">](Square_North_Macedonia.svg) | Square_North_Macedonia | [Square_North_Macedonia.svg](Square_North_Macedonia.svg) |
+| [<img src="Square_Northern_Ireland.svg" width="56" height="56" alt="Square_Northern_Ireland">](Square_Northern_Ireland.svg) | Square_Northern_Ireland | [Square_Northern_Ireland.svg](Square_Northern_Ireland.svg) |
+| [<img src="Square_Northern_Mariana_Islands.svg" width="56" height="56" alt="Square_Northern_Mariana_Islands">](Square_Northern_Mariana_Islands.svg) | Square_Northern_Mariana_Islands | [Square_Northern_Mariana_Islands.svg](Square_Northern_Mariana_Islands.svg) |
+| [<img src="Square_Norway.svg" width="56" height="56" alt="Square_Norway">](Square_Norway.svg) | Square_Norway | [Square_Norway.svg](Square_Norway.svg) |
+| [<img src="Square_Oman.svg" width="56" height="56" alt="Square_Oman">](Square_Oman.svg) | Square_Oman | [Square_Oman.svg](Square_Oman.svg) |
+| [<img src="Square_Pacific_Community.svg" width="56" height="56" alt="Square_Pacific_Community">](Square_Pacific_Community.svg) | Square_Pacific_Community | [Square_Pacific_Community.svg](Square_Pacific_Community.svg) |
+| [<img src="Square_Pakistan.svg" width="56" height="56" alt="Square_Pakistan">](Square_Pakistan.svg) | Square_Pakistan | [Square_Pakistan.svg](Square_Pakistan.svg) |
+| [<img src="Square_Palau.svg" width="56" height="56" alt="Square_Palau">](Square_Palau.svg) | Square_Palau | [Square_Palau.svg](Square_Palau.svg) |
+| [<img src="Square_Panama.svg" width="56" height="56" alt="Square_Panama">](Square_Panama.svg) | Square_Panama | [Square_Panama.svg](Square_Panama.svg) |
+| [<img src="Square_Papua_New_Guinea.svg" width="56" height="56" alt="Square_Papua_New_Guinea">](Square_Papua_New_Guinea.svg) | Square_Papua_New_Guinea | [Square_Papua_New_Guinea.svg](Square_Papua_New_Guinea.svg) |
+| [<img src="Square_Paraguay.svg" width="56" height="56" alt="Square_Paraguay">](Square_Paraguay.svg) | Square_Paraguay | [Square_Paraguay.svg](Square_Paraguay.svg) |
+| [<img src="Square_Peru.svg" width="56" height="56" alt="Square_Peru">](Square_Peru.svg) | Square_Peru | [Square_Peru.svg](Square_Peru.svg) |
+| [<img src="Square_Philippines.svg" width="56" height="56" alt="Square_Philippines">](Square_Philippines.svg) | Square_Philippines | [Square_Philippines.svg](Square_Philippines.svg) |
+| [<img src="Square_Pitcairn.svg" width="56" height="56" alt="Square_Pitcairn">](Square_Pitcairn.svg) | Square_Pitcairn | [Square_Pitcairn.svg](Square_Pitcairn.svg) |
+| [<img src="Square_Poland.svg" width="56" height="56" alt="Square_Poland">](Square_Poland.svg) | Square_Poland | [Square_Poland.svg](Square_Poland.svg) |
+| [<img src="Square_Portugal.svg" width="56" height="56" alt="Square_Portugal">](Square_Portugal.svg) | Square_Portugal | [Square_Portugal.svg](Square_Portugal.svg) |
+| [<img src="Square_Puerto_Rico.svg" width="56" height="56" alt="Square_Puerto_Rico">](Square_Puerto_Rico.svg) | Square_Puerto_Rico | [Square_Puerto_Rico.svg](Square_Puerto_Rico.svg) |
+| [<img src="Square_Qatar.svg" width="56" height="56" alt="Square_Qatar">](Square_Qatar.svg) | Square_Qatar | [Square_Qatar.svg](Square_Qatar.svg) |
+| [<img src="Square_R_union.svg" width="56" height="56" alt="Square_R_union">](Square_R_union.svg) | Square_R_union | [Square_R_union.svg](Square_R_union.svg) |
+| [<img src="Square_Republic_of_the_Congo.svg" width="56" height="56" alt="Square_Republic_of_the_Congo">](Square_Republic_of_the_Congo.svg) | Square_Republic_of_the_Congo | [Square_Republic_of_the_Congo.svg](Square_Republic_of_the_Congo.svg) |
+| [<img src="Square_Romania.svg" width="56" height="56" alt="Square_Romania">](Square_Romania.svg) | Square_Romania | [Square_Romania.svg](Square_Romania.svg) |
+| [<img src="Square_Russia.svg" width="56" height="56" alt="Square_Russia">](Square_Russia.svg) | Square_Russia | [Square_Russia.svg](Square_Russia.svg) |
+| [<img src="Square_Rwanda.svg" width="56" height="56" alt="Square_Rwanda">](Square_Rwanda.svg) | Square_Rwanda | [Square_Rwanda.svg](Square_Rwanda.svg) |
+| [<img src="Square_Saint_Barth_lemy.svg" width="56" height="56" alt="Square_Saint_Barth_lemy">](Square_Saint_Barth_lemy.svg) | Square_Saint_Barth_lemy | [Square_Saint_Barth_lemy.svg](Square_Saint_Barth_lemy.svg) |
+| [<img src="Square_Saint_Helena.svg" width="56" height="56" alt="Square_Saint_Helena">](Square_Saint_Helena.svg) | Square_Saint_Helena | [Square_Saint_Helena.svg](Square_Saint_Helena.svg) |
+| [<img src="Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg" width="56" height="56" alt="Square_Saint_Helena_Ascension_and_Tristan_da_Cunha">](Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) | Square_Saint_Helena_Ascension_and_Tristan_da_Cunha | [Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg](Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg) |
+| [<img src="Square_Saint_Kitts_and_Nevis.svg" width="56" height="56" alt="Square_Saint_Kitts_and_Nevis">](Square_Saint_Kitts_and_Nevis.svg) | Square_Saint_Kitts_and_Nevis | [Square_Saint_Kitts_and_Nevis.svg](Square_Saint_Kitts_and_Nevis.svg) |
+| [<img src="Square_Saint_Lucia.svg" width="56" height="56" alt="Square_Saint_Lucia">](Square_Saint_Lucia.svg) | Square_Saint_Lucia | [Square_Saint_Lucia.svg](Square_Saint_Lucia.svg) |
+| [<img src="Square_Saint_Martin.svg" width="56" height="56" alt="Square_Saint_Martin">](Square_Saint_Martin.svg) | Square_Saint_Martin | [Square_Saint_Martin.svg](Square_Saint_Martin.svg) |
+| [<img src="Square_Saint_Pierre_and_Miquelon.svg" width="56" height="56" alt="Square_Saint_Pierre_and_Miquelon">](Square_Saint_Pierre_and_Miquelon.svg) | Square_Saint_Pierre_and_Miquelon | [Square_Saint_Pierre_and_Miquelon.svg](Square_Saint_Pierre_and_Miquelon.svg) |
+| [<img src="Square_Saint_Vincent_and_the_Grenadines.svg" width="56" height="56" alt="Square_Saint_Vincent_and_the_Grenadines">](Square_Saint_Vincent_and_the_Grenadines.svg) | Square_Saint_Vincent_and_the_Grenadines | [Square_Saint_Vincent_and_the_Grenadines.svg](Square_Saint_Vincent_and_the_Grenadines.svg) |
+| [<img src="Square_Samoa.svg" width="56" height="56" alt="Square_Samoa">](Square_Samoa.svg) | Square_Samoa | [Square_Samoa.svg](Square_Samoa.svg) |
+| [<img src="Square_San_Marino.svg" width="56" height="56" alt="Square_San_Marino">](Square_San_Marino.svg) | Square_San_Marino | [Square_San_Marino.svg](Square_San_Marino.svg) |
+| [<img src="Square_Sao_Tome_and_Principe.svg" width="56" height="56" alt="Square_Sao_Tome_and_Principe">](Square_Sao_Tome_and_Principe.svg) | Square_Sao_Tome_and_Principe | [Square_Sao_Tome_and_Principe.svg](Square_Sao_Tome_and_Principe.svg) |
+| [<img src="Square_Saudi_Arabia.svg" width="56" height="56" alt="Square_Saudi_Arabia">](Square_Saudi_Arabia.svg) | Square_Saudi_Arabia | [Square_Saudi_Arabia.svg](Square_Saudi_Arabia.svg) |
+| [<img src="Square_Scotland.svg" width="56" height="56" alt="Square_Scotland">](Square_Scotland.svg) | Square_Scotland | [Square_Scotland.svg](Square_Scotland.svg) |
+| [<img src="Square_Senegal.svg" width="56" height="56" alt="Square_Senegal">](Square_Senegal.svg) | Square_Senegal | [Square_Senegal.svg](Square_Senegal.svg) |
+| [<img src="Square_Serbia.svg" width="56" height="56" alt="Square_Serbia">](Square_Serbia.svg) | Square_Serbia | [Square_Serbia.svg](Square_Serbia.svg) |
+| [<img src="Square_Seychelles.svg" width="56" height="56" alt="Square_Seychelles">](Square_Seychelles.svg) | Square_Seychelles | [Square_Seychelles.svg](Square_Seychelles.svg) |
+| [<img src="Square_Sierra_Leone.svg" width="56" height="56" alt="Square_Sierra_Leone">](Square_Sierra_Leone.svg) | Square_Sierra_Leone | [Square_Sierra_Leone.svg](Square_Sierra_Leone.svg) |
+| [<img src="Square_Singapore.svg" width="56" height="56" alt="Square_Singapore">](Square_Singapore.svg) | Square_Singapore | [Square_Singapore.svg](Square_Singapore.svg) |
+| [<img src="Square_Sint_Maarten.svg" width="56" height="56" alt="Square_Sint_Maarten">](Square_Sint_Maarten.svg) | Square_Sint_Maarten | [Square_Sint_Maarten.svg](Square_Sint_Maarten.svg) |
+| [<img src="Square_Slovakia.svg" width="56" height="56" alt="Square_Slovakia">](Square_Slovakia.svg) | Square_Slovakia | [Square_Slovakia.svg](Square_Slovakia.svg) |
+| [<img src="Square_Slovenia.svg" width="56" height="56" alt="Square_Slovenia">](Square_Slovenia.svg) | Square_Slovenia | [Square_Slovenia.svg](Square_Slovenia.svg) |
+| [<img src="Square_Solomon_Islands.svg" width="56" height="56" alt="Square_Solomon_Islands">](Square_Solomon_Islands.svg) | Square_Solomon_Islands | [Square_Solomon_Islands.svg](Square_Solomon_Islands.svg) |
+| [<img src="Square_Somalia.svg" width="56" height="56" alt="Square_Somalia">](Square_Somalia.svg) | Square_Somalia | [Square_Somalia.svg](Square_Somalia.svg) |
+| [<img src="Square_South_Africa.svg" width="56" height="56" alt="Square_South_Africa">](Square_South_Africa.svg) | Square_South_Africa | [Square_South_Africa.svg](Square_South_Africa.svg) |
+| [<img src="Square_South_Georgia_and_the_South_Sandwich_Islands.svg" width="56" height="56" alt="Square_South_Georgia_and_the_South_Sandwich_Islands">](Square_South_Georgia_and_the_South_Sandwich_Islands.svg) | Square_South_Georgia_and_the_South_Sandwich_Islands | [Square_South_Georgia_and_the_South_Sandwich_Islands.svg](Square_South_Georgia_and_the_South_Sandwich_Islands.svg) |
+| [<img src="Square_South_Korea.svg" width="56" height="56" alt="Square_South_Korea">](Square_South_Korea.svg) | Square_South_Korea | [Square_South_Korea.svg](Square_South_Korea.svg) |
+| [<img src="Square_South_Sudan.svg" width="56" height="56" alt="Square_South_Sudan">](Square_South_Sudan.svg) | Square_South_Sudan | [Square_South_Sudan.svg](Square_South_Sudan.svg) |
+| [<img src="Square_Spain.svg" width="56" height="56" alt="Square_Spain">](Square_Spain.svg) | Square_Spain | [Square_Spain.svg](Square_Spain.svg) |
+| [<img src="Square_Sri_Lanka.svg" width="56" height="56" alt="Square_Sri_Lanka">](Square_Sri_Lanka.svg) | Square_Sri_Lanka | [Square_Sri_Lanka.svg](Square_Sri_Lanka.svg) |
+| [<img src="Square_State_of_Palestine.svg" width="56" height="56" alt="Square_State_of_Palestine">](Square_State_of_Palestine.svg) | Square_State_of_Palestine | [Square_State_of_Palestine.svg](Square_State_of_Palestine.svg) |
+| [<img src="Square_Sudan.svg" width="56" height="56" alt="Square_Sudan">](Square_Sudan.svg) | Square_Sudan | [Square_Sudan.svg](Square_Sudan.svg) |
+| [<img src="Square_Suriname.svg" width="56" height="56" alt="Square_Suriname">](Square_Suriname.svg) | Square_Suriname | [Square_Suriname.svg](Square_Suriname.svg) |
+| [<img src="Square_Svalbard_and_Jan_Mayen.svg" width="56" height="56" alt="Square_Svalbard_and_Jan_Mayen">](Square_Svalbard_and_Jan_Mayen.svg) | Square_Svalbard_and_Jan_Mayen | [Square_Svalbard_and_Jan_Mayen.svg](Square_Svalbard_and_Jan_Mayen.svg) |
+| [<img src="Square_Sweden.svg" width="56" height="56" alt="Square_Sweden">](Square_Sweden.svg) | Square_Sweden | [Square_Sweden.svg](Square_Sweden.svg) |
+| [<img src="Square_Switzerland.svg" width="56" height="56" alt="Square_Switzerland">](Square_Switzerland.svg) | Square_Switzerland | [Square_Switzerland.svg](Square_Switzerland.svg) |
+| [<img src="Square_Syria.svg" width="56" height="56" alt="Square_Syria">](Square_Syria.svg) | Square_Syria | [Square_Syria.svg](Square_Syria.svg) |
+| [<img src="Square_Tajikistan.svg" width="56" height="56" alt="Square_Tajikistan">](Square_Tajikistan.svg) | Square_Tajikistan | [Square_Tajikistan.svg](Square_Tajikistan.svg) |
+| [<img src="Square_Tanzania.svg" width="56" height="56" alt="Square_Tanzania">](Square_Tanzania.svg) | Square_Tanzania | [Square_Tanzania.svg](Square_Tanzania.svg) |
+| [<img src="Square_Thailand.svg" width="56" height="56" alt="Square_Thailand">](Square_Thailand.svg) | Square_Thailand | [Square_Thailand.svg](Square_Thailand.svg) |
+| [<img src="Square_Timor_Leste.svg" width="56" height="56" alt="Square_Timor_Leste">](Square_Timor_Leste.svg) | Square_Timor_Leste | [Square_Timor_Leste.svg](Square_Timor_Leste.svg) |
+| [<img src="Square_Togo.svg" width="56" height="56" alt="Square_Togo">](Square_Togo.svg) | Square_Togo | [Square_Togo.svg](Square_Togo.svg) |
+| [<img src="Square_Tokelau.svg" width="56" height="56" alt="Square_Tokelau">](Square_Tokelau.svg) | Square_Tokelau | [Square_Tokelau.svg](Square_Tokelau.svg) |
+| [<img src="Square_Tonga.svg" width="56" height="56" alt="Square_Tonga">](Square_Tonga.svg) | Square_Tonga | [Square_Tonga.svg](Square_Tonga.svg) |
+| [<img src="Square_Trinidad_and_Tobago.svg" width="56" height="56" alt="Square_Trinidad_and_Tobago">](Square_Trinidad_and_Tobago.svg) | Square_Trinidad_and_Tobago | [Square_Trinidad_and_Tobago.svg](Square_Trinidad_and_Tobago.svg) |
+| [<img src="Square_Tristan_da_Cunha.svg" width="56" height="56" alt="Square_Tristan_da_Cunha">](Square_Tristan_da_Cunha.svg) | Square_Tristan_da_Cunha | [Square_Tristan_da_Cunha.svg](Square_Tristan_da_Cunha.svg) |
+| [<img src="Square_Tunisia.svg" width="56" height="56" alt="Square_Tunisia">](Square_Tunisia.svg) | Square_Tunisia | [Square_Tunisia.svg](Square_Tunisia.svg) |
+| [<img src="Square_Turkey.svg" width="56" height="56" alt="Square_Turkey">](Square_Turkey.svg) | Square_Turkey | [Square_Turkey.svg](Square_Turkey.svg) |
+| [<img src="Square_Turkmenistan.svg" width="56" height="56" alt="Square_Turkmenistan">](Square_Turkmenistan.svg) | Square_Turkmenistan | [Square_Turkmenistan.svg](Square_Turkmenistan.svg) |
+| [<img src="Square_Turks_and_Caicos_Islands.svg" width="56" height="56" alt="Square_Turks_and_Caicos_Islands">](Square_Turks_and_Caicos_Islands.svg) | Square_Turks_and_Caicos_Islands | [Square_Turks_and_Caicos_Islands.svg](Square_Turks_and_Caicos_Islands.svg) |
+| [<img src="Square_Tuvalu.svg" width="56" height="56" alt="Square_Tuvalu">](Square_Tuvalu.svg) | Square_Tuvalu | [Square_Tuvalu.svg](Square_Tuvalu.svg) |
+| [<img src="Square_Uganda.svg" width="56" height="56" alt="Square_Uganda">](Square_Uganda.svg) | Square_Uganda | [Square_Uganda.svg](Square_Uganda.svg) |
+| [<img src="Square_Ukraine.svg" width="56" height="56" alt="Square_Ukraine">](Square_Ukraine.svg) | Square_Ukraine | [Square_Ukraine.svg](Square_Ukraine.svg) |
+| [<img src="Square_United_Arab_Emirates.svg" width="56" height="56" alt="Square_United_Arab_Emirates">](Square_United_Arab_Emirates.svg) | Square_United_Arab_Emirates | [Square_United_Arab_Emirates.svg](Square_United_Arab_Emirates.svg) |
+| [<img src="Square_United_Kingdom.svg" width="56" height="56" alt="Square_United_Kingdom">](Square_United_Kingdom.svg) | Square_United_Kingdom | [Square_United_Kingdom.svg](Square_United_Kingdom.svg) |
+| [<img src="Square_United_Nations.svg" width="56" height="56" alt="Square_United_Nations">](Square_United_Nations.svg) | Square_United_Nations | [Square_United_Nations.svg](Square_United_Nations.svg) |
+| [<img src="Square_United_States.svg" width="56" height="56" alt="Square_United_States">](Square_United_States.svg) | Square_United_States | [Square_United_States.svg](Square_United_States.svg) |
+| [<img src="Square_United_States_Minor_Outlying_Islands.svg" width="56" height="56" alt="Square_United_States_Minor_Outlying_Islands">](Square_United_States_Minor_Outlying_Islands.svg) | Square_United_States_Minor_Outlying_Islands | [Square_United_States_Minor_Outlying_Islands.svg](Square_United_States_Minor_Outlying_Islands.svg) |
+| [<img src="Square_Uruguay.svg" width="56" height="56" alt="Square_Uruguay">](Square_Uruguay.svg) | Square_Uruguay | [Square_Uruguay.svg](Square_Uruguay.svg) |
+| [<img src="Square_Uzbekistan.svg" width="56" height="56" alt="Square_Uzbekistan">](Square_Uzbekistan.svg) | Square_Uzbekistan | [Square_Uzbekistan.svg](Square_Uzbekistan.svg) |
+| [<img src="Square_Vanuatu.svg" width="56" height="56" alt="Square_Vanuatu">](Square_Vanuatu.svg) | Square_Vanuatu | [Square_Vanuatu.svg](Square_Vanuatu.svg) |
+| [<img src="Square_Venezuela.svg" width="56" height="56" alt="Square_Venezuela">](Square_Venezuela.svg) | Square_Venezuela | [Square_Venezuela.svg](Square_Venezuela.svg) |
+| [<img src="Square_Vietnam.svg" width="56" height="56" alt="Square_Vietnam">](Square_Vietnam.svg) | Square_Vietnam | [Square_Vietnam.svg](Square_Vietnam.svg) |
+| [<img src="Square_Virgin_Islands_British.svg" width="56" height="56" alt="Square_Virgin_Islands_British">](Square_Virgin_Islands_British.svg) | Square_Virgin_Islands_British | [Square_Virgin_Islands_British.svg](Square_Virgin_Islands_British.svg) |
+| [<img src="Square_Virgin_Islands_U_S.svg" width="56" height="56" alt="Square_Virgin_Islands_U_S">](Square_Virgin_Islands_U_S.svg) | Square_Virgin_Islands_U_S | [Square_Virgin_Islands_U_S.svg](Square_Virgin_Islands_U_S.svg) |
+| [<img src="Square_Wales.svg" width="56" height="56" alt="Square_Wales">](Square_Wales.svg) | Square_Wales | [Square_Wales.svg](Square_Wales.svg) |
+| [<img src="Square_Wallis_and_Futuna.svg" width="56" height="56" alt="Square_Wallis_and_Futuna">](Square_Wallis_and_Futuna.svg) | Square_Wallis_and_Futuna | [Square_Wallis_and_Futuna.svg](Square_Wallis_and_Futuna.svg) |
+| [<img src="Square_Western_Sahara.svg" width="56" height="56" alt="Square_Western_Sahara">](Square_Western_Sahara.svg) | Square_Western_Sahara | [Square_Western_Sahara.svg](Square_Western_Sahara.svg) |
+| [<img src="Square_Yemen.svg" width="56" height="56" alt="Square_Yemen">](Square_Yemen.svg) | Square_Yemen | [Square_Yemen.svg](Square_Yemen.svg) |
+| [<img src="Square_Zambia.svg" width="56" height="56" alt="Square_Zambia">](Square_Zambia.svg) | Square_Zambia | [Square_Zambia.svg](Square_Zambia.svg) |
+| [<img src="Square_Zimbabwe.svg" width="56" height="56" alt="Square_Zimbabwe">](Square_Zimbabwe.svg) | Square_Zimbabwe | [Square_Zimbabwe.svg](Square_Zimbabwe.svg) |
+| [<img src="Sri_Lanka.svg" width="56" height="56" alt="Sri_Lanka">](Sri_Lanka.svg) | Sri_Lanka | [Sri_Lanka.svg](Sri_Lanka.svg) |
+| [<img src="State_of_Palestine.svg" width="56" height="56" alt="State_of_Palestine">](State_of_Palestine.svg) | State_of_Palestine | [State_of_Palestine.svg](State_of_Palestine.svg) |
 | [<img src="Sudan.svg" width="56" height="56" alt="Sudan">](Sudan.svg) | Sudan | [Sudan.svg](Sudan.svg) |
 | [<img src="Suriname.svg" width="56" height="56" alt="Suriname">](Suriname.svg) | Suriname | [Suriname.svg](Suriname.svg) |
-| [<img src="Svalbard_and_Jan_Mayen.svg" width="56" height="56" alt="Svalbard and Jan Mayen">](Svalbard_and_Jan_Mayen.svg) | Svalbard and Jan Mayen | [Svalbard_and_Jan_Mayen.svg](Svalbard_and_Jan_Mayen.svg) |
+| [<img src="Svalbard_and_Jan_Mayen.svg" width="56" height="56" alt="Svalbard_and_Jan_Mayen">](Svalbard_and_Jan_Mayen.svg) | Svalbard_and_Jan_Mayen | [Svalbard_and_Jan_Mayen.svg](Svalbard_and_Jan_Mayen.svg) |
 | [<img src="Sweden.svg" width="56" height="56" alt="Sweden">](Sweden.svg) | Sweden | [Sweden.svg](Sweden.svg) |
 | [<img src="Switzerland.svg" width="56" height="56" alt="Switzerland">](Switzerland.svg) | Switzerland | [Switzerland.svg](Switzerland.svg) |
 | [<img src="Syria.svg" width="56" height="56" alt="Syria">](Syria.svg) | Syria | [Syria.svg](Syria.svg) |
 | [<img src="Tajikistan.svg" width="56" height="56" alt="Tajikistan">](Tajikistan.svg) | Tajikistan | [Tajikistan.svg](Tajikistan.svg) |
 | [<img src="Tanzania.svg" width="56" height="56" alt="Tanzania">](Tanzania.svg) | Tanzania | [Tanzania.svg](Tanzania.svg) |
 | [<img src="Thailand.svg" width="56" height="56" alt="Thailand">](Thailand.svg) | Thailand | [Thailand.svg](Thailand.svg) |
-| [<img src="Timor_Leste.svg" width="56" height="56" alt="Timor-Leste">](Timor_Leste.svg) | Timor-Leste | [Timor_Leste.svg](Timor_Leste.svg) |
+| [<img src="Timor_Leste.svg" width="56" height="56" alt="Timor_Leste">](Timor_Leste.svg) | Timor_Leste | [Timor_Leste.svg](Timor_Leste.svg) |
 | [<img src="Togo.svg" width="56" height="56" alt="Togo">](Togo.svg) | Togo | [Togo.svg](Togo.svg) |
 | [<img src="Tokelau.svg" width="56" height="56" alt="Tokelau">](Tokelau.svg) | Tokelau | [Tokelau.svg](Tokelau.svg) |
 | [<img src="Tonga.svg" width="56" height="56" alt="Tonga">](Tonga.svg) | Tonga | [Tonga.svg](Tonga.svg) |
-| [<img src="Trinidad_and_Tobago.svg" width="56" height="56" alt="Trinidad and Tobago">](Trinidad_and_Tobago.svg) | Trinidad and Tobago | [Trinidad_and_Tobago.svg](Trinidad_and_Tobago.svg) |
-| [<img src="Tristan_da_Cunha.svg" width="56" height="56" alt="Tristan da Cunha">](Tristan_da_Cunha.svg) | Tristan da Cunha | [Tristan_da_Cunha.svg](Tristan_da_Cunha.svg) |
+| [<img src="Trinidad_and_Tobago.svg" width="56" height="56" alt="Trinidad_and_Tobago">](Trinidad_and_Tobago.svg) | Trinidad_and_Tobago | [Trinidad_and_Tobago.svg](Trinidad_and_Tobago.svg) |
+| [<img src="Tristan_da_Cunha.svg" width="56" height="56" alt="Tristan_da_Cunha">](Tristan_da_Cunha.svg) | Tristan_da_Cunha | [Tristan_da_Cunha.svg](Tristan_da_Cunha.svg) |
 | [<img src="Tunisia.svg" width="56" height="56" alt="Tunisia">](Tunisia.svg) | Tunisia | [Tunisia.svg](Tunisia.svg) |
 | [<img src="Turkey.svg" width="56" height="56" alt="Turkey">](Turkey.svg) | Turkey | [Turkey.svg](Turkey.svg) |
 | [<img src="Turkmenistan.svg" width="56" height="56" alt="Turkmenistan">](Turkmenistan.svg) | Turkmenistan | [Turkmenistan.svg](Turkmenistan.svg) |
-| [<img src="Turks_and_Caicos_Islands.svg" width="56" height="56" alt="Turks and Caicos Islands">](Turks_and_Caicos_Islands.svg) | Turks and Caicos Islands | [Turks_and_Caicos_Islands.svg](Turks_and_Caicos_Islands.svg) |
+| [<img src="Turks_and_Caicos_Islands.svg" width="56" height="56" alt="Turks_and_Caicos_Islands">](Turks_and_Caicos_Islands.svg) | Turks_and_Caicos_Islands | [Turks_and_Caicos_Islands.svg](Turks_and_Caicos_Islands.svg) |
 | [<img src="Tuvalu.svg" width="56" height="56" alt="Tuvalu">](Tuvalu.svg) | Tuvalu | [Tuvalu.svg](Tuvalu.svg) |
 | [<img src="Uganda.svg" width="56" height="56" alt="Uganda">](Uganda.svg) | Uganda | [Uganda.svg](Uganda.svg) |
 | [<img src="Ukraine.svg" width="56" height="56" alt="Ukraine">](Ukraine.svg) | Ukraine | [Ukraine.svg](Ukraine.svg) |
-| [<img src="United_Arab_Emirates.svg" width="56" height="56" alt="United Arab Emirates">](United_Arab_Emirates.svg) | United Arab Emirates | [United_Arab_Emirates.svg](United_Arab_Emirates.svg) |
-| [<img src="United_Kingdom.svg" width="56" height="56" alt="United Kingdom">](United_Kingdom.svg) | United Kingdom | [United_Kingdom.svg](United_Kingdom.svg) |
-| [<img src="United_Nations.svg" width="56" height="56" alt="United Nations">](United_Nations.svg) | United Nations | [United_Nations.svg](United_Nations.svg) |
-| [<img src="United_States.svg" width="56" height="56" alt="United States">](United_States.svg) | United States | [United_States.svg](United_States.svg) |
-| [<img src="United_States_Minor_Outlying_Islands.svg" width="56" height="56" alt="U.S. Outlying Islands">](United_States_Minor_Outlying_Islands.svg) | U.S. Outlying Islands | [United_States_Minor_Outlying_Islands.svg](United_States_Minor_Outlying_Islands.svg) |
+| [<img src="United_Arab_Emirates.svg" width="56" height="56" alt="United_Arab_Emirates">](United_Arab_Emirates.svg) | United_Arab_Emirates | [United_Arab_Emirates.svg](United_Arab_Emirates.svg) |
+| [<img src="United_Kingdom.svg" width="56" height="56" alt="United_Kingdom">](United_Kingdom.svg) | United_Kingdom | [United_Kingdom.svg](United_Kingdom.svg) |
+| [<img src="United_Nations.svg" width="56" height="56" alt="United_Nations">](United_Nations.svg) | United_Nations | [United_Nations.svg](United_Nations.svg) |
+| [<img src="United_States.svg" width="56" height="56" alt="United_States">](United_States.svg) | United_States | [United_States.svg](United_States.svg) |
+| [<img src="United_States_Minor_Outlying_Islands.svg" width="56" height="56" alt="United_States_Minor_Outlying_Islands">](United_States_Minor_Outlying_Islands.svg) | United_States_Minor_Outlying_Islands | [United_States_Minor_Outlying_Islands.svg](United_States_Minor_Outlying_Islands.svg) |
 | [<img src="Uruguay.svg" width="56" height="56" alt="Uruguay">](Uruguay.svg) | Uruguay | [Uruguay.svg](Uruguay.svg) |
 | [<img src="Uzbekistan.svg" width="56" height="56" alt="Uzbekistan">](Uzbekistan.svg) | Uzbekistan | [Uzbekistan.svg](Uzbekistan.svg) |
 | [<img src="Vanuatu.svg" width="56" height="56" alt="Vanuatu">](Vanuatu.svg) | Vanuatu | [Vanuatu.svg](Vanuatu.svg) |
 | [<img src="Venezuela.svg" width="56" height="56" alt="Venezuela">](Venezuela.svg) | Venezuela | [Venezuela.svg](Venezuela.svg) |
 | [<img src="Vietnam.svg" width="56" height="56" alt="Vietnam">](Vietnam.svg) | Vietnam | [Vietnam.svg](Vietnam.svg) |
-| [<img src="Virgin_Islands_British.svg" width="56" height="56" alt="British Virgin Islands">](Virgin_Islands_British.svg) | British Virgin Islands | [Virgin_Islands_British.svg](Virgin_Islands_British.svg) |
-| [<img src="Virgin_Islands_U_S.svg" width="56" height="56" alt="U.S. Virgin Islands">](Virgin_Islands_U_S.svg) | U.S. Virgin Islands | [Virgin_Islands_U_S.svg](Virgin_Islands_U_S.svg) |
+| [<img src="Virgin_Islands_British.svg" width="56" height="56" alt="Virgin_Islands_British">](Virgin_Islands_British.svg) | Virgin_Islands_British | [Virgin_Islands_British.svg](Virgin_Islands_British.svg) |
+| [<img src="Virgin_Islands_U_S.svg" width="56" height="56" alt="Virgin_Islands_U_S">](Virgin_Islands_U_S.svg) | Virgin_Islands_U_S | [Virgin_Islands_U_S.svg](Virgin_Islands_U_S.svg) |
 | [<img src="Wales.svg" width="56" height="56" alt="Wales">](Wales.svg) | Wales | [Wales.svg](Wales.svg) |
-| [<img src="Wallis_and_Futuna.svg" width="56" height="56" alt="Wallis and Futuna">](Wallis_and_Futuna.svg) | Wallis and Futuna | [Wallis_and_Futuna.svg](Wallis_and_Futuna.svg) |
-| [<img src="Western_Sahara.svg" width="56" height="56" alt="Western Sahara">](Western_Sahara.svg) | Western Sahara | [Western_Sahara.svg](Western_Sahara.svg) |
+| [<img src="Wallis_and_Futuna.svg" width="56" height="56" alt="Wallis_and_Futuna">](Wallis_and_Futuna.svg) | Wallis_and_Futuna | [Wallis_and_Futuna.svg](Wallis_and_Futuna.svg) |
+| [<img src="Western_Sahara.svg" width="56" height="56" alt="Western_Sahara">](Western_Sahara.svg) | Western_Sahara | [Western_Sahara.svg](Western_Sahara.svg) |
 | [<img src="Yemen.svg" width="56" height="56" alt="Yemen">](Yemen.svg) | Yemen | [Yemen.svg](Yemen.svg) |
 | [<img src="Zambia.svg" width="56" height="56" alt="Zambia">](Zambia.svg) | Zambia | [Zambia.svg](Zambia.svg) |
 | [<img src="Zimbabwe.svg" width="56" height="56" alt="Zimbabwe">](Zimbabwe.svg) | Zimbabwe | [Zimbabwe.svg](Zimbabwe.svg) |
