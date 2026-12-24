@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.184433164 0 0 1.184433164 -13.160744501 -13.279187817)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>NotebookLM</title>
-  <desc>Qure-style NotebookLM (NotebookLM) icon from LobeHub (application).</desc>
-  <defs>
-    <linearGradient id="p17-notebooklm-grad" gradientUnits="userSpaceOnUse" x1="12.0000" y1="3.1400" x2="12.0000" y2="21.1400"><stop offset="0.0" stop-color="#6AA8FD" /><stop offset="0.5" stop-color="#2AB673" /><stop offset="1.0" stop-color="#1E8E3E" /></linearGradient>
-  </defs>
-  <g transform="translate(13.0000, 12.3117) scale(4.916667)" fill-rule="evenodd" fill="url(#p17-notebooklm-grad)">
-    <path d="M11.999 3.14C5.372 3.14 0 8.588 0 15.312v5.828h2.212v-.58c0-2.728 2.178-4.938 4.866-4.938 2.688 0 4.866 2.21 4.866 4.937v.581h2.212v-.58c0-3.967-3.17-7.18-7.078-7.18a6.966 6.966 0 00-4.086 1.318C4.2 12.262 6.687 10.59 9.56 10.59c4.057 0 7.347 3.338 7.347 7.453v3.097h2.212v-3.097c0-5.355-4.28-9.698-9.56-9.698a9.438 9.438 0 00-6.217 2.332C4.984 7.528 8.244 5.383 12 5.383c5.406 0 9.788 4.446 9.788 9.93v5.827H24v-5.828C23.999 8.588 18.627 3.14 11.999 3.14z"></path>
-  </g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p17-notebooklm-grad" gradientUnits="userSpaceOnUse" x1="72.12" y1="19.59" x2="72.12" y2="124.41"><stop offset="0" stop-color="#6AA8FD"/><stop offset="0.5" stop-color="#2AB673"/><stop offset="1" stop-color="#1E8E3E"/></linearGradient></defs><path d="M72.12 19.59c-38.61 0-69.88 31.74-69.88 70.87v33.95H15.11v-3.38c0-15.89 12.69-28.76 28.36-28.76s28.36 12.87 28.36 28.76v3.38H84.7v-3.38c0-23.12-18.46-41.81-41.23-41.81a40.59 40.59 0 00-23.82 7.69C26.7 72.7 41.2 62.97 57.91 62.97c23.64 0 42.8 19.45 42.8 43.39v18.05h12.87V106.36c0-31.22-24.92-56.49-55.67-56.49A54.97 54.97 0 00 21.69 63.5c9.55-18.35 28.53-30.87 50.43-30.87c31.5 0 57.01 25.92 57.01 57.83v33.95H142V90.46c0-39.13-31.27-70.87-69.88-70.87Z" fill-rule="evenodd" fill="url(#p17-notebooklm-grad)"/></svg>
