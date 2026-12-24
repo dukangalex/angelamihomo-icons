@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.186440678 0 0 1.186440678 -13.423728814 -13.423728814)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>AssemblyAI</title>
-  <desc>Qure-style AssemblyAI (AssemblyAI) icon from LobeHub (model).</desc>
-  <defs>
-    <linearGradient id="p17-assemblyai-g0" gradientUnits="userSpaceOnUse" x1="12.0000" y1="1.5000" x2="12.0000" y2="22.2600"><stop offset="0.0" stop-color="#5C75E6" /><stop offset="0.5" stop-color="#2545D3" /><stop offset="1.0" stop-color="#1730A3" /></linearGradient>
-    <linearGradient id="p17-assemblyai-g1" gradientUnits="userSpaceOnUse" x1="12.0000" y1="1.5000" x2="12.0000" y2="22.2600"><stop offset="0.0" stop-color="#8394F1" /><stop offset="0.5" stop-color="#566DE8" /><stop offset="1.0" stop-color="#1534D9" /></linearGradient>
-  </defs>
-  <g transform="translate(13.0000, 13.5900) scale(4.916667)">
-    <path d="M10.595 1.5a3.695 3.695 0 00-3.444 2.355L0 22.26h5.432l5.629-14.486h.002a.96.96 0 011.782 0h.75V4.835h-1.393L13.498 1.5h-2.902z" fill="url(#p17-assemblyai-g0)"></path><path d="M7.151 3.855a3.695 3.695 0 013.26-2.35l-.002-.005H13.405c1.524 0 2.893.936 3.444 2.355L24 22.26h-5.525L11.54 4.413a2.528 2.528 0 00-4.609.006l.22-.564z" fill="url(#p17-assemblyai-g1)"></path>
-  </g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p17-assemblyai-g0" gradientUnits="userSpaceOnUse" x1="72" y1="11.45" x2="72" y2="132.55"><stop offset="0" stop-color="#5C75E6"/><stop offset="0.5" stop-color="#2545D3"/><stop offset="1" stop-color="#1730A3"/></linearGradient><linearGradient id="p17-assemblyai-g1" gradientUnits="userSpaceOnUse" x1="72" y1="11.45" x2="72" y2="132.55"><stop offset="0" stop-color="#8394F1"/><stop offset="0.5" stop-color="#566DE8"/><stop offset="1" stop-color="#1534D9"/></linearGradient></defs><path d="M63.83 11.45A21.53 21.53 0 00 43.71 25.16L2 132.55H33.68L66.52 48.03a5.6 5.6 0 01 10.44 0h4.37V30.88H73.17l7.58-19.43H63.83Z" fill="url(#p17-assemblyai-g0)"/><path d="M43.71 25.16A21.53 21.53 0 01 62.73 11.45H80.17c8.86 0 16.86 5.48 20.06 13.71L142 132.55H109.8L69.32 28.43a14.76 14.76 0 00-26.89.05l1.28-3.26Z" fill="url(#p17-assemblyai-g1)"/></svg>
