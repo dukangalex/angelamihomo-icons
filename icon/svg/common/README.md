@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-共 **2241** 个 SVG，统一为 **144×144**。按英文文件名排序，点击图标或文件名可查看原始素材。
+共 **2348** 个 SVG，统一为 **144×144**。按英文文件名排序，点击图标或文件名可查看原始素材。
 
 [返回项目说明](../../../README.md) · [PNG 总览](../../../docs/assets/common-overview.png?v=db53896922c4) · [可缩放 SVG 总览](../../../docs/assets/common-overview.svg?v=092053ecf6cc)
 
@@ -14,11 +14,14 @@
 | [<img src="666Clouds.svg" width="56" height="56" alt="666Clouds">](666Clouds.svg) | 666Clouds | [666Clouds.svg](666Clouds.svg) |
 | [<img src="69Yun.svg" width="56" height="56" alt="69云">](69Yun.svg) | 69云 | [69Yun.svg](69Yun.svg) |
 | [<img src="7Jia.svg" width="56" height="56" alt="7JIa">](7Jia.svg) | 7JIa | [7Jia.svg](7Jia.svg) |
+| [<img src="7Zip.svg" width="56" height="56" alt="7Zip">](7Zip.svg) | 7Zip | [7Zip.svg](7Zip.svg) |
 | [<img src="98k.svg" width="56" height="56" alt="98k">](98k.svg) | 98k | [98k.svg](98k.svg) |
 | [<img src="99Ba.svg" width="56" height="56" alt="99吧">](99Ba.svg) | 99吧 | [99Ba.svg](99Ba.svg) |
 | [<img src="AaITR.svg" width="56" height="56" alt="AaITR">](AaITR.svg) | AaITR | [AaITR.svg](AaITR.svg) |
 | [<img src="ABC.svg" width="56" height="56" alt="ABC">](ABC.svg) | ABC | [ABC.svg](ABC.svg) |
 | [<img src="AbemaTV.svg" width="56" height="56" alt="AbemaTV">](AbemaTV.svg) | AbemaTV | [AbemaTV.svg](AbemaTV.svg) |
+| [<img src="AbletonLive.svg" width="56" height="56" alt="AbletonLive">](AbletonLive.svg) | AbletonLive | [AbletonLive.svg](AbletonLive.svg) |
+| [<img src="Access.svg" width="56" height="56" alt="Access">](Access.svg) | Access | [Access.svg](Access.svg) |
 | [<img src="AccuWeather.svg" width="56" height="56" alt="AccuWeather">](AccuWeather.svg) | AccuWeather | [AccuWeather.svg](AccuWeather.svg) |
 | [<img src="Ace.svg" width="56" height="56" alt="Ace">](Ace.svg) | Ace | [Ace.svg](Ace.svg) |
 | [<img src="Acer.svg" width="56" height="56" alt="Acer">](Acer.svg) | Acer | [Acer.svg](Acer.svg) |
@@ -31,6 +34,7 @@
 | [<img src="AdGuard.svg" width="56" height="56" alt="AdGuard">](AdGuard.svg) | AdGuard | [AdGuard.svg](AdGuard.svg) |
 | [<img src="Adidas.svg" width="56" height="56" alt="Adidas">](Adidas.svg) | Adidas | [Adidas.svg](Adidas.svg) |
 | [<img src="Adobe.svg" width="56" height="56" alt="Adobe">](Adobe.svg) | Adobe | [Adobe.svg](Adobe.svg) |
+| [<img src="AdobeAcrobat.svg" width="56" height="56" alt="AdobeAcrobat">](AdobeAcrobat.svg) | AdobeAcrobat | [AdobeAcrobat.svg](AdobeAcrobat.svg) |
 | [<img src="AdobeFirefly.svg" width="56" height="56" alt="AdobeFirefly">](AdobeFirefly.svg) | AdobeFirefly | [AdobeFirefly.svg](AdobeFirefly.svg) |
 | [<img src="Advertising.svg" width="56" height="56" alt="Advertising">](Advertising.svg) | Advertising | [Advertising.svg](Advertising.svg) |
 | [<img src="AdWhite.svg" width="56" height="56" alt="AdWhite">](AdWhite.svg) | AdWhite | [AdWhite.svg](AdWhite.svg) |
@@ -38,8 +42,12 @@
 | [<img src="AegisAuthenticator.svg" width="56" height="56" alt="AegisAuthenticator">](AegisAuthenticator.svg) | AegisAuthenticator | [AegisAuthenticator.svg](AegisAuthenticator.svg) |
 | [<img src="Afdian.svg" width="56" height="56" alt="Afdian">](Afdian.svg) | Afdian | [Afdian.svg](Afdian.svg) |
 | [<img src="Affine.svg" width="56" height="56" alt="Affine">](Affine.svg) | Affine | [Affine.svg](Affine.svg) |
+| [<img src="Affinity.svg" width="56" height="56" alt="Affinity">](Affinity.svg) | Affinity | [Affinity.svg](Affinity.svg) |
+| [<img src="AffinityDesigner.svg" width="56" height="56" alt="AffinityDesigner">](AffinityDesigner.svg) | AffinityDesigner | [AffinityDesigner.svg](AffinityDesigner.svg) |
+| [<img src="AffinityPhoto.svg" width="56" height="56" alt="AffinityPhoto">](AffinityPhoto.svg) | AffinityPhoto | [AffinityPhoto.svg](AffinityPhoto.svg) |
 | [<img src="AfreecaTV.svg" width="56" height="56" alt="AfreecaTV">](AfreecaTV.svg) | AfreecaTV | [AfreecaTV.svg](AfreecaTV.svg) |
 | [<img src="AfricaMap.svg" width="56" height="56" alt="Africa_Map">](AfricaMap.svg) | Africa_Map | [AfricaMap.svg](AfricaMap.svg) |
+| [<img src="AfterEffects.svg" width="56" height="56" alt="AfterEffects">](AfterEffects.svg) | AfterEffects | [AfterEffects.svg](AfterEffects.svg) |
 | [<img src="AGA.svg" width="56" height="56" alt="AGA">](AGA.svg) | AGA | [AGA.svg](AGA.svg) |
 | [<img src="AgentNEO.svg" width="56" height="56" alt="AgentNEO">](AgentNEO.svg) | AgentNEO | [AgentNEO.svg](AgentNEO.svg) |
 | [<img src="AgentVoice.svg" width="56" height="56" alt="AgentVoice">](AgentVoice.svg) | AgentVoice | [AgentVoice.svg](AgentVoice.svg) |
@@ -102,6 +110,7 @@
 | [<img src="AnimeDotJs.svg" width="56" height="56" alt="AnimeDotJs">](AnimeDotJs.svg) | AnimeDotJs | [AnimeDotJs.svg](AnimeDotJs.svg) |
 | [<img src="Anker.svg" width="56" height="56" alt="Anker">](Anker.svg) | Anker | [Anker.svg](Anker.svg) |
 | [<img src="AnkerMake.svg" width="56" height="56" alt="AnkerMake">](AnkerMake.svg) | AnkerMake | [AnkerMake.svg](AnkerMake.svg) |
+| [<img src="Anki.svg" width="56" height="56" alt="Anki">](Anki.svg) | Anki | [Anki.svg](Anki.svg) |
 | [<img src="Ansible.svg" width="56" height="56" alt="Ansible">](Ansible.svg) | Ansible | [Ansible.svg](Ansible.svg) |
 | [<img src="Anspire.svg" width="56" height="56" alt="Anspire">](Anspire.svg) | Anspire | [Anspire.svg](Anspire.svg) |
 | [<img src="Anta.svg" width="56" height="56" alt="Anta">](Anta.svg) | Anta | [Anta.svg](Anta.svg) |
@@ -111,6 +120,7 @@
 | [<img src="Antigravity.svg" width="56" height="56" alt="Antigravity">](Antigravity.svg) | Antigravity | [Antigravity.svg](Antigravity.svg) |
 | [<img src="AntV.svg" width="56" height="56" alt="AntV">](AntV.svg) | AntV | [AntV.svg](AntV.svg) |
 | [<img src="Anycubic.svg" width="56" height="56" alt="Anycubic">](Anycubic.svg) | Anycubic | [Anycubic.svg](Anycubic.svg) |
+| [<img src="AnyDesk.svg" width="56" height="56" alt="AnyDesk">](AnyDesk.svg) | AnyDesk | [AnyDesk.svg](AnyDesk.svg) |
 | [<img src="Anyscale.svg" width="56" height="56" alt="Anyscale">](Anyscale.svg) | Anyscale | [Anyscale.svg](Anyscale.svg) |
 | [<img src="Anytype.svg" width="56" height="56" alt="Anytype">](Anytype.svg) | Anytype | [Anytype.svg](Anytype.svg) |
 | [<img src="ApacheArrow.svg" width="56" height="56" alt="ApacheArrow">](ApacheArrow.svg) | ApacheArrow | [ApacheArrow.svg](ApacheArrow.svg) |
@@ -157,14 +167,18 @@
 | [<img src="APTCloud.svg" width="56" height="56" alt="APT Cloud">](APTCloud.svg) | APT Cloud | [APTCloud.svg](APTCloud.svg) |
 | [<img src="AR.svg" width="56" height="56" alt="AR">](AR.svg) | AR | [AR.svg](AR.svg) |
 | [<img src="Arbitrum.svg" width="56" height="56" alt="Arbitrum">](Arbitrum.svg) | Arbitrum | [Arbitrum.svg](Arbitrum.svg) |
+| [<img src="Arc.svg" width="56" height="56" alt="Arc">](Arc.svg) | Arc | [Arc.svg](Arc.svg) |
 | [<img src="Arcee.svg" width="56" height="56" alt="Arcee">](Arcee.svg) | Arcee | [Arcee.svg](Arcee.svg) |
 | [<img src="Archive.svg" width="56" height="56" alt="Archive">](Archive.svg) | Archive | [Archive.svg](Archive.svg) |
 | [<img src="ArchiveOfOurOwn.svg" width="56" height="56" alt="ArchiveOfOurOwn">](ArchiveOfOurOwn.svg) | ArchiveOfOurOwn | [ArchiveOfOurOwn.svg](ArchiveOfOurOwn.svg) |
 | [<img src="ArchLinux.svg" width="56" height="56" alt="ArchLinux">](ArchLinux.svg) | ArchLinux | [ArchLinux.svg](ArchLinux.svg) |
+| [<img src="Ardia(1).svg" width="56" height="56" alt="Ardia(1)">](Ardia(1).svg) | Ardia(1) | [Ardia(1).svg](Ardia(1).svg) |
+| [<img src="Ardia.svg" width="56" height="56" alt="Ardia">](Ardia.svg) | Ardia | [Ardia.svg](Ardia.svg) |
 | [<img src="Ardour.svg" width="56" height="56" alt="Ardour">](Ardour.svg) | Ardour | [Ardour.svg](Ardour.svg) |
 | [<img src="Arduino.svg" width="56" height="56" alt="Arduino">](Arduino.svg) | Arduino | [Arduino.svg](Arduino.svg) |
 | [<img src="Area.svg" width="56" height="56" alt="Area">](Area.svg) | Area | [Area.svg](Area.svg) |
 | [<img src="ArgoCD.svg" width="56" height="56" alt="ArgoCD">](ArgoCD.svg) | ArgoCD | [ArgoCD.svg](ArgoCD.svg) |
+| [<img src="Aria2.svg" width="56" height="56" alt="Aria2">](Aria2.svg) | Aria2 | [Aria2.svg](Aria2.svg) |
 | [<img src="Arisaka.svg" width="56" height="56" alt="Arisaka">](Arisaka.svg) | Arisaka | [Arisaka.svg](Arisaka.svg) |
 | [<img src="Arknights.svg" width="56" height="56" alt="Arknights">](Arknights.svg) | Arknights | [Arknights.svg](Arknights.svg) |
 | [<img src="Arm.svg" width="56" height="56" alt="Arm">](Arm.svg) | Arm | [Arm.svg](Arm.svg) |
@@ -189,13 +203,16 @@
 | [<img src="Audioboom.svg" width="56" height="56" alt="Audioboom">](Audioboom.svg) | Audioboom | [Audioboom.svg](Audioboom.svg) |
 | [<img src="Audiomack.svg" width="56" height="56" alt="Audiomack">](Audiomack.svg) | Audiomack | [Audiomack.svg](Audiomack.svg) |
 | [<img src="AudioTechnica.svg" width="56" height="56" alt="AudioTechnica">](AudioTechnica.svg) | AudioTechnica | [AudioTechnica.svg](AudioTechnica.svg) |
+| [<img src="Audition.svg" width="56" height="56" alt="Audition">](Audition.svg) | Audition | [Audition.svg](Audition.svg) |
 | [<img src="Auth0.svg" width="56" height="56" alt="Auth0">](Auth0.svg) | Auth0 | [Auth0.svg](Auth0.svg) |
 | [<img src="Authelia.svg" width="56" height="56" alt="Authelia">](Authelia.svg) | Authelia | [Authelia.svg](Authelia.svg) |
 | [<img src="Authentik.svg" width="56" height="56" alt="Authentik">](Authentik.svg) | Authentik | [Authentik.svg](Authentik.svg) |
 | [<img src="Authy.svg" width="56" height="56" alt="Authy">](Authy.svg) | Authy | [Authy.svg](Authy.svg) |
 | [<img src="Auto.svg" width="56" height="56" alt="Auto">](Auto.svg) | Auto | [Auto.svg](Auto.svg) |
+| [<img src="AutoCAD.svg" width="56" height="56" alt="AutoCAD">](AutoCAD.svg) | AutoCAD | [AutoCAD.svg](AutoCAD.svg) |
 | [<img src="Autodesk.svg" width="56" height="56" alt="Autodesk">](Autodesk.svg) | Autodesk | [Autodesk.svg](Autodesk.svg) |
 | [<img src="Autohome.svg" width="56" height="56" alt="Autohome">](Autohome.svg) | Autohome | [Autohome.svg](Autohome.svg) |
+| [<img src="AutoHotkey.svg" width="56" height="56" alt="AutoHotkey">](AutoHotkey.svg) | AutoHotkey | [AutoHotkey.svg](AutoHotkey.svg) |
 | [<img src="Automatic.svg" width="56" height="56" alt="Automatic">](Automatic.svg) | Automatic | [Automatic.svg](Automatic.svg) |
 | [<img src="Available(1).svg" width="56" height="56" alt="可用性">](Available(1).svg) | 可用性 | [Available(1).svg](Available(1).svg) |
 | [<img src="Available.svg" width="56" height="56" alt="Available">](Available.svg) | Available | [Available.svg](Available.svg) |
@@ -259,6 +276,8 @@
 | [<img src="Bilibili(3).svg" width="56" height="56" alt="Bilibili(3)">](Bilibili(3).svg) | Bilibili(3) | [Bilibili(3).svg](Bilibili(3).svg) |
 | [<img src="Bilibili(4).svg" width="56" height="56" alt="Bilibili(4)">](Bilibili(4).svg) | Bilibili(4) | [Bilibili(4).svg](Bilibili(4).svg) |
 | [<img src="Bilibili(5).svg" width="56" height="56" alt="Bilibili(5)">](Bilibili(5).svg) | Bilibili(5) | [Bilibili(5).svg](Bilibili(5).svg) |
+| [<img src="Bilibili(6).svg" width="56" height="56" alt="Bilibili(6)">](Bilibili(6).svg) | Bilibili(6) | [Bilibili(6).svg](Bilibili(6).svg) |
+| [<img src="Bilibili(7).svg" width="56" height="56" alt="Bilibili(7)">](Bilibili(7).svg) | Bilibili(7) | [Bilibili(7).svg](Bilibili(7).svg) |
 | [<img src="Bilibili.svg" width="56" height="56" alt="哔哩哔哩">](Bilibili.svg) | 哔哩哔哩 | [Bilibili.svg](Bilibili.svg) |
 | [<img src="BilibiliIndex.svg" width="56" height="56" alt="BilibiliIndex">](BilibiliIndex.svg) | BilibiliIndex | [BilibiliIndex.svg](BilibiliIndex.svg) |
 | [<img src="Binance.svg" width="56" height="56" alt="Binance">](Binance.svg) | Binance | [Binance.svg](Binance.svg) |
@@ -332,9 +351,11 @@
 | [<img src="Cainiao.svg" width="56" height="56" alt="Cainiao">](Cainiao.svg) | Cainiao | [Cainiao.svg](Cainiao.svg) |
 | [<img src="CaixaBank.svg" width="56" height="56" alt="CaixaBank">](CaixaBank.svg) | CaixaBank | [CaixaBank.svg](CaixaBank.svg) |
 | [<img src="CaiyunWeather.svg" width="56" height="56" alt="CaiyunWeather">](CaiyunWeather.svg) | CaiyunWeather | [CaiyunWeather.svg](CaiyunWeather.svg) |
+| [<img src="Calculator.svg" width="56" height="56" alt="Calculator">](Calculator.svg) | Calculator | [Calculator.svg](Calculator.svg) |
 | [<img src="Calibre.svg" width="56" height="56" alt="Calibre">](Calibre.svg) | Calibre | [Calibre.svg](Calibre.svg) |
 | [<img src="CamScanner.svg" width="56" height="56" alt="CamScanner">](CamScanner.svg) | CamScanner | [CamScanner.svg](CamScanner.svg) |
 | [<img src="Canonical.svg" width="56" height="56" alt="Canonical">](Canonical.svg) | Canonical | [Canonical.svg](Canonical.svg) |
+| [<img src="Canva.svg" width="56" height="56" alt="Canva">](Canva.svg) | Canva | [Canva.svg](Canva.svg) |
 | [<img src="CanvasLMS.svg" width="56" height="56" alt="CanvasLMS">](CanvasLMS.svg) | CanvasLMS | [CanvasLMS.svg](CanvasLMS.svg) |
 | [<img src="Capacitor.svg" width="56" height="56" alt="Capacitor">](Capacitor.svg) | Capacitor | [Capacitor.svg](Capacitor.svg) |
 | [<img src="CapCut.svg" width="56" height="56" alt="CapCut">](CapCut.svg) | CapCut | [CapCut.svg](CapCut.svg) |
@@ -348,6 +369,7 @@
 | [<img src="CC.svg" width="56" height="56" alt="CC">](CC.svg) | CC | [CC.svg](CC.svg) |
 | [<img src="CCB.svg" width="56" height="56" alt="CCB">](CCB.svg) | CCB | [CCB.svg](CCB.svg) |
 | [<img src="CCC.svg" width="56" height="56" alt="CCC">](CCC.svg) | CCC | [CCC.svg](CCC.svg) |
+| [<img src="CCleaner.svg" width="56" height="56" alt="CCleaner">](CCleaner.svg) | CCleaner | [CCleaner.svg](CCleaner.svg) |
 | [<img src="CCTV.svg" width="56" height="56" alt="CCTV">](CCTV.svg) | CCTV | [CCTV.svg](CCTV.svg) |
 | [<img src="Cdnjs.svg" width="56" height="56" alt="Cdnjs">](Cdnjs.svg) | Cdnjs | [Cdnjs.svg](Cdnjs.svg) |
 | [<img src="CDProjekt.svg" width="56" height="56" alt="CDProjekt">](CDProjekt.svg) | CDProjekt | [CDProjekt.svg](CDProjekt.svg) |
@@ -399,6 +421,7 @@
 | [<img src="ChuMenJiaSu.svg" width="56" height="56" alt="楚门加速">](ChuMenJiaSu.svg) | 楚门加速 | [ChuMenJiaSu.svg](ChuMenJiaSu.svg) |
 | [<img src="Chutes.svg" width="56" height="56" alt="Chutes">](Chutes.svg) | Chutes | [Chutes.svg](Chutes.svg) |
 | [<img src="CIB.svg" width="56" height="56" alt="CIB">](CIB.svg) | CIB | [CIB.svg](CIB.svg) |
+| [<img src="Cinema4D.svg" width="56" height="56" alt="Cinema4D">](Cinema4D.svg) | Cinema4D | [Cinema4D.svg](Cinema4D.svg) |
 | [<img src="CircleCI.svg" width="56" height="56" alt="CircleCI">](CircleCI.svg) | CircleCI | [CircleCI.svg](CircleCI.svg) |
 | [<img src="CircuitVerse.svg" width="56" height="56" alt="CircuitVerse">](CircuitVerse.svg) | CircuitVerse | [CircuitVerse.svg](CircuitVerse.svg) |
 | [<img src="Cisco.svg" width="56" height="56" alt="Cisco">](Cisco.svg) | Cisco | [Cisco.svg](Cisco.svg) |
@@ -417,7 +440,9 @@
 | [<img src="ClickHouse.svg" width="56" height="56" alt="ClickHouse">](ClickHouse.svg) | ClickHouse | [ClickHouse.svg](ClickHouse.svg) |
 | [<img src="ClickUp.svg" width="56" height="56" alt="ClickUp">](ClickUp.svg) | ClickUp | [ClickUp.svg](ClickUp.svg) |
 | [<img src="Cline.svg" width="56" height="56" alt="Cline">](Cline.svg) | Cline | [Cline.svg](Cline.svg) |
+| [<img src="CLion.svg" width="56" height="56" alt="CLion">](CLion.svg) | CLion | [CLion.svg](CLion.svg) |
 | [<img src="Clipdrop.svg" width="56" height="56" alt="Clipdrop">](Clipdrop.svg) | Clipdrop | [Clipdrop.svg](Clipdrop.svg) |
+| [<img src="Clock.svg" width="56" height="56" alt="Clock">](Clock.svg) | Clock | [Clock.svg](Clock.svg) |
 | [<img src="Clockify.svg" width="56" height="56" alt="Clockify">](Clockify.svg) | Clockify | [Clockify.svg](Clockify.svg) |
 | [<img src="Clojure.svg" width="56" height="56" alt="Clojure">](Clojure.svg) | Clojure | [Clojure.svg](Clojure.svg) |
 | [<img src="Cloud189.svg" width="56" height="56" alt="Cloud189">](Cloud189.svg) | Cloud189 | [Cloud189.svg](Cloud189.svg) |
@@ -434,6 +459,7 @@
 | [<img src="Clubhouse(1).svg" width="56" height="56" alt="Clubhouse(1)">](Clubhouse(1).svg) | Clubhouse(1) | [Clubhouse(1).svg](Clubhouse(1).svg) |
 | [<img src="Clubhouse(2).svg" width="56" height="56" alt="Clubhouse(2)">](Clubhouse(2).svg) | Clubhouse(2) | [Clubhouse(2).svg](Clubhouse(2).svg) |
 | [<img src="Clubhouse.svg" width="56" height="56" alt="Clubhouse">](Clubhouse.svg) | Clubhouse | [Clubhouse.svg](Clubhouse.svg) |
+| [<img src="CMake.svg" width="56" height="56" alt="CMake">](CMake.svg) | CMake | [CMake.svg](CMake.svg) |
 | [<img src="CMB.svg" width="56" height="56" alt="CMB">](CMB.svg) | CMB | [CMB.svg](CMB.svg) |
 | [<img src="CMBC.svg" width="56" height="56" alt="CMBC">](CMBC.svg) | CMBC | [CMBC.svg](CMBC.svg) |
 | [<img src="CN.svg" width="56" height="56" alt="CN">](CN.svg) | CN | [CN.svg](CN.svg) |
@@ -469,6 +495,7 @@
 | [<img src="ComicFury.svg" width="56" height="56" alt="ComicFury">](ComicFury.svg) | ComicFury | [ComicFury.svg](ComicFury.svg) |
 | [<img src="CommandA.svg" width="56" height="56" alt="CommandA">](CommandA.svg) | CommandA | [CommandA.svg](CommandA.svg) |
 | [<img src="CommandCode.svg" width="56" height="56" alt="CommandCode">](CommandCode.svg) | CommandCode | [CommandCode.svg](CommandCode.svg) |
+| [<img src="CommandPrompt.svg" width="56" height="56" alt="CommandPrompt">](CommandPrompt.svg) | CommandPrompt | [CommandPrompt.svg](CommandPrompt.svg) |
 | [<img src="Commerzbank.svg" width="56" height="56" alt="Commerzbank">](Commerzbank.svg) | Commerzbank | [Commerzbank.svg](Commerzbank.svg) |
 | [<img src="Conan.svg" width="56" height="56" alt="Conan">](Conan.svg) | Conan | [Conan.svg](Conan.svg) |
 | [<img src="Confluence.svg" width="56" height="56" alt="Confluence">](Confluence.svg) | Confluence | [Confluence.svg](Confluence.svg) |
@@ -477,6 +504,7 @@
 | [<img src="ContactlessPayment.svg" width="56" height="56" alt="ContactlessPayment">](ContactlessPayment.svg) | ContactlessPayment | [ContactlessPayment.svg](ContactlessPayment.svg) |
 | [<img src="Containerd.svg" width="56" height="56" alt="Containerd">](Containerd.svg) | Containerd | [Containerd.svg](Containerd.svg) |
 | [<img src="Contentful.svg" width="56" height="56" alt="Contentful">](Contentful.svg) | Contentful | [Contentful.svg](Contentful.svg) |
+| [<img src="ControlPanel.svg" width="56" height="56" alt="ControlPanel">](ControlPanel.svg) | ControlPanel | [ControlPanel.svg](ControlPanel.svg) |
 | [<img src="Coolapk.svg" width="56" height="56" alt="Coolapk">](Coolapk.svg) | Coolapk | [Coolapk.svg](Coolapk.svg) |
 | [<img src="Coolify.svg" width="56" height="56" alt="Coolify">](Coolify.svg) | Coolify | [Coolify.svg](Coolify.svg) |
 | [<img src="Copilot.svg" width="56" height="56" alt="GitHubCopilot">](Copilot.svg) | GitHubCopilot | [Copilot.svg](Copilot.svg) |
@@ -528,6 +556,8 @@
 | [<img src="Dart.svg" width="56" height="56" alt="Dart">](Dart.svg) | Dart | [Dart.svg](Dart.svg) |
 | [<img src="Dashlane.svg" width="56" height="56" alt="Dashlane">](Dashlane.svg) | Dashlane | [Dashlane.svg](Dashlane.svg) |
 | [<img src="Datadog.svg" width="56" height="56" alt="Datadog">](Datadog.svg) | Datadog | [Datadog.svg](Datadog.svg) |
+| [<img src="DataGrip.svg" width="56" height="56" alt="DataGrip">](DataGrip.svg) | DataGrip | [DataGrip.svg](DataGrip.svg) |
+| [<img src="DaVinciResolve.svg" width="56" height="56" alt="DaVinciResolve">](DaVinciResolve.svg) | DaVinciResolve | [DaVinciResolve.svg](DaVinciResolve.svg) |
 | [<img src="DazhongDianping.svg" width="56" height="56" alt="DazhongDianping">](DazhongDianping.svg) | DazhongDianping | [DazhongDianping.svg](DazhongDianping.svg) |
 | [<img src="DAZN(1).svg" width="56" height="56" alt="DAZN(1)">](DAZN(1).svg) | DAZN(1) | [DAZN(1).svg](DAZN(1).svg) |
 | [<img src="DAZN(2).svg" width="56" height="56" alt="DAZN(2)">](DAZN(2).svg) | DAZN(2) | [DAZN(2).svg](DAZN(2).svg) |
@@ -561,6 +591,7 @@
 | [<img src="Depositphotos.svg" width="56" height="56" alt="Depositphotos">](Depositphotos.svg) | Depositphotos | [Depositphotos.svg](Depositphotos.svg) |
 | [<img src="DeutscheBank.svg" width="56" height="56" alt="DeutscheBank">](DeutscheBank.svg) | DeutscheBank | [DeutscheBank.svg](DeutscheBank.svg) |
 | [<img src="DeviantArt.svg" width="56" height="56" alt="DeviantArt">](DeviantArt.svg) | DeviantArt | [DeviantArt.svg](DeviantArt.svg) |
+| [<img src="DeviceManager.svg" width="56" height="56" alt="DeviceManager">](DeviceManager.svg) | DeviceManager | [DeviceManager.svg](DeviceManager.svg) |
 | [<img src="Devin.svg" width="56" height="56" alt="Devin">](Devin.svg) | Devin | [Devin.svg](Devin.svg) |
 | [<img src="Dewu.svg" width="56" height="56" alt="Dewu">](Dewu.svg) | Dewu | [Dewu.svg](Dewu.svg) |
 | [<img src="DiDi.svg" width="56" height="56" alt="DiDi">](DiDi.svg) | DiDi | [DiDi.svg](DiDi.svg) |
@@ -575,6 +606,7 @@
 | [<img src="Discord.svg" width="56" height="56" alt="Discord">](Discord.svg) | Discord | [Discord.svg](Discord.svg) |
 | [<img src="Discourse.svg" width="56" height="56" alt="Discourse">](Discourse.svg) | Discourse | [Discourse.svg](Discourse.svg) |
 | [<img src="Discovery+.svg" width="56" height="56" alt="discovery+">](Discovery+.svg) | discovery+ | [Discovery+.svg](Discovery+.svg) |
+| [<img src="DiskManagement.svg" width="56" height="56" alt="DiskManagement">](DiskManagement.svg) | DiskManagement | [DiskManagement.svg](DiskManagement.svg) |
 | [<img src="Disney+(1).svg" width="56" height="56" alt="Disney+(1)">](Disney+(1).svg) | Disney+(1) | [Disney+(1).svg](Disney+(1).svg) |
 | [<img src="Disney+(2).svg" width="56" height="56" alt="Disney+(2)">](Disney+(2).svg) | Disney+(2) | [Disney+(2).svg](Disney+(2).svg) |
 | [<img src="Disney+.svg" width="56" height="56" alt="Disney+">](Disney+.svg) | Disney+ | [Disney+.svg](Disney+.svg) |
@@ -604,6 +636,7 @@
 | [<img src="Douyu.svg" width="56" height="56" alt="Douyu">](Douyu.svg) | Douyu | [Douyu.svg](Douyu.svg) |
 | [<img src="Download.svg" width="56" height="56" alt="下载">](Download.svg) | 下载 | [Download.svg](Download.svg) |
 | [<img src="Dragonfly.svg" width="56" height="56" alt="Dragonfly">](Dragonfly.svg) | Dragonfly | [Dragonfly.svg](Dragonfly.svg) |
+| [<img src="DrawIO.svg" width="56" height="56" alt="DrawIO">](DrawIO.svg) | DrawIO | [DrawIO.svg](DrawIO.svg) |
 | [<img src="DreamMachine.svg" width="56" height="56" alt="DreamMachine">](DreamMachine.svg) | DreamMachine | [DreamMachine.svg](DreamMachine.svg) |
 | [<img src="Dribbble.svg" width="56" height="56" alt="Dribbble">](Dribbble.svg) | Dribbble | [Dribbble.svg](Dribbble.svg) |
 | [<img src="Drill.svg" width="56" height="56" alt="Drill">](Drill.svg) | Drill | [Drill.svg](Drill.svg) |
@@ -625,6 +658,7 @@
 | [<img src="EasyEDA.svg" width="56" height="56" alt="EasyEDA">](EasyEDA.svg) | EasyEDA | [EasyEDA.svg](EasyEDA.svg) |
 | [<img src="eBay.svg" width="56" height="56" alt="eBay">](eBay.svg) | eBay | [eBay.svg](eBay.svg) |
 | [<img src="EchoNetwork.svg" width="56" height="56" alt="Echo Network">](EchoNetwork.svg) | Echo Network | [EchoNetwork.svg](EchoNetwork.svg) |
+| [<img src="Eclipse.svg" width="56" height="56" alt="Eclipse">](Eclipse.svg) | Eclipse | [Eclipse.svg](Eclipse.svg) |
 | [<img src="EclipseMosquitto.svg" width="56" height="56" alt="EclipseMosquitto">](EclipseMosquitto.svg) | EclipseMosquitto | [EclipseMosquitto.svg](EclipseMosquitto.svg) |
 | [<img src="Ecosia.svg" width="56" height="56" alt="Ecosia">](Ecosia.svg) | Ecosia | [Ecosia.svg](Ecosia.svg) |
 | [<img src="Ecovacs.svg" width="56" height="56" alt="Ecovacs">](Ecovacs.svg) | Ecovacs | [Ecovacs.svg](Ecovacs.svg) |
@@ -679,9 +713,11 @@
 | [<img src="Eueu.svg" width="56" height="56" alt="eueu">](Eueu.svg) | eueu | [Eueu.svg](Eueu.svg) |
 | [<img src="EuropeMap.svg" width="56" height="56" alt="Europe_Map">](EuropeMap.svg) | Europe_Map | [EuropeMap.svg](EuropeMap.svg) |
 | [<img src="Evernote.svg" width="56" height="56" alt="Evernote">](Evernote.svg) | Evernote | [Evernote.svg](Evernote.svg) |
+| [<img src="Everything.svg" width="56" height="56" alt="Everything">](Everything.svg) | Everything | [Everything.svg](Everything.svg) |
 | [<img src="Evoxt.svg" width="56" height="56" alt="Evoxt">](Evoxt.svg) | Evoxt | [Evoxt.svg](Evoxt.svg) |
 | [<img src="Exa.svg" width="56" height="56" alt="Exa">](Exa.svg) | Exa | [Exa.svg](Exa.svg) |
 | [<img src="Excalidraw.svg" width="56" height="56" alt="Excalidraw">](Excalidraw.svg) | Excalidraw | [Excalidraw.svg](Excalidraw.svg) |
+| [<img src="Excel.svg" width="56" height="56" alt="Excel">](Excel.svg) | Excel | [Excel.svg](Excel.svg) |
 | [<img src="Expedia.svg" width="56" height="56" alt="Expedia">](Expedia.svg) | Expedia | [Expedia.svg](Expedia.svg) |
 | [<img src="Expensify.svg" width="56" height="56" alt="Expensify">](Expensify.svg) | Expensify | [Expensify.svg](Expensify.svg) |
 | [<img src="Expo.svg" width="56" height="56" alt="Expo">](Expo.svg) | Expo | [Expo.svg](Expo.svg) |
@@ -719,6 +755,7 @@
 | [<img src="FFmpeg.svg" width="56" height="56" alt="FFmpeg">](FFmpeg.svg) | FFmpeg | [FFmpeg.svg](FFmpeg.svg) |
 | [<img src="FI.svg" width="56" height="56" alt="FI">](FI.svg) | FI | [FI.svg](FI.svg) |
 | [<img src="Figma.svg" width="56" height="56" alt="Figma">](Figma.svg) | Figma | [Figma.svg](Figma.svg) |
+| [<img src="FileExplorer.svg" width="56" height="56" alt="FileExplorer">](FileExplorer.svg) | FileExplorer | [FileExplorer.svg](FileExplorer.svg) |
 | [<img src="Filen.svg" width="56" height="56" alt="Filen">](Filen.svg) | Filen | [Filen.svg](Filen.svg) |
 | [<img src="FilesApp.svg" width="56" height="56" alt="FilesApp">](FilesApp.svg) | FilesApp | [FilesApp.svg](FilesApp.svg) |
 | [<img src="FileZilla.svg" width="56" height="56" alt="FileZilla">](FileZilla.svg) | FileZilla | [FileZilla.svg](FileZilla.svg) |
@@ -735,6 +772,7 @@
 | [<img src="FireworksAI.svg" width="56" height="56" alt="FireworksAI">](FireworksAI.svg) | FireworksAI | [FireworksAI.svg](FireworksAI.svg) |
 | [<img src="FishAudio.svg" width="56" height="56" alt="FishAudio">](FishAudio.svg) | FishAudio | [FishAudio.svg](FishAudio.svg) |
 | [<img src="Fitbit.svg" width="56" height="56" alt="Fitbit">](Fitbit.svg) | Fitbit | [Fitbit.svg](Fitbit.svg) |
+| [<img src="Flameshot.svg" width="56" height="56" alt="Flameshot">](Flameshot.svg) | Flameshot | [Flameshot.svg](Flameshot.svg) |
 | [<img src="Flamingo.svg" width="56" height="56" alt="Flamingo">](Flamingo.svg) | Flamingo | [Flamingo.svg](Flamingo.svg) |
 | [<img src="Flask.svg" width="56" height="56" alt="Flask">](Flask.svg) | Flask | [Flask.svg](Flask.svg) |
 | [<img src="Flatpak.svg" width="56" height="56" alt="Flatpak">](Flatpak.svg) | Flatpak | [Flatpak.svg](Flatpak.svg) |
@@ -816,6 +854,7 @@
 | [<img src="GigsGigsCloud.svg" width="56" height="56" alt="GigsGigsCloud">](GigsGigsCloud.svg) | GigsGigsCloud | [GigsGigsCloud.svg](GigsGigsCloud.svg) |
 | [<img src="GIMP.svg" width="56" height="56" alt="GIMP">](GIMP.svg) | GIMP | [GIMP.svg](GIMP.svg) |
 | [<img src="Git.svg" width="56" height="56" alt="Git">](Git.svg) | Git | [Git.svg](Git.svg) |
+| [<img src="GitBash.svg" width="56" height="56" alt="GitBash">](GitBash.svg) | GitBash | [GitBash.svg](GitBash.svg) |
 | [<img src="GitBook.svg" width="56" height="56" alt="GitBook">](GitBook.svg) | GitBook | [GitBook.svg](GitBook.svg) |
 | [<img src="Gitea.svg" width="56" height="56" alt="Gitea">](Gitea.svg) | Gitea | [Gitea.svg](Gitea.svg) |
 | [<img src="Gitee.svg" width="56" height="56" alt="Gitee">](Gitee.svg) | Gitee | [Gitee.svg](Gitee.svg) |
@@ -843,6 +882,7 @@
 | [<img src="GodotEngine.svg" width="56" height="56" alt="GodotEngine">](GodotEngine.svg) | GodotEngine | [GodotEngine.svg](GodotEngine.svg) |
 | [<img src="GoFundMe.svg" width="56" height="56" alt="GoFundMe">](GoFundMe.svg) | GoFundMe | [GoFundMe.svg](GoFundMe.svg) |
 | [<img src="GOG.svg" width="56" height="56" alt="GOG">](GOG.svg) | GOG | [GOG.svg](GOG.svg) |
+| [<img src="GoLand.svg" width="56" height="56" alt="GoLand">](GoLand.svg) | GoLand | [GoLand.svg](GoLand.svg) |
 | [<img src="GoMami.svg" width="56" height="56" alt="GoMami">](GoMami.svg) | GoMami | [GoMami.svg](GoMami.svg) |
 | [<img src="Goodreads.svg" width="56" height="56" alt="Goodreads">](Goodreads.svg) | Goodreads | [Goodreads.svg](Goodreads.svg) |
 | [<img src="Google.svg" width="56" height="56" alt="Google">](Google.svg) | Google | [Google.svg](Google.svg) |
@@ -867,6 +907,7 @@
 | [<img src="Gradle.svg" width="56" height="56" alt="Gradle">](Gradle.svg) | Gradle | [Gradle.svg](Gradle.svg) |
 | [<img src="GradlePlayPublisher.svg" width="56" height="56" alt="GradlePlayPublisher">](GradlePlayPublisher.svg) | GradlePlayPublisher | [GradlePlayPublisher.svg](GradlePlayPublisher.svg) |
 | [<img src="Grafana.svg" width="56" height="56" alt="Grafana">](Grafana.svg) | Grafana | [Grafana.svg](Grafana.svg) |
+| [<img src="Grammarly.svg" width="56" height="56" alt="Grammarly">](Grammarly.svg) | Grammarly | [Grammarly.svg](Grammarly.svg) |
 | [<img src="GrapheneOS.svg" width="56" height="56" alt="GrapheneOS">](GrapheneOS.svg) | GrapheneOS | [GrapheneOS.svg](GrapheneOS.svg) |
 | [<img src="GraphQL.svg" width="56" height="56" alt="GraphQL">](GraphQL.svg) | GraphQL | [GraphQL.svg](GraphQL.svg) |
 | [<img src="Grav.svg" width="56" height="56" alt="Grav">](Grav.svg) | Grav | [Grav.svg](Grav.svg) |
@@ -899,6 +940,7 @@
 | [<img src="Haier.svg" width="56" height="56" alt="Haier">](Haier.svg) | Haier | [Haier.svg](Haier.svg) |
 | [<img src="Hailuo.svg" width="56" height="56" alt="Hailuo">](Hailuo.svg) | Hailuo | [Hailuo.svg](Hailuo.svg) |
 | [<img src="Haiper.svg" width="56" height="56" alt="Haiper">](Haiper.svg) | Haiper | [Haiper.svg](Haiper.svg) |
+| [<img src="HandBrake.svg" width="56" height="56" alt="HandBrake">](HandBrake.svg) | HandBrake | [HandBrake.svg](HandBrake.svg) |
 | [<img src="HappyHorse.svg" width="56" height="56" alt="HappyHorse">](HappyHorse.svg) | HappyHorse | [HappyHorse.svg](HappyHorse.svg) |
 | [<img src="HAProxy.svg" width="56" height="56" alt="HAProxy">](HAProxy.svg) | HAProxy | [HAProxy.svg](HAProxy.svg) |
 | [<img src="Harbor.svg" width="56" height="56" alt="Harbor">](Harbor.svg) | Harbor | [Harbor.svg](Harbor.svg) |
@@ -925,6 +967,7 @@
 | [<img src="Hellobike.svg" width="56" height="56" alt="Hellobike">](Hellobike.svg) | Hellobike | [Hellobike.svg](Hellobike.svg) |
 | [<img src="Helm.svg" width="56" height="56" alt="Helm">](Helm.svg) | Helm | [Helm.svg](Helm.svg) |
 | [<img src="Hema.svg" width="56" height="56" alt="Hema">](Hema.svg) | Hema | [Hema.svg](Hema.svg) |
+| [<img src="Heptabase.svg" width="56" height="56" alt="Heptabase">](Heptabase.svg) | Heptabase | [Heptabase.svg](Heptabase.svg) |
 | [<img src="HERE.svg" width="56" height="56" alt="HERE">](HERE.svg) | HERE | [HERE.svg](HERE.svg) |
 | [<img src="HermesAgent.svg" width="56" height="56" alt="HermesAgent">](HermesAgent.svg) | HermesAgent | [HermesAgent.svg](HermesAgent.svg) |
 | [<img src="HeroicGames.svg" width="56" height="56" alt="HeroicGames">](HeroicGames.svg) | HeroicGames | [HeroicGames.svg](HeroicGames.svg) |
@@ -976,6 +1019,7 @@
 | [<img src="HXB.svg" width="56" height="56" alt="HXB">](HXB.svg) | HXB | [HXB.svg](HXB.svg) |
 | [<img src="Hyperbolic.svg" width="56" height="56" alt="Hyperbolic">](Hyperbolic.svg) | Hyperbolic | [Hyperbolic.svg](Hyperbolic.svg) |
 | [<img src="HyperCeiler.svg" width="56" height="56" alt="HyperCeiler">](HyperCeiler.svg) | HyperCeiler | [HyperCeiler.svg](HyperCeiler.svg) |
+| [<img src="HyperV.svg" width="56" height="56" alt="HyperV">](HyperV.svg) | HyperV | [HyperV.svg](HyperV.svg) |
 | [<img src="HyperX.svg" width="56" height="56" alt="HyperX">](HyperX.svg) | HyperX | [HyperX.svg](HyperX.svg) |
 | [<img src="IBM.svg" width="56" height="56" alt="IBM">](IBM.svg) | IBM | [IBM.svg](IBM.svg) |
 | [<img src="ICBC.svg" width="56" height="56" alt="ICBC">](ICBC.svg) | ICBC | [ICBC.svg](ICBC.svg) |
@@ -992,12 +1036,14 @@
 | [<img src="IKEA.svg" width="56" height="56" alt="IKEA">](IKEA.svg) | IKEA | [IKEA.svg](IKEA.svg) |
 | [<img src="Ikuuu(1).svg" width="56" height="56" alt="Ikuuu(1)">](Ikuuu(1).svg) | Ikuuu(1) | [Ikuuu(1).svg](Ikuuu(1).svg) |
 | [<img src="Ikuuu.svg" width="56" height="56" alt="Ikuuu">](Ikuuu.svg) | Ikuuu | [Ikuuu.svg](Ikuuu.svg) |
+| [<img src="Illustrator.svg" width="56" height="56" alt="Illustrator">](Illustrator.svg) | Illustrator | [Illustrator.svg](Illustrator.svg) |
 | [<img src="IMDb.svg" width="56" height="56" alt="IMDb">](IMDb.svg) | IMDb | [IMDb.svg](IMDb.svg) |
 | [<img src="Imgur.svg" width="56" height="56" alt="Imgur">](Imgur.svg) | Imgur | [Imgur.svg](Imgur.svg) |
 | [<img src="ImmTelecom.svg" width="56" height="56" alt="Imm Telecom">](ImmTelecom.svg) | Imm Telecom | [ImmTelecom.svg](ImmTelecom.svg) |
 | [<img src="IN.svg" width="56" height="56" alt="IN">](IN.svg) | IN | [IN.svg](IN.svg) |
 | [<img src="Inception.svg" width="56" height="56" alt="Inception">](Inception.svg) | Inception | [Inception.svg](Inception.svg) |
 | [<img src="Inceptron.svg" width="56" height="56" alt="Inceptron">](Inceptron.svg) | Inceptron | [Inceptron.svg](Inceptron.svg) |
+| [<img src="InDesign.svg" width="56" height="56" alt="InDesign">](InDesign.svg) | InDesign | [InDesign.svg](InDesign.svg) |
 | [<img src="IndieHackers.svg" width="56" height="56" alt="IndieHackers">](IndieHackers.svg) | IndieHackers | [IndieHackers.svg](IndieHackers.svg) |
 | [<img src="INetS.svg" width="56" height="56" alt="iNetS">](INetS.svg) | iNetS | [INetS.svg](INetS.svg) |
 | [<img src="Inference.svg" width="56" height="56" alt="Inference">](Inference.svg) | Inference | [Inference.svg](Inference.svg) |
@@ -1052,6 +1098,7 @@
 | [<img src="Jike.svg" width="56" height="56" alt="Jike">](Jike.svg) | Jike | [Jike.svg](Jike.svg) |
 | [<img src="Jimeng.svg" width="56" height="56" alt="Jimeng">](Jimeng.svg) | Jimeng | [Jimeng.svg](Jimeng.svg) |
 | [<img src="Jina.svg" width="56" height="56" alt="Jina">](Jina.svg) | Jina | [Jina.svg](Jina.svg) |
+| [<img src="Jira.svg" width="56" height="56" alt="Jira">](Jira.svg) | Jira | [Jira.svg](Jira.svg) |
 | [<img src="JiSuJiChang.svg" width="56" height="56" alt="JiSuJiChang">](JiSuJiChang.svg) | JiSuJiChang | [JiSuJiChang.svg](JiSuJiChang.svg) |
 | [<img src="JiSuYun.svg" width="56" height="56" alt="极速云">](JiSuYun.svg) | 极速云 | [JiSuYun.svg](JiSuYun.svg) |
 | [<img src="Jitsi.svg" width="56" height="56" alt="Jitsi">](Jitsi.svg) | Jitsi | [Jitsi.svg](Jitsi.svg) |
@@ -1145,6 +1192,7 @@
 | [<img src="LanzouCloud.svg" width="56" height="56" alt="LanzouCloud">](LanzouCloud.svg) | LanzouCloud | [LanzouCloud.svg](LanzouCloud.svg) |
 | [<img src="LastDotFm.svg" width="56" height="56" alt="LastDotFm">](LastDotFm.svg) | LastDotFm | [LastDotFm.svg](LastDotFm.svg) |
 | [<img src="LastPass.svg" width="56" height="56" alt="LastPass">](LastPass.svg) | LastPass | [LastPass.svg](LastPass.svg) |
+| [<img src="LaTeX.svg" width="56" height="56" alt="LaTeX">](LaTeX.svg) | LaTeX | [LaTeX.svg](LaTeX.svg) |
 | [<img src="LatteCloud.svg" width="56" height="56" alt="拿铁云 Latte Cloud">](LatteCloud.svg) | 拿铁云 Latte Cloud | [LatteCloud.svg](LatteCloud.svg) |
 | [<img src="Launchpad.svg" width="56" height="56" alt="Launchpad">](Launchpad.svg) | Launchpad | [Launchpad.svg](Launchpad.svg) |
 | [<img src="LeagueOfLegends.svg" width="56" height="56" alt="League_of_Legends">](LeagueOfLegends.svg) | League_of_Legends | [LeagueOfLegends.svg](LeagueOfLegends.svg) |
@@ -1162,9 +1210,11 @@
 | [<img src="LiangXinYun.svg" width="56" height="56" alt="LiangXinYun">](LiangXinYun.svg) | LiangXinYun | [LiangXinYun.svg](LiangXinYun.svg) |
 | [<img src="LiAuto.svg" width="56" height="56" alt="LiAuto">](LiAuto.svg) | LiAuto | [LiAuto.svg](LiAuto.svg) |
 | [<img src="Liberapay.svg" width="56" height="56" alt="Liberapay">](Liberapay.svg) | Liberapay | [Liberapay.svg](Liberapay.svg) |
+| [<img src="LibreOffice.svg" width="56" height="56" alt="LibreOffice">](LibreOffice.svg) | LibreOffice | [LibreOffice.svg](LibreOffice.svg) |
 | [<img src="LibreWolf.svg" width="56" height="56" alt="LibreWolf">](LibreWolf.svg) | LibreWolf | [LibreWolf.svg](LibreWolf.svg) |
 | [<img src="LightNode.svg" width="56" height="56" alt="LightNode">](LightNode.svg) | LightNode | [LightNode.svg](LightNode.svg) |
 | [<img src="Lightricks.svg" width="56" height="56" alt="Lightricks">](Lightricks.svg) | Lightricks | [Lightricks.svg](Lightricks.svg) |
+| [<img src="Lightroom.svg" width="56" height="56" alt="Lightroom">](Lightroom.svg) | Lightroom | [Lightroom.svg](Lightroom.svg) |
 | [<img src="Line.svg" width="56" height="56" alt="Line">](Line.svg) | Line | [Line.svg](Line.svg) |
 | [<img src="Linear.svg" width="56" height="56" alt="Linear">](Linear.svg) | Linear | [Linear.svg](Linear.svg) |
 | [<img src="LineTV.svg" width="56" height="56" alt="LineTV">](LineTV.svg) | LineTV | [LineTV.svg](LineTV.svg) |
@@ -1190,8 +1240,10 @@
 | [<img src="LlmGateway.svg" width="56" height="56" alt="LlmGateway">](LlmGateway.svg) | LlmGateway | [LlmGateway.svg](LlmGateway.svg) |
 | [<img src="LMStudio.svg" width="56" height="56" alt="LMStudio">](LMStudio.svg) | LMStudio | [LMStudio.svg](LMStudio.svg) |
 | [<img src="LobeHub.svg" width="56" height="56" alt="LobeHub">](LobeHub.svg) | LobeHub | [LobeHub.svg](LobeHub.svg) |
+| [<img src="LocalSend.svg" width="56" height="56" alt="LocalSend">](LocalSend.svg) | LocalSend | [LocalSend.svg](LocalSend.svg) |
 | [<img src="Lock.svg" width="56" height="56" alt="Lock">](Lock.svg) | Lock | [Lock.svg](Lock.svg) |
 | [<img src="Locust.svg" width="56" height="56" alt="Locust">](Locust.svg) | Locust | [Locust.svg](Locust.svg) |
+| [<img src="Logitech.svg" width="56" height="56" alt="Logitech">](Logitech.svg) | Logitech | [Logitech.svg](Logitech.svg) |
 | [<img src="Logseq.svg" width="56" height="56" alt="Logseq">](Logseq.svg) | Logseq | [Logseq.svg](Logseq.svg) |
 | [<img src="Logstash.svg" width="56" height="56" alt="Logstash">](Logstash.svg) | Logstash | [Logstash.svg](Logstash.svg) |
 | [<img src="LongCat.svg" width="56" height="56" alt="LongCat">](LongCat.svg) | LongCat | [LongCat.svg](LongCat.svg) |
@@ -1266,6 +1318,8 @@
 | [<img src="MiaoSuYun.svg" width="56" height="56" alt="喵速云">](MiaoSuYun.svg) | 喵速云 | [MiaoSuYun.svg](MiaoSuYun.svg) |
 | [<img src="Mickey.svg" width="56" height="56" alt="Mickey">](Mickey.svg) | Mickey | [Mickey.svg](Mickey.svg) |
 | [<img src="Microsoft.svg" width="56" height="56" alt="Microsoft">](Microsoft.svg) | Microsoft | [Microsoft.svg](Microsoft.svg) |
+| [<img src="MicrosoftStore.svg" width="56" height="56" alt="MicrosoftStore">](MicrosoftStore.svg) | MicrosoftStore | [MicrosoftStore.svg](MicrosoftStore.svg) |
+| [<img src="MicrosoftTeams.svg" width="56" height="56" alt="MicrosoftTeams">](MicrosoftTeams.svg) | MicrosoftTeams | [MicrosoftTeams.svg](MicrosoftTeams.svg) |
 | [<img src="Midjourney.svg" width="56" height="56" alt="Midjourney">](Midjourney.svg) | Midjourney | [Midjourney.svg](Midjourney.svg) |
 | [<img src="MiguVideo.svg" width="56" height="56" alt="MiguVideo">](MiguVideo.svg) | MiguVideo | [MiguVideo.svg](MiguVideo.svg) |
 | [<img src="MiHome.svg" width="56" height="56" alt="MiHome">](MiHome.svg) | MiHome | [MiHome.svg](MiHome.svg) |
@@ -1274,9 +1328,11 @@
 | [<img src="MilkCloud.svg" width="56" height="56" alt="奶云 MilkCloud">](MilkCloud.svg) | 奶云 MilkCloud | [MilkCloud.svg](MilkCloud.svg) |
 | [<img src="Milvus.svg" width="56" height="56" alt="Milvus">](Milvus.svg) | Milvus | [Milvus.svg](Milvus.svg) |
 | [<img src="MiMengYun.svg" width="56" height="56" alt="米萌云">](MiMengYun.svg) | 米萌云 | [MiMengYun.svg](MiMengYun.svg) |
+| [<img src="Minecraft.svg" width="56" height="56" alt="Minecraft">](Minecraft.svg) | Minecraft | [Minecraft.svg](Minecraft.svg) |
 | [<img src="Miniflux.svg" width="56" height="56" alt="Miniflux">](Miniflux.svg) | Miniflux | [Miniflux.svg](Miniflux.svg) |
 | [<img src="MiniMax.svg" width="56" height="56" alt="MiniMax">](MiniMax.svg) | MiniMax | [MiniMax.svg](MiniMax.svg) |
 | [<img src="MinIO.svg" width="56" height="56" alt="MinIO">](MinIO.svg) | MinIO | [MinIO.svg](MinIO.svg) |
+| [<img src="Miro.svg" width="56" height="56" alt="Miro">](Miro.svg) | Miro | [Miro.svg](Miro.svg) |
 | [<img src="Misaka.io.svg" width="56" height="56" alt="Misaka.io">](Misaka.io.svg) | Misaka.io | [Misaka.io.svg](Misaka.io.svg) |
 | [<img src="Mishka.svg" width="56" height="56" alt="Mishka">](Mishka.svg) | Mishka | [Mishka.svg](Mishka.svg) |
 | [<img src="MissAV.svg" width="56" height="56" alt="MissAV">](MissAV.svg) | MissAV | [MissAV.svg](MissAV.svg) |
@@ -1301,6 +1357,7 @@
 | [<img src="MonoGame.svg" width="56" height="56" alt="MonoGame">](MonoGame.svg) | MonoGame | [MonoGame.svg](MonoGame.svg) |
 | [<img src="Monzo.svg" width="56" height="56" alt="Monzo">](Monzo.svg) | Monzo | [Monzo.svg](Monzo.svg) |
 | [<img src="Moon.svg" width="56" height="56" alt="Moon">](Moon.svg) | Moon | [Moon.svg](Moon.svg) |
+| [<img src="Moonlight.svg" width="56" height="56" alt="Moonlight">](Moonlight.svg) | Moonlight | [Moonlight.svg](Moonlight.svg) |
 | [<img src="MoonshotAI.svg" width="56" height="56" alt="MoonshotAI">](MoonshotAI.svg) | MoonshotAI | [MoonshotAI.svg](MoonshotAI.svg) |
 | [<img src="Morph.svg" width="56" height="56" alt="Morph">](Morph.svg) | Morph | [Morph.svg](Morph.svg) |
 | [<img src="Motorola.svg" width="56" height="56" alt="Motorola">](Motorola.svg) | Motorola | [Motorola.svg](Motorola.svg) |
@@ -1349,12 +1406,14 @@
 | [<img src="Netdata.svg" width="56" height="56" alt="Netdata">](Netdata.svg) | Netdata | [Netdata.svg](Netdata.svg) |
 | [<img src="Netdisk115.svg" width="56" height="56" alt="Netdisk115">](Netdisk115.svg) | Netdisk115 | [Netdisk115.svg](Netdisk115.svg) |
 | [<img src="NeteaseMail.svg" width="56" height="56" alt="NeteaseMail">](NeteaseMail.svg) | NeteaseMail | [NeteaseMail.svg](NeteaseMail.svg) |
+| [<img src="NeteaseMusic(1).svg" width="56" height="56" alt="NeteaseMusic(1)">](NeteaseMusic(1).svg) | NeteaseMusic(1) | [NeteaseMusic(1).svg](NeteaseMusic(1).svg) |
 | [<img src="NeteaseMusic.svg" width="56" height="56" alt="Netease_Music">](NeteaseMusic.svg) | Netease_Music | [NeteaseMusic.svg](NeteaseMusic.svg) |
 | [<img src="NeteaseMusicUnlock.svg" width="56" height="56" alt="NeteaseMusicUnlock">](NeteaseMusicUnlock.svg) | NeteaseMusicUnlock | [NeteaseMusicUnlock.svg](NeteaseMusicUnlock.svg) |
 | [<img src="Netflix(1).svg" width="56" height="56" alt="Netflix(1)">](Netflix(1).svg) | Netflix(1) | [Netflix(1).svg](Netflix(1).svg) |
 | [<img src="Netflix.svg" width="56" height="56" alt="Netflix">](Netflix.svg) | Netflix | [Netflix.svg](Netflix.svg) |
 | [<img src="Netgear.svg" width="56" height="56" alt="Netgear">](Netgear.svg) | Netgear | [Netgear.svg](Netgear.svg) |
 | [<img src="Netlify.svg" width="56" height="56" alt="Netlify">](Netlify.svg) | Netlify | [Netlify.svg](Netlify.svg) |
+| [<img src="Network.svg" width="56" height="56" alt="Network">](Network.svg) | Network | [Network.svg](Network.svg) |
 | [<img src="NewAPI.svg" width="56" height="56" alt="NewAPI">](NewAPI.svg) | NewAPI | [NewAPI.svg](NewAPI.svg) |
 | [<img src="Newegg.svg" width="56" height="56" alt="Newegg">](Newegg.svg) | Newegg | [Newegg.svg](Newegg.svg) |
 | [<img src="Newgrounds.svg" width="56" height="56" alt="Newgrounds">](Newgrounds.svg) | Newgrounds | [Newgrounds.svg](Newgrounds.svg) |
@@ -1400,6 +1459,7 @@
 | [<img src="NordVPN.svg" width="56" height="56" alt="NordVPN">](NordVPN.svg) | NordVPN | [NordVPN.svg](NordVPN.svg) |
 | [<img src="Norfi.svg" width="56" height="56" alt="Norfi">](Norfi.svg) | Norfi | [Norfi.svg](Norfi.svg) |
 | [<img src="NotebookLM.svg" width="56" height="56" alt="NotebookLM">](NotebookLM.svg) | NotebookLM | [NotebookLM.svg](NotebookLM.svg) |
+| [<img src="Notepad.svg" width="56" height="56" alt="Notepad">](Notepad.svg) | Notepad | [Notepad.svg](Notepad.svg) |
 | [<img src="NotepadPlusPlus.svg" width="56" height="56" alt="NotepadPlusPlus">](NotepadPlusPlus.svg) | NotepadPlusPlus | [NotepadPlusPlus.svg](NotepadPlusPlus.svg) |
 | [<img src="Notion.svg" width="56" height="56" alt="Notion">](Notion.svg) | Notion | [Notion.svg](Notion.svg) |
 | [<img src="NousResearch.svg" width="56" height="56" alt="NousResearch">](NousResearch.svg) | NousResearch | [NousResearch.svg](NousResearch.svg) |
@@ -1437,12 +1497,14 @@
 | [<img src="OKX.svg" width="56" height="56" alt="OKX">](OKX.svg) | OKX | [OKX.svg](OKX.svg) |
 | [<img src="Ollama.svg" width="56" height="56" alt="Ollama">](Ollama.svg) | Ollama | [Ollama.svg](Ollama.svg) |
 | [<img src="OneDrive.svg" width="56" height="56" alt="OneDrive">](OneDrive.svg) | OneDrive | [OneDrive.svg](OneDrive.svg) |
+| [<img src="OneNote.svg" width="56" height="56" alt="OneNote">](OneNote.svg) | OneNote | [OneNote.svg](OneNote.svg) |
 | [<img src="OnePanel.svg" width="56" height="56" alt="OnePanel">](OnePanel.svg) | OnePanel | [OnePanel.svg](OnePanel.svg) |
 | [<img src="OnePassword.svg" width="56" height="56" alt="OnePassword">](OnePassword.svg) | OnePassword | [OnePassword.svg](OnePassword.svg) |
 | [<img src="OnePlus.svg" width="56" height="56" alt="OnePlus">](OnePlus.svg) | OnePlus | [OnePlus.svg](OnePlus.svg) |
 | [<img src="OneTechCloud.svg" width="56" height="56" alt="OneTechCloud">](OneTechCloud.svg) | OneTechCloud | [OneTechCloud.svg](OneTechCloud.svg) |
 | [<img src="OneTrust.svg" width="56" height="56" alt="OneTrust">](OneTrust.svg) | OneTrust | [OneTrust.svg](OneTrust.svg) |
 | [<img src="OnlyFans.svg" width="56" height="56" alt="OnlyFans">](OnlyFans.svg) | OnlyFans | [OnlyFans.svg](OnlyFans.svg) |
+| [<img src="OnlyOffice.svg" width="56" height="56" alt="OnlyOffice">](OnlyOffice.svg) | OnlyOffice | [OnlyOffice.svg](OnlyOffice.svg) |
 | [<img src="ONNX.svg" width="56" height="56" alt="ONNX">](ONNX.svg) | ONNX | [ONNX.svg](ONNX.svg) |
 | [<img src="Open3D.svg" width="56" height="56" alt="Open3D">](Open3D.svg) | Open3D | [Open3D.svg](Open3D.svg) |
 | [<img src="OpenAccess.svg" width="56" height="56" alt="OpenAccess">](OpenAccess.svg) | OpenAccess | [OpenAccess.svg](OpenAccess.svg) |
@@ -1471,6 +1533,7 @@
 | [<img src="OpenWebUI.svg" width="56" height="56" alt="OpenWebUI">](OpenWebUI.svg) | OpenWebUI | [OpenWebUI.svg](OpenWebUI.svg) |
 | [<img src="OpenWrt.svg" width="56" height="56" alt="OpenWrt">](OpenWrt.svg) | OpenWrt | [OpenWrt.svg](OpenWrt.svg) |
 | [<img src="Opera.svg" width="56" height="56" alt="Opera">](Opera.svg) | Opera | [Opera.svg](Opera.svg) |
+| [<img src="OperaGX.svg" width="56" height="56" alt="OperaGX">](OperaGX.svg) | OperaGX | [OperaGX.svg](OperaGX.svg) |
 | [<img src="OPNsense.svg" width="56" height="56" alt="OPNsense">](OPNsense.svg) | OPNsense | [OPNsense.svg](OPNsense.svg) |
 | [<img src="OPPO.svg" width="56" height="56" alt="OPPO">](OPPO.svg) | OPPO | [OPPO.svg](OPPO.svg) |
 | [<img src="Optimism.svg" width="56" height="56" alt="Optimism">](Optimism.svg) | Optimism | [Optimism.svg](Optimism.svg) |
@@ -1480,6 +1543,7 @@
 | [<img src="OSChina.svg" width="56" height="56" alt="OSChina">](OSChina.svg) | OSChina | [OSChina.svg](OSChina.svg) |
 | [<img src="Osu.svg" width="56" height="56" alt="Osu">](Osu.svg) | Osu | [Osu.svg](Osu.svg) |
 | [<img src="OuONetwork.svg" width="56" height="56" alt="OuO Network">](OuONetwork.svg) | OuO Network | [OuONetwork.svg](OuONetwork.svg) |
+| [<img src="Outlook.svg" width="56" height="56" alt="Outlook">](Outlook.svg) | Outlook | [Outlook.svg](Outlook.svg) |
 | [<img src="OVHcloud.svg" width="56" height="56" alt="OVHcloud">](OVHcloud.svg) | OVHcloud | [OVHcloud.svg](OVHcloud.svg) |
 | [<img src="OWASP.svg" width="56" height="56" alt="OWASP">](OWASP.svg) | OWASP | [OWASP.svg](OWASP.svg) |
 | [<img src="OwnCloud.svg" width="56" height="56" alt="OwnCloud">](OwnCloud.svg) | OwnCloud | [OwnCloud.svg](OwnCloud.svg) |
@@ -1489,6 +1553,7 @@
 | [<img src="Packer.svg" width="56" height="56" alt="Packer">](Packer.svg) | Packer | [Packer.svg](Packer.svg) |
 | [<img src="PaddlePaddle.svg" width="56" height="56" alt="PaddlePaddle">](PaddlePaddle.svg) | PaddlePaddle | [PaddlePaddle.svg](PaddlePaddle.svg) |
 | [<img src="PagerDuty.svg" width="56" height="56" alt="PagerDuty">](PagerDuty.svg) | PagerDuty | [PagerDuty.svg](PagerDuty.svg) |
+| [<img src="Paint.svg" width="56" height="56" alt="Paint">](Paint.svg) | Paint | [Paint.svg](Paint.svg) |
 | [<img src="PaLM.svg" width="56" height="56" alt="PaLM">](PaLM.svg) | PaLM | [PaLM.svg](PaLM.svg) |
 | [<img src="PaloAltoNetworks.svg" width="56" height="56" alt="PaloAltoNetworks">](PaloAltoNetworks.svg) | PaloAltoNetworks | [PaloAltoNetworks.svg](PaloAltoNetworks.svg) |
 | [<img src="Pan123.svg" width="56" height="56" alt="Pan123">](Pan123.svg) | Pan123 | [Pan123.svg](Pan123.svg) |
@@ -1531,7 +1596,10 @@
 | [<img src="Phind.svg" width="56" height="56" alt="Phind">](Phind.svg) | Phind | [Phind.svg](Phind.svg) |
 | [<img src="PhoneRepair.svg" width="56" height="56" alt="PhoneRepair">](PhoneRepair.svg) | PhoneRepair | [PhoneRepair.svg](PhoneRepair.svg) |
 | [<img src="Photopea.svg" width="56" height="56" alt="Photopea">](Photopea.svg) | Photopea | [Photopea.svg](Photopea.svg) |
+| [<img src="Photos.svg" width="56" height="56" alt="Photos">](Photos.svg) | Photos | [Photos.svg](Photos.svg) |
+| [<img src="Photoshop.svg" width="56" height="56" alt="Photoshop">](Photoshop.svg) | Photoshop | [Photoshop.svg](Photoshop.svg) |
 | [<img src="PHP.svg" width="56" height="56" alt="PHP">](PHP.svg) | PHP | [PHP.svg](PHP.svg) |
+| [<img src="PhpStorm.svg" width="56" height="56" alt="PhpStorm">](PhpStorm.svg) | PhpStorm | [PhpStorm.svg](PhpStorm.svg) |
 | [<img src="Pi.svg" width="56" height="56" alt="Pi">](Pi.svg) | Pi | [Pi.svg](Pi.svg) |
 | [<img src="PIA.svg" width="56" height="56" alt="PIA">](PIA.svg) | PIA | [PIA.svg](PIA.svg) |
 | [<img src="PicartoTV.svg" width="56" height="56" alt="PicartoTV">](PicartoTV.svg) | PicartoTV | [PicartoTV.svg](PicartoTV.svg) |
@@ -1583,19 +1651,26 @@
 | [<img src="PostCSS.svg" width="56" height="56" alt="PostCSS">](PostCSS.svg) | PostCSS | [PostCSS.svg](PostCSS.svg) |
 | [<img src="PostgreSQL.svg" width="56" height="56" alt="PostgreSQL">](PostgreSQL.svg) | PostgreSQL | [PostgreSQL.svg](PostgreSQL.svg) |
 | [<img src="Postman.svg" width="56" height="56" alt="Postman">](Postman.svg) | Postman | [Postman.svg](Postman.svg) |
+| [<img src="PowerPoint.svg" width="56" height="56" alt="PowerPoint">](PowerPoint.svg) | PowerPoint | [PowerPoint.svg](PowerPoint.svg) |
+| [<img src="PowerShell.svg" width="56" height="56" alt="PowerShell">](PowerShell.svg) | PowerShell | [PowerShell.svg](PowerShell.svg) |
+| [<img src="PowerToys.svg" width="56" height="56" alt="PowerToys">](PowerToys.svg) | PowerToys | [PowerToys.svg](PowerToys.svg) |
 | [<img src="PPIO.svg" width="56" height="56" alt="PPIO">](PPIO.svg) | PPIO | [PPIO.svg](PPIO.svg) |
 | [<img src="PPJiChang.svg" width="56" height="56" alt="PP 机场">](PPJiChang.svg) | PP 机场 | [PPJiChang.svg](PPJiChang.svg) |
 | [<img src="PQS.svg" width="56" height="56" alt="PQS">](PQS.svg) | PQS | [PQS.svg](PQS.svg) |
+| [<img src="PremierePro.svg" width="56" height="56" alt="PremierePro">](PremierePro.svg) | PremierePro | [PremierePro.svg](PremierePro.svg) |
 | [<img src="Prettier.svg" width="56" height="56" alt="Prettier">](Prettier.svg) | Prettier | [Prettier.svg](Prettier.svg) |
 | [<img src="PrimeReact.svg" width="56" height="56" alt="PrimeReact">](PrimeReact.svg) | PrimeReact | [PrimeReact.svg](PrimeReact.svg) |
 | [<img src="PrimeVideo.svg" width="56" height="56" alt="Prime_Video">](PrimeVideo.svg) | Prime_Video | [PrimeVideo.svg](PrimeVideo.svg) |
 | [<img src="PrimeVue.svg" width="56" height="56" alt="PrimeVue">](PrimeVue.svg) | PrimeVue | [PrimeVue.svg](PrimeVue.svg) |
 | [<img src="Prisma.svg" width="56" height="56" alt="Prisma">](Prisma.svg) | Prisma | [Prisma.svg](Prisma.svg) |
+| [<img src="PrismLauncher.svg" width="56" height="56" alt="PrismLauncher">](PrismLauncher.svg) | PrismLauncher | [PrismLauncher.svg](PrismLauncher.svg) |
 | [<img src="ProcessOn.svg" width="56" height="56" alt="ProcessOn">](ProcessOn.svg) | ProcessOn | [ProcessOn.svg](ProcessOn.svg) |
 | [<img src="Progress.svg" width="56" height="56" alt="Progress">](Progress.svg) | Progress | [Progress.svg](Progress.svg) |
 | [<img src="Prometheus.svg" width="56" height="56" alt="Prometheus">](Prometheus.svg) | Prometheus | [Prometheus.svg](Prometheus.svg) |
 | [<img src="Proton.svg" width="56" height="56" alt="Proton">](Proton.svg) | Proton | [Proton.svg](Proton.svg) |
 | [<img src="ProtonMail.svg" width="56" height="56" alt="ProtonMail">](ProtonMail.svg) | ProtonMail | [ProtonMail.svg](ProtonMail.svg) |
+| [<img src="ProtonPass.svg" width="56" height="56" alt="ProtonPass">](ProtonPass.svg) | ProtonPass | [ProtonPass.svg](ProtonPass.svg) |
+| [<img src="ProtonVPN.svg" width="56" height="56" alt="ProtonVPN">](ProtonVPN.svg) | ProtonVPN | [ProtonVPN.svg](ProtonVPN.svg) |
 | [<img src="Proxmox.svg" width="56" height="56" alt="Proxmox">](Proxmox.svg) | Proxmox | [Proxmox.svg](Proxmox.svg) |
 | [<img src="Proxy.svg" width="56" height="56" alt="Proxy">](Proxy.svg) | Proxy | [Proxy.svg](Proxy.svg) |
 | [<img src="PrunaAI.svg" width="56" height="56" alt="PrunaAI">](PrunaAI.svg) | PrunaAI | [PrunaAI.svg](PrunaAI.svg) |
@@ -1604,6 +1679,7 @@
 | [<img src="Pulumi.svg" width="56" height="56" alt="Pulumi">](Pulumi.svg) | Pulumi | [Pulumi.svg](Pulumi.svg) |
 | [<img src="Puppet.svg" width="56" height="56" alt="Puppet">](Puppet.svg) | Puppet | [Puppet.svg](Puppet.svg) |
 | [<img src="Puppeteer.svg" width="56" height="56" alt="Puppeteer">](Puppeteer.svg) | Puppeteer | [Puppeteer.svg](Puppeteer.svg) |
+| [<img src="PuTTY.svg" width="56" height="56" alt="PuTTY">](PuTTY.svg) | PuTTY | [PuTTY.svg](PuTTY.svg) |
 | [<img src="Puzzle.svg" width="56" height="56" alt="Puzzle">](Puzzle.svg) | Puzzle | [Puzzle.svg](Puzzle.svg) |
 | [<img src="PyCharm.svg" width="56" height="56" alt="PyCharm">](PyCharm.svg) | PyCharm | [PyCharm.svg](PyCharm.svg) |
 | [<img src="PyCQA.svg" width="56" height="56" alt="PyCQA">](PyCQA.svg) | PyCQA | [PyCQA.svg](PyCQA.svg) |
@@ -1654,17 +1730,22 @@
 | [<img src="Rakuten.svg" width="56" height="56" alt="Rakuten">](Rakuten.svg) | Rakuten | [Rakuten.svg](Rakuten.svg) |
 | [<img src="RaspberryPi.svg" width="56" height="56" alt="RaspberryPi">](RaspberryPi.svg) | RaspberryPi | [RaspberryPi.svg](RaspberryPi.svg) |
 | [<img src="Ray.svg" width="56" height="56" alt="Ray">](Ray.svg) | Ray | [Ray.svg](Ray.svg) |
+| [<img src="Raycast.svg" width="56" height="56" alt="Raycast">](Raycast.svg) | Raycast | [Raycast.svg](Raycast.svg) |
 | [<img src="Razer.svg" width="56" height="56" alt="Razer">](Razer.svg) | Razer | [Razer.svg](Razer.svg) |
 | [<img src="Rclone.svg" width="56" height="56" alt="Rclone">](Rclone.svg) | Rclone | [Rclone.svg](Rclone.svg) |
 | [<img src="React.svg" width="56" height="56" alt="React">](React.svg) | React | [React.svg](React.svg) |
 | [<img src="ReadTheDocs.svg" width="56" height="56" alt="ReadTheDocs">](ReadTheDocs.svg) | ReadTheDocs | [ReadTheDocs.svg](ReadTheDocs.svg) |
 | [<img src="RecMata.svg" width="56" height="56" alt="RecMata">](RecMata.svg) | RecMata | [RecMata.svg](RecMata.svg) |
 | [<img src="Recraft.svg" width="56" height="56" alt="Recraft">](Recraft.svg) | Recraft | [Recraft.svg](Recraft.svg) |
+| [<img src="RecycleBin.svg" width="56" height="56" alt="RecycleBin">](RecycleBin.svg) | RecycleBin | [RecycleBin.svg](RecycleBin.svg) |
+| [<img src="RecycleBinFull.svg" width="56" height="56" alt="RecycleBinFull">](RecycleBinFull.svg) | RecycleBinFull | [RecycleBinFull.svg](RecycleBinFull.svg) |
 | [<img src="Reddit(1).svg" width="56" height="56" alt="Reddit">](Reddit(1).svg) | Reddit | [Reddit(1).svg](Reddit(1).svg) |
 | [<img src="Reddit.svg" width="56" height="56" alt="Reddit">](Reddit.svg) | Reddit | [Reddit.svg](Reddit.svg) |
 | [<img src="RedHat.svg" width="56" height="56" alt="RedHat">](RedHat.svg) | RedHat | [RedHat.svg](RedHat.svg) |
 | [<img src="Redis.svg" width="56" height="56" alt="Redis">](Redis.svg) | Redis | [Redis.svg](Redis.svg) |
+| [<img src="RedisInsight.svg" width="56" height="56" alt="RedisInsight">](RedisInsight.svg) | RedisInsight | [RedisInsight.svg](RedisInsight.svg) |
 | [<img src="Reflection.svg" width="56" height="56" alt="Reflection">](Reflection.svg) | Reflection | [Reflection.svg](Reflection.svg) |
+| [<img src="Regedit.svg" width="56" height="56" alt="Regedit">](Regedit.svg) | Regedit | [Regedit.svg](Regedit.svg) |
 | [<img src="Reject.svg" width="56" height="56" alt="Reject">](Reject.svg) | Reject | [Reject.svg](Reject.svg) |
 | [<img src="Reka.svg" width="56" height="56" alt="Reka">](Reka.svg) | Reka | [Reka.svg](Reka.svg) |
 | [<img src="Relace.svg" width="56" height="56" alt="Relace">](Relace.svg) | Relace | [Relace.svg](Relace.svg) |
@@ -1681,6 +1762,7 @@
 | [<img src="Revolt.svg" width="56" height="56" alt="Revolt">](Revolt.svg) | Revolt | [Revolt.svg](Revolt.svg) |
 | [<img src="Revolut.svg" width="56" height="56" alt="Revolut">](Revolut.svg) | Revolut | [Revolut.svg](Revolut.svg) |
 | [<img src="RFCHost.svg" width="56" height="56" alt="RFCHost">](RFCHost.svg) | RFCHost | [RFCHost.svg](RFCHost.svg) |
+| [<img src="Rider.svg" width="56" height="56" alt="Rider">](Rider.svg) | Rider | [Rider.svg](Rider.svg) |
 | [<img src="Ring.svg" width="56" height="56" alt="Ring">](Ring.svg) | Ring | [Ring.svg](Ring.svg) |
 | [<img src="RiotGames.svg" width="56" height="56" alt="Riot Games">](RiotGames.svg) | Riot Games | [RiotGames.svg](RiotGames.svg) |
 | [<img src="Ripple.svg" width="56" height="56" alt="Ripple">](Ripple.svg) | Ripple | [Ripple.svg](Ripple.svg) |
@@ -1710,6 +1792,7 @@
 | [<img src="RunLianJiaSu.svg" width="56" height="56" alt="润联加速">](RunLianJiaSu.svg) | 润联加速 | [RunLianJiaSu.svg](RunLianJiaSu.svg) |
 | [<img src="Runway.svg" width="56" height="56" alt="Runway">](Runway.svg) | Runway | [Runway.svg](Runway.svg) |
 | [<img src="Rust.svg" width="56" height="56" alt="Rust">](Rust.svg) | Rust | [Rust.svg](Rust.svg) |
+| [<img src="RustDesk.svg" width="56" height="56" alt="RustDesk">](RustDesk.svg) | RustDesk | [RustDesk.svg](RustDesk.svg) |
 | [<img src="Rwkv.svg" width="56" height="56" alt="Rwkv">](Rwkv.svg) | Rwkv | [Rwkv.svg](Rwkv.svg) |
 | [<img src="Ryan.svg" width="56" height="56" alt="Ryan">](Ryan.svg) | Ryan | [Ryan.svg](Ryan.svg) |
 | [<img src="Sakana.svg" width="56" height="56" alt="Sakana">](Sakana.svg) | Sakana | [Sakana.svg](Sakana.svg) |
@@ -1748,6 +1831,8 @@
 | [<img src="ShadcnUI.svg" width="56" height="56" alt="ShadcnUI">](ShadcnUI.svg) | ShadcnUI | [ShadcnUI.svg](ShadcnUI.svg) |
 | [<img src="ShanDianJiChang.svg" width="56" height="56" alt="闪电机场">](ShanDianJiChang.svg) | 闪电机场 | [ShanDianJiChang.svg](ShanDianJiChang.svg) |
 | [<img src="ShanghaiMetro.svg" width="56" height="56" alt="ShanghaiMetro">](ShanghaiMetro.svg) | ShanghaiMetro | [ShanghaiMetro.svg](ShanghaiMetro.svg) |
+| [<img src="SharePoint.svg" width="56" height="56" alt="SharePoint">](SharePoint.svg) | SharePoint | [SharePoint.svg](SharePoint.svg) |
+| [<img src="ShareX.svg" width="56" height="56" alt="ShareX">](ShareX.svg) | ShareX | [ShareX.svg](ShareX.svg) |
 | [<img src="Shazam.svg" width="56" height="56" alt="Shazam">](Shazam.svg) | Shazam | [Shazam.svg](Shazam.svg) |
 | [<img src="ShellNet.svg" width="56" height="56" alt="ShellNet">](ShellNet.svg) | ShellNet | [ShellNet.svg](ShellNet.svg) |
 | [<img src="Shelly.svg" width="56" height="56" alt="Shelly">](Shelly.svg) | Shelly | [Shelly.svg](Shelly.svg) |
@@ -1780,6 +1865,7 @@
 | [<img src="SMZDM.svg" width="56" height="56" alt="SMZDM">](SMZDM.svg) | SMZDM | [SMZDM.svg](SMZDM.svg) |
 | [<img src="Snapchat.svg" width="56" height="56" alt="Snapchat">](Snapchat.svg) | Snapchat | [Snapchat.svg](Snapchat.svg) |
 | [<img src="Snapcraft.svg" width="56" height="56" alt="Snapcraft">](Snapcraft.svg) | Snapcraft | [Snapcraft.svg](Snapcraft.svg) |
+| [<img src="SnippingTool.svg" width="56" height="56" alt="SnippingTool">](SnippingTool.svg) | SnippingTool | [SnippingTool.svg](SnippingTool.svg) |
 | [<img src="Snort.svg" width="56" height="56" alt="Snort">](Snort.svg) | Snort | [Snort.svg](Snort.svg) |
 | [<img src="Snowflake.svg" width="56" height="56" alt="Snowflake">](Snowflake.svg) | Snowflake | [Snowflake.svg](Snowflake.svg) |
 | [<img src="Snyk.svg" width="56" height="56" alt="Snyk">](Snyk.svg) | Snyk | [Snyk.svg](Snyk.svg) |
@@ -1851,6 +1937,7 @@
 | [<img src="Streaming.svg" width="56" height="56" alt="Streaming">](Streaming.svg) | Streaming | [Streaming.svg](Streaming.svg) |
 | [<img src="StreamingCN.svg" width="56" height="56" alt="StreamingCN">](StreamingCN.svg) | StreamingCN | [StreamingCN.svg](StreamingCN.svg) |
 | [<img src="StreamingSE.svg" width="56" height="56" alt="StreamingSE">](StreamingSE.svg) | StreamingSE | [StreamingSE.svg](StreamingSE.svg) |
+| [<img src="Streamlabs.svg" width="56" height="56" alt="Streamlabs">](Streamlabs.svg) | Streamlabs | [Streamlabs.svg](Streamlabs.svg) |
 | [<img src="StreamLake.svg" width="56" height="56" alt="StreamLake">](StreamLake.svg) | StreamLake | [StreamLake.svg](StreamLake.svg) |
 | [<img src="Streamlit.svg" width="56" height="56" alt="Streamlit">](Streamlit.svg) | Streamlit | [Streamlit.svg](Streamlit.svg) |
 | [<img src="Stremio.svg" width="56" height="56" alt="Stremio">](Stremio.svg) | Stremio | [Stremio.svg](Stremio.svg) |
@@ -1864,6 +1951,7 @@
 | [<img src="Sui.svg" width="56" height="56" alt="Sui">](Sui.svg) | Sui | [Sui.svg](Sui.svg) |
 | [<img src="Sunlogin.svg" width="56" height="56" alt="Sunlogin">](Sunlogin.svg) | Sunlogin | [Sunlogin.svg](Sunlogin.svg) |
 | [<img src="Suno.svg" width="56" height="56" alt="Suno">](Suno.svg) | Suno | [Suno.svg](Suno.svg) |
+| [<img src="Sunshine.svg" width="56" height="56" alt="Sunshine">](Sunshine.svg) | Sunshine | [Sunshine.svg](Sunshine.svg) |
 | [<img src="Supabase.svg" width="56" height="56" alt="Supabase">](Supabase.svg) | Supabase | [Supabase.svg](Supabase.svg) |
 | [<img src="Superbiu.svg" width="56" height="56" alt="Superbiu">](Superbiu.svg) | Superbiu | [Superbiu.svg](Superbiu.svg) |
 | [<img src="Supercell.svg" width="56" height="56" alt="Supercell">](Supercell.svg) | Supercell | [Supercell.svg](Supercell.svg) |
@@ -1879,6 +1967,7 @@
 | [<img src="Syncthing.svg" width="56" height="56" alt="Syncthing">](Syncthing.svg) | Syncthing | [Syncthing.svg](Syncthing.svg) |
 | [<img src="Synology.svg" width="56" height="56" alt="Synology">](Synology.svg) | Synology | [Synology.svg](Synology.svg) |
 | [<img src="Tabbit.svg" width="56" height="56" alt="Tabbit">](Tabbit.svg) | Tabbit | [Tabbit.svg](Tabbit.svg) |
+| [<img src="Tabby.svg" width="56" height="56" alt="Tabby">](Tabby.svg) | Tabby | [Tabby.svg](Tabby.svg) |
 | [<img src="TAG.svg" width="56" height="56" alt="TAG">](TAG.svg) | TAG | [TAG.svg](TAG.svg) |
 | [<img src="Tails.svg" width="56" height="56" alt="Tails">](Tails.svg) | Tails | [Tails.svg](Tails.svg) |
 | [<img src="Tailscale.svg" width="56" height="56" alt="Tailscale">](Tailscale.svg) | Tailscale | [Tailscale.svg](Tailscale.svg) |
@@ -1892,6 +1981,7 @@
 | [<img src="TapTap.svg" width="56" height="56" alt="TapTap">](TapTap.svg) | TapTap | [TapTap.svg](TapTap.svg) |
 | [<img src="Target.svg" width="56" height="56" alt="Target">](Target.svg) | Target | [Target.svg](Target.svg) |
 | [<img src="Targon.svg" width="56" height="56" alt="Targon">](Targon.svg) | Targon | [Targon.svg](Targon.svg) |
+| [<img src="TaskManager.svg" width="56" height="56" alt="TaskManager">](TaskManager.svg) | TaskManager | [TaskManager.svg](TaskManager.svg) |
 | [<img src="Tasmota.svg" width="56" height="56" alt="Tasmota">](Tasmota.svg) | Tasmota | [Tasmota.svg](Tasmota.svg) |
 | [<img src="Tavily.svg" width="56" height="56" alt="Tavily">](Tavily.svg) | Tavily | [Tavily.svg](Tavily.svg) |
 | [<img src="TeamCity.svg" width="56" height="56" alt="TeamCity">](TeamCity.svg) | TeamCity | [TeamCity.svg](TeamCity.svg) |
@@ -1910,6 +2000,7 @@
 | [<img src="TencentMeeting.svg" width="56" height="56" alt="TencentMeeting">](TencentMeeting.svg) | TencentMeeting | [TencentMeeting.svg](TencentMeeting.svg) |
 | [<img src="TenCloud.svg" width="56" height="56" alt="Ten Cloud 腾云机场">](TenCloud.svg) | Ten Cloud 腾云机场 | [TenCloud.svg](TenCloud.svg) |
 | [<img src="TensorFlow.svg" width="56" height="56" alt="TensorFlow">](TensorFlow.svg) | TensorFlow | [TensorFlow.svg](TensorFlow.svg) |
+| [<img src="Termius.svg" width="56" height="56" alt="Termius">](Termius.svg) | Termius | [Termius.svg](Termius.svg) |
 | [<img src="Terraform.svg" width="56" height="56" alt="Terraform">](Terraform.svg) | Terraform | [Terraform.svg](Terraform.svg) |
 | [<img src="Tesla.svg" width="56" height="56" alt="Tesla">](Tesla.svg) | Tesla | [Tesla.svg](Tesla.svg) |
 | [<img src="TestFlight.svg" width="56" height="56" alt="TestFlight">](TestFlight.svg) | TestFlight | [TestFlight.svg](TestFlight.svg) |
@@ -1921,8 +2012,10 @@
 | [<img src="TheSoundsResource.svg" width="56" height="56" alt="TheSoundsResource">](TheSoundsResource.svg) | TheSoundsResource | [TheSoundsResource.svg](TheSoundsResource.svg) |
 | [<img src="ThinkPad.svg" width="56" height="56" alt="ThinkPad">](ThinkPad.svg) | ThinkPad | [ThinkPad.svg](ThinkPad.svg) |
 | [<img src="ThirtySecondsOfCode.svg" width="56" height="56" alt="ThirtySecondsOfCode">](ThirtySecondsOfCode.svg) | ThirtySecondsOfCode | [ThirtySecondsOfCode.svg](ThirtySecondsOfCode.svg) |
+| [<img src="ThisPC.svg" width="56" height="56" alt="ThisPC">](ThisPC.svg) | ThisPC | [ThisPC.svg](ThisPC.svg) |
 | [<img src="Threads.svg" width="56" height="56" alt="Threads">](Threads.svg) | Threads | [Threads.svg](Threads.svg) |
 | [<img src="Threema.svg" width="56" height="56" alt="Threema">](Threema.svg) | Threema | [Threema.svg](Threema.svg) |
+| [<img src="Thunderbird.svg" width="56" height="56" alt="Thunderbird">](Thunderbird.svg) | Thunderbird | [Thunderbird.svg](Thunderbird.svg) |
 | [<img src="Tiangong.svg" width="56" height="56" alt="Tiangong">](Tiangong.svg) | Tiangong | [Tiangong.svg](Tiangong.svg) |
 | [<img src="TianHang.svg" width="56" height="56" alt="天航">](TianHang.svg) | 天航 | [TianHang.svg](TianHang.svg) |
 | [<img src="TianTianYun.svg" width="56" height="56" alt="天天云">](TianTianYun.svg) | 天天云 | [TianTianYun.svg](TianTianYun.svg) |
@@ -1951,6 +2044,7 @@
 | [<img src="TongHuaShun.svg" width="56" height="56" alt="TongHuaShun">](TongHuaShun.svg) | TongHuaShun | [TongHuaShun.svg](TongHuaShun.svg) |
 | [<img src="TopazLabs.svg" width="56" height="56" alt="TopazLabs">](TopazLabs.svg) | TopazLabs | [TopazLabs.svg](TopazLabs.svg) |
 | [<img src="Tor.svg" width="56" height="56" alt="Tor">](Tor.svg) | Tor | [Tor.svg](Tor.svg) |
+| [<img src="TorBrowser.svg" width="56" height="56" alt="TorBrowser">](TorBrowser.svg) | TorBrowser | [TorBrowser.svg](TorBrowser.svg) |
 | [<img src="Toutiao.svg" width="56" height="56" alt="Toutiao">](Toutiao.svg) | Toutiao | [Toutiao.svg](Toutiao.svg) |
 | [<img src="TPLink.svg" width="56" height="56" alt="TPLink">](TPLink.svg) | TPLink | [TPLink.svg](TPLink.svg) |
 | [<img src="TR.svg" width="56" height="56" alt="TR">](TR.svg) | TR | [TR.svg](TR.svg) |
@@ -1963,6 +2057,7 @@
 | [<img src="Translink.svg" width="56" height="56" alt="Translink">](Translink.svg) | Translink | [Translink.svg](Translink.svg) |
 | [<img src="Transmission.svg" width="56" height="56" alt="Transmission">](Transmission.svg) | Transmission | [Transmission.svg](Transmission.svg) |
 | [<img src="TravisCI.svg" width="56" height="56" alt="TravisCI">](TravisCI.svg) | TravisCI | [TravisCI.svg](TravisCI.svg) |
+| [<img src="TreeSize.svg" width="56" height="56" alt="TreeSize">](TreeSize.svg) | TreeSize | [TreeSize.svg](TreeSize.svg) |
 | [<img src="Trello.svg" width="56" height="56" alt="Trello">](Trello.svg) | Trello | [Trello.svg](Trello.svg) |
 | [<img src="Tresorit.svg" width="56" height="56" alt="Tresorit">](Tresorit.svg) | Tresorit | [Tresorit.svg](Tresorit.svg) |
 | [<img src="Trezor.svg" width="56" height="56" alt="Trezor">](Trezor.svg) | Trezor | [Trezor.svg](Trezor.svg) |
@@ -1987,6 +2082,8 @@
 | [<img src="TypeSafeAI.svg" width="56" height="56" alt="TypeSafeAI">](TypeSafeAI.svg) | TypeSafeAI | [TypeSafeAI.svg](TypeSafeAI.svg) |
 | [<img src="TypeScript.svg" width="56" height="56" alt="TypeScript">](TypeScript.svg) | TypeScript | [TypeScript.svg](TypeScript.svg) |
 | [<img src="TYPO3.svg" width="56" height="56" alt="TYPO3">](TYPO3.svg) | TYPO3 | [TYPO3.svg](TYPO3.svg) |
+| [<img src="Typora.svg" width="56" height="56" alt="Typora">](Typora.svg) | Typora | [Typora.svg](Typora.svg) |
+| [<img src="Typst.svg" width="56" height="56" alt="Typst">](Typst.svg) | Typst | [Typst.svg](Typst.svg) |
 | [<img src="UA.svg" width="56" height="56" alt="UA">](UA.svg) | UA | [UA.svg](UA.svg) |
 | [<img src="Uber.svg" width="56" height="56" alt="Uber">](Uber.svg) | Uber | [Uber.svg](Uber.svg) |
 | [<img src="UberEats.svg" width="56" height="56" alt="UberEats">](UberEats.svg) | UberEats | [UberEats.svg](UberEats.svg) |
@@ -2044,8 +2141,11 @@
 | [<img src="Vim.svg" width="56" height="56" alt="Vim">](Vim.svg) | Vim | [Vim.svg](Vim.svg) |
 | [<img src="Vimeo.svg" width="56" height="56" alt="Vimeo">](Vimeo.svg) | Vimeo | [Vimeo.svg](Vimeo.svg) |
 | [<img src="VIP.svg" width="56" height="56" alt="VIP">](VIP.svg) | VIP | [VIP.svg](VIP.svg) |
+| [<img src="VirtualBox.svg" width="56" height="56" alt="VirtualBox">](VirtualBox.svg) | VirtualBox | [VirtualBox.svg](VirtualBox.svg) |
 | [<img src="VirusTotal.svg" width="56" height="56" alt="VirusTotal">](VirusTotal.svg) | VirusTotal | [VirusTotal.svg](VirusTotal.svg) |
 | [<img src="Visa.svg" width="56" height="56" alt="Visa">](Visa.svg) | Visa | [Visa.svg](Visa.svg) |
+| [<img src="Visio.svg" width="56" height="56" alt="Visio">](Visio.svg) | Visio | [Visio.svg](Visio.svg) |
+| [<img src="VisualStudio.svg" width="56" height="56" alt="VisualStudio">](VisualStudio.svg) | VisualStudio | [VisualStudio.svg](VisualStudio.svg) |
 | [<img src="Vite.svg" width="56" height="56" alt="Vite">](Vite.svg) | Vite | [Vite.svg](Vite.svg) |
 | [<img src="VitePress.svg" width="56" height="56" alt="VitePress">](VitePress.svg) | VitePress | [VitePress.svg](VitePress.svg) |
 | [<img src="Vitest.svg" width="56" height="56" alt="Vitest">](Vitest.svg) | Vitest | [Vitest.svg](Vitest.svg) |
@@ -2065,6 +2165,7 @@
 | [<img src="Voyage.svg" width="56" height="56" alt="Voyage">](Voyage.svg) | Voyage | [Voyage.svg](Voyage.svg) |
 | [<img src="Voyah.svg" width="56" height="56" alt="Voyah">](Voyah.svg) | Voyah | [Voyah.svg](Voyah.svg) |
 | [<img src="VRChat.svg" width="56" height="56" alt="VRChat">](VRChat.svg) | VRChat | [VRChat.svg](VRChat.svg) |
+| [<img src="VSCode.svg" width="56" height="56" alt="VSCode">](VSCode.svg) | VSCode | [VSCode.svg](VSCode.svg) |
 | [<img src="VueDotJs.svg" width="56" height="56" alt="VueDotJs">](VueDotJs.svg) | VueDotJs | [VueDotJs.svg](VueDotJs.svg) |
 | [<img src="Vuetify.svg" width="56" height="56" alt="Vuetify">](Vuetify.svg) | Vuetify | [Vuetify.svg](Vuetify.svg) |
 | [<img src="Vultr.svg" width="56" height="56" alt="Vultr">](Vultr.svg) | Vultr | [Vultr.svg](Vultr.svg) |
@@ -2072,12 +2173,14 @@
 | [<img src="W3Schools.svg" width="56" height="56" alt="W3Schools">](W3Schools.svg) | W3Schools | [W3Schools.svg](W3Schools.svg) |
 | [<img src="Wacom.svg" width="56" height="56" alt="Wacom">](Wacom.svg) | Wacom | [Wacom.svg](Wacom.svg) |
 | [<img src="Wafer.svg" width="56" height="56" alt="Wafer">](Wafer.svg) | Wafer | [Wafer.svg](Wafer.svg) |
+| [<img src="WakaTime.svg" width="56" height="56" alt="WakaTime">](WakaTime.svg) | WakaTime | [WakaTime.svg](WakaTime.svg) |
 | [<img src="WanDaYun.svg" width="56" height="56" alt="万达云">](WanDaYun.svg) | 万达云 | [WanDaYun.svg](WanDaYun.svg) |
 | [<img src="Wandb.svg" width="56" height="56" alt="Wandb">](Wandb.svg) | Wandb | [Wandb.svg](Wandb.svg) |
 | [<img src="Wanfang.svg" width="56" height="56" alt="Wanfang">](Wanfang.svg) | Wanfang | [Wanfang.svg](Wanfang.svg) |
 | [<img src="WantWant(1).svg" width="56" height="56" alt="WantWant(1)">](WantWant(1).svg) | WantWant(1) | [WantWant(1).svg](WantWant(1).svg) |
 | [<img src="WantWant.svg" width="56" height="56" alt="Want_Want">](WantWant.svg) | Want_Want | [WantWant.svg](WantWant.svg) |
 | [<img src="Wasabi.svg" width="56" height="56" alt="Wasabi">](Wasabi.svg) | Wasabi | [Wasabi.svg](Wasabi.svg) |
+| [<img src="Waterfox.svg" width="56" height="56" alt="Waterfox">](Waterfox.svg) | Waterfox | [Waterfox.svg](Waterfox.svg) |
 | [<img src="WaveNebula.svg" width="56" height="56" alt="WaveNebula 电波星云">](WaveNebula.svg) | WaveNebula 电波星云 | [WaveNebula.svg](WaveNebula.svg) |
 | [<img src="WaveSpeed.svg" width="56" height="56" alt="WaveSpeed">](WaveSpeed.svg) | WaveSpeed | [WaveSpeed.svg](WaveSpeed.svg) |
 | [<img src="Waze.svg" width="56" height="56" alt="Waze">](Waze.svg) | Waze | [Waze.svg](Waze.svg) |
@@ -2090,6 +2193,7 @@
 | [<img src="WebStorm.svg" width="56" height="56" alt="WebStorm">](WebStorm.svg) | WebStorm | [WebStorm.svg](WebStorm.svg) |
 | [<img src="Webtoon.svg" width="56" height="56" alt="Webtoon">](Webtoon.svg) | Webtoon | [Webtoon.svg](Webtoon.svg) |
 | [<img src="WeChat.svg" width="56" height="56" alt="WeChat">](WeChat.svg) | WeChat | [WeChat.svg](WeChat.svg) |
+| [<img src="WeCom(1).svg" width="56" height="56" alt="WeCom(1)">](WeCom(1).svg) | WeCom(1) | [WeCom(1).svg](WeCom(1).svg) |
 | [<img src="WeCom.svg" width="56" height="56" alt="WeCom">](WeCom.svg) | WeCom | [WeCom.svg](WeCom.svg) |
 | [<img src="WeGame.svg" width="56" height="56" alt="WeGame">](WeGame.svg) | WeGame | [WeGame.svg](WeGame.svg) |
 | [<img src="Weibo.svg" width="56" height="56" alt="Weibo">](Weibo.svg) | Weibo | [Weibo.svg](Weibo.svg) |
@@ -2112,6 +2216,8 @@
 | [<img src="Winc.svg" width="56" height="56" alt="Winc">](Winc.svg) | Winc | [Winc.svg](Winc.svg) |
 | [<img src="Windows.svg" width="56" height="56" alt="Windows">](Windows.svg) | Windows | [Windows.svg](Windows.svg) |
 | [<img src="Windows11.svg" width="56" height="56" alt="Windows11">](Windows11.svg) | Windows11 | [Windows11.svg](Windows11.svg) |
+| [<img src="WindowsSecurity.svg" width="56" height="56" alt="WindowsSecurity">](WindowsSecurity.svg) | WindowsSecurity | [WindowsSecurity.svg](WindowsSecurity.svg) |
+| [<img src="WindowsTerminal.svg" width="56" height="56" alt="WindowsTerminal">](WindowsTerminal.svg) | WindowsTerminal | [WindowsTerminal.svg](WindowsTerminal.svg) |
 | [<img src="Windsurf.svg" width="56" height="56" alt="Windsurf">](Windsurf.svg) | Windsurf | [Windsurf.svg](Windsurf.svg) |
 | [<img src="Wire.svg" width="56" height="56" alt="Wire">](Wire.svg) | Wire | [Wire.svg](Wire.svg) |
 | [<img src="WireGuard.svg" width="56" height="56" alt="WireGuard">](WireGuard.svg) | WireGuard | [WireGuard.svg](WireGuard.svg) |
@@ -2120,6 +2226,7 @@
 | [<img src="Wish.svg" width="56" height="56" alt="Wish">](Wish.svg) | Wish | [Wish.svg](Wish.svg) |
 | [<img src="Wistia.svg" width="56" height="56" alt="Wistia">](Wistia.svg) | Wistia | [Wistia.svg](Wistia.svg) |
 | [<img src="Wix.svg" width="56" height="56" alt="Wix">](Wix.svg) | Wix | [Wix.svg](Wix.svg) |
+| [<img src="Word.svg" width="56" height="56" alt="Word">](Word.svg) | Word | [Word.svg](Word.svg) |
 | [<img src="WordPress.svg" width="56" height="56" alt="WordPress">](WordPress.svg) | WordPress | [WordPress.svg](WordPress.svg) |
 | [<img src="WorkBuddy.svg" width="56" height="56" alt="WorkBuddy">](WorkBuddy.svg) | WorkBuddy | [WorkBuddy.svg](WorkBuddy.svg) |
 | [<img src="WorkersAI.svg" width="56" height="56" alt="WorkersAI">](WorkersAI.svg) | WorkersAI | [WorkersAI.svg](WorkersAI.svg) |
